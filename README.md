@@ -8,6 +8,6 @@ Colour is the phase of ζ(s). The gold line is Re s = ½, where every zero you m
 
 Zeros have been computer-checked to height 3·10¹² (Platt & Trudgian). A Lean proof for all heights is under review, not independently verified. This picture is not a proof.
 
-Single HTML file, no build step. Drag to move or orbit, pinch or scroll to zoom. 3D, Close-up, Primes, Warp ×10, and jump to a zero number or height.
+Single HTML file, no build step. Drag to move or orbit, pinch or scroll to zoom. 3D, 4D, Close-up, Primes, Gaps, Warp ×10, and jump to a zero number or height. Hold a spot for a plain-English note. Sensor (optional) uses the camera to steer, and only runs if you turn it on.
 
 — sevenfourone
