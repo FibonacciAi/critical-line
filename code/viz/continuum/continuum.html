@@ -1,0 +1,572 @@
+<!doctype html>
+<!-- Published copy: pages/continuum.html. Keep the two files the same. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Continuum</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Cantor, the continuum hypothesis, and two consistent worlds. Same dark look as Critical Line Deep. */
+:root{
+  --ink:#F3EFE6; --mute:#A7A398; --gold:#F2C14E; --glass:rgba(8,10,16,.72); --line:rgba(243,239,230,.14);
+  --display:"Space Grotesk",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:#05060A;color:var(--ink)}
+body{
+  font:400 16.5px/1.5 var(--display);
+  padding:calc(env(safe-area-inset-top,0px) + 22px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 36px) max(16px,env(safe-area-inset-left,0px));
+  -webkit-tap-highlight-color:transparent;
+}
+.wrap{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font:700 clamp(34px,8vw,52px)/1.02 var(--display);margin:0;letter-spacing:-.03em}
+h2{font:700 20px/1.2 var(--display);margin:0;letter-spacing:-.01em}
+p{margin:0}
+.lede{color:var(--mute);max-width:62ch}
+.kick{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.panel{
+  background:rgba(9,11,17,.92);
+  border:1px solid rgba(243,239,230,.12);
+  border-radius:16px;
+  padding:16px 16px 18px;
+  display:flex;flex-direction:column;gap:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.panel p{max-width:68ch}
+.note{font:400 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute)}
+.display{
+  font:700 clamp(28px,7vw,42px)/1.05 var(--display);
+  letter-spacing:-.03em;
+  margin:0;
+}
+.display sup,.display sub,.falseq sup,.falseq sub,.eqnow sup,.eqnow sub{font-size:.55em;line-height:0}
+.display .q{color:var(--gold)}
+.falseq{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0;font:500 22px/1.2 var(--display)}
+.kx{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(242,193,78,.85)}
+.tag{
+  font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);
+  border:1px solid rgba(242,193,78,.5);border-radius:999px;padding:4px 8px;
+}
+.read{
+  font:500 13.5px/1.45 var(--mono);
+  padding:8px 2px 0;
+  border-top:1px solid rgba(243,239,230,.1);
+}
+.read .r1{word-break:break-all}
+.read .r1 b{color:var(--gold);font-weight:500}
+.read .r2{color:var(--mute);font-weight:400;font-size:12.5px}
+.why{
+  font:400 14.5px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:rgba(9,11,17,.96);
+  border:1px solid rgba(243,239,230,.12);
+  border-radius:12px;
+  padding:10px 12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+.why b{color:var(--gold);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{
+  font:500 13.5px/1.2 var(--mono);
+  color:var(--ink);
+  background:rgba(255,255,255,.06);
+  border:1px solid var(--line);
+  border-radius:8px;
+  min-height:44px;
+  padding:0 14px;
+  cursor:pointer;
+  user-select:none;-webkit-user-select:none;
+  touch-action:manipulation;
+}
+button:hover{border-color:var(--gold)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.worlds{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.worlds button{
+  height:auto;min-height:52px;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+  gap:3px;padding:8px 12px;text-align:left;
+}
+.worlds button small{font:400 12px/1.3 var(--mono);color:var(--mute)}
+.worlds button[aria-pressed="true"]{background:var(--gold);color:#1A1405;border-color:var(--gold)}
+.worlds button[aria-pressed="true"] small{color:#1A1405}
+.board{width:min(100%,calc(46px + var(--n,4) * 78px));display:flex;flex-direction:column;gap:6px}
+.grow{
+  display:grid;
+  grid-template-columns:46px repeat(var(--n,4),minmax(44px,1fr));
+  gap:6px;align-items:center;
+}
+.lab{font:500 12px var(--mono);color:var(--mute);text-align:right;padding-right:2px}
+.lab.h{color:rgba(167,163,152,.7);text-align:center;padding:0}
+button.bit{
+  min-width:44px;padding:0;
+  font:500 16px/1 var(--mono);
+  font-variant-numeric:tabular-nums;
+}
+button.bit.off{color:var(--mute)}
+button.bit.on{color:var(--ink)}
+button.bit.diag{box-shadow:inset 0 0 0 1.5px rgba(242,193,78,.8)}
+button.bit.esc{color:var(--gold);background:rgba(242,193,78,.12);border-color:rgba(242,193,78,.5)}
+button.bit.hot{outline:2px solid var(--gold);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font:400 12px var(--mono);color:var(--mute);margin:0}
+.sw{width:16px;height:16px;border-radius:4px;display:inline-block;vertical-align:-3px;margin-right:6px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.sw.d{box-shadow:inset 0 0 0 2px var(--gold)}
+.sw.e{background:rgba(242,193,78,.28);border-color:var(--gold)}
+.eqnow{font:700 clamp(22px,5vw,30px)/1.1 var(--display);letter-spacing:-.02em;margin:0}
+.ladder{border-left:2px solid rgba(243,239,230,.16);margin:4px 0 0 12px;display:flex;flex-direction:column}
+.rung{
+  position:relative;
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  grid-template-areas:"sym slot" "sym name";
+  column-gap:10px;row-gap:1px;
+  align-items:center;
+  min-height:56px;
+  padding:4px 0 4px 16px;
+}
+.rung::before{
+  content:"";
+  position:absolute;left:-7px;top:26px;
+  width:12px;height:2px;background:rgba(243,239,230,.38);
+}
+.rung.on::before{background:var(--gold);width:18px;box-shadow:0 0 10px rgba(242,193,78,.55)}
+.rung .sym{grid-area:sym;min-width:72px;min-height:44px;padding:0 12px;white-space:nowrap}
+.rung.on .sym{color:var(--gold);border-color:var(--gold);background:transparent}
+.rung .slot{grid-area:slot;min-height:28px;display:flex;align-items:center}
+.rung .nm{grid-area:name;margin:0;font:400 12px/1.35 var(--mono);color:var(--mute)}
+.rung .nm:empty{display:none}
+.rung.on .nm{color:var(--ink)}
+.pill{
+  display:inline-flex;align-items:center;
+  font:500 13px/1 var(--mono);color:#1A1405;
+  background:var(--gold);border-radius:999px;
+  min-height:32px;padding:0 10px;
+  white-space:nowrap;
+}
+.pill sup{font-size:.7em}
+.rung.gap{min-height:44px}
+.rung.gap .sym{color:var(--mute)}
+.foot{font:400 14px/1.5 var(--display);color:var(--mute);max-width:68ch}
+.foot a{color:var(--ink);text-underline-offset:3px;text-decoration-color:rgba(242,193,78,.55)}
+.foot a:hover,.foot a:focus-visible{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:380px){
+  .worlds{grid-template-columns:1fr}
+  .rung .sym{min-width:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  .pill{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kick">Set theory</p>
+    <h1>Continuum</h1>
+    <p class="lede">The integers are infinite. The reals are a bigger infinity. The usual axioms of set theory do not say whether it is the very next size.</p>
+  </header>
+
+  <section class="panel" id="cantor" aria-labelledby="h1">
+    <h2 id="h1">1 · Not the same size</h2>
+    <p>Cantor's theorem: every set is strictly smaller than its power set, the set of all its subsets. The subsets of the natural numbers are the infinite strings of bits, one bit per number. There are 2<sup>ℵ₀</sup> of them. The theorem says that is strictly more than ℵ<sub>0</sub>. The reals have this same size.</p>
+    <p class="falseq">
+      <span class="kx" aria-hidden="true">2<sup>ℵ₀</sup> = ℵ<sub>0</sub></span>
+      <span class="tag">false</span>
+      <span class="sr">2 to the aleph zero equals aleph zero is false.</span>
+    </p>
+    <p class="display" aria-label="2 to the aleph zero is greater than aleph zero">2<sup>ℵ₀</sup> &gt; ℵ<sub>0</sub></p>
+    <p>Try to list the strings anyway. Each row is one string, cut off after a few places. The gold row flips the diagonal: at place n it is the opposite of row n, so it matches no row. Change the list. It stays off.</p>
+
+    <div class="board" id="board">
+      <div class="grow head" id="heads"></div>
+      <div id="rows"></div>
+      <div class="grow" id="escrow"></div>
+    </div>
+    <p class="legend"><span><i class="sw d"></i>diagonal</span><span><i class="sw e"></i>escapee, the flipped diagonal</span></p>
+    <div class="read" id="read" aria-live="polite"></div>
+    <div class="why" id="why" role="status"></div>
+    <div class="row">
+      <button type="button" id="add">Add the escapee to the list</button>
+      <button type="button" id="earlier" hidden>Earlier rows</button>
+      <button type="button" id="later" hidden>Later rows</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+    <p class="note">Bit strings are the subsets of the natural numbers. A real in (0, 1) is given by a binary expansion, which is almost the same thing. Some of them, the dyadic rationals, have two expansions: one half is both 0.1000… and 0.0111… in binary. There are only countably many of those. Identifying the two names does not bring the reals down to the size of the integers.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="h2">
+    <h2 id="h2">2 · The next size?</h2>
+    <p>ℵ<sub>1</sub> is the least cardinal above ℵ<sub>0</sub>, the smallest uncountable size. That definition does not mention the reals.</p>
+    <p class="display" aria-label="2 to the aleph zero equals aleph one, question mark">2<sup>ℵ₀</sup> = ℵ<sub>1</sub> <span class="q">?</span></p>
+    <p>The continuum hypothesis says yes. Equivalently, no set of reals sits strictly between the integers and the reals. Every infinite set of reals would be countable, or the size of all the reals.</p>
+    <p class="note">The generalized continuum hypothesis says this one step higher at every aleph: the power set of a set of size ℵ<sub>α</sub> has size ℵ<sub>α+1</sub>. This page is only about α = 0.</p>
+  </section>
+
+  <section class="panel" id="worlds" aria-labelledby="h3">
+    <h2 id="h3">3 · Not settled in ZFC</h2>
+    <p>This is Hilbert's first problem, from his list of 1900. ZFC, the standard axioms of set theory, does not settle it.</p>
+    <p>Gödel, 1940: if ZFC is consistent, so is ZFC plus the continuum hypothesis. The proof is an inner model, the constructible universe L, in which the hypothesis holds.</p>
+    <p>Cohen, 1963: if ZFC is consistent, so is ZFC plus the negation. The method is forcing. The continuum can then be ℵ<sub>2</sub>, or larger, though not every larger cardinal. One limit is stated under the ladder.</p>
+    <p>ZFC neither proves the hypothesis nor refutes it. The buttons are those two consistent worlds. They are not a verdict.</p>
+
+    <div class="worlds">
+      <button type="button" id="wch" aria-pressed="true">CH<small>reals on ℵ₁</small></button>
+      <button type="button" id="wnot" aria-pressed="false">not CH<small>reals higher up</small></button>
+    </div>
+    <p class="eqnow" id="eqnow"></p>
+    <div class="ladder" id="ladder" role="listbox" aria-label="Aleph ladder. The gold pill is the size of the reals."></div>
+    <div class="read" id="lread" aria-live="polite"></div>
+    <div class="why" id="lwhy" role="status"></div>
+    <p class="note">Proved, in either world: the reals do not sit on ℵ<sub>ω</sub>. König's theorem says 2<sup>ℵ₀</sup> is not a countable union of smaller cardinals. ℵ<sub>ω</sub> is the union of ℵ<sub>0</sub>, ℵ<sub>1</sub>, ℵ<sub>2</sub>, … so its cofinality is ℵ<sub>0</sub>. It is a real cardinal. It cannot be the size of the reals.</p>
+  </section>
+
+  <p class="foot">Also in this session: <a href="../">Critical Line Deep</a>, <a href="critical-line.html">the original explorer</a>, <a href="space-of-tori.html">Space of Tori</a>, <a href="vibration.html">Vibration</a>, <a href="zeta-circuit.html">Zeta Circuit</a>, <a href="hyperfold.html">Hyperfold</a>, <a href="grh-map.html">GRH map</a>.</p>
+</div>
+
+<script>
+(function(){
+"use strict";
+/* Rows are infinite bit strings, stored as 0/1 arrays (missing entries count as 0).
+   The escapee flips the diagonal: escapee(j) = 1 - row j, place j.
+   It differs from every row. Adding it only lengthens the list. */
+var SEED=[
+  [0,1,0,1,1,0,1,0],
+  [1,0,0,1,0,1,1,1],
+  [1,1,1,0,0,0,1,0],
+  [0,0,1,1,0,1,0,1]
+];
+var MAX=16;
+var rows=[], viewStart=0;
+var RUNGS=[
+  {id:"a0", kind:"no", sup:"0"},
+  {id:"a1", kind:"ch", sup:"1"},
+  {id:"a2", kind:"yes", sup:"2"},
+  {id:"a3", kind:"yes", sup:"3"},
+  {id:"a4", kind:"yes", sup:"4"},
+  {id:"skip", kind:"gap", sup:""},
+  {id:"aw", kind:"no", sup:"ω"},
+  {id:"aw1", kind:"yes", sup:"ω+1"}
+];
+var world="ch", rung="a1";
+var holdT=0, hx=0, hy=0, suppressClick=false;
+
+function bit(i,j){
+  var r=rows[i];
+  if(!r||j<0||j>=r.length)return 0;
+  return r[j]?1:0;
+}
+function setBit(i,j,v){
+  var r=rows[i];
+  while(r.length<=j)r.push(0);
+  r[j]=v?1:0;
+}
+function escapeBit(j){
+  if(j<0||j>=rows.length)return 0;
+  return 1-bit(j,j);
+}
+function invariant(){
+  var i;
+  for(i=0;i<rows.length;i++)if(escapeBit(i)===bit(i,i))throw new Error("diagonal matched row "+i);
+}
+function fresh(){
+  rows=SEED.map(function(r){return r.slice();});
+  viewStart=0;
+}
+function capacity(){
+  var panel=document.getElementById("cantor");
+  var w=panel.clientWidth-32;
+  var n=Math.floor((w-46)/50);
+  if(n<4)n=4;
+  if(n>8)n=8;
+  return n;
+}
+function windowOf(){
+  var n=rows.length, cap=capacity();
+  if(n<=cap)return {start:0,count:n};
+  if(viewStart<0)viewStart=0;
+  if(viewStart>n-cap)viewStart=n-cap;
+  return {start:viewStart,count:cap};
+}
+function escString(){
+  var s="", j;
+  for(j=0;j<rows.length;j++)s+=escapeBit(j);
+  return s;
+}
+function btnFrom(node){
+  while(node&&node!==document.body){
+    if(node.tagName==="BUTTON"&&node.hasAttribute("data-kind"))return node;
+    node=node.parentNode;
+  }
+  return null;
+}
+function rungBtn(node){
+  while(node&&node!==document.body){
+    if(node.tagName==="BUTTON"&&node.hasAttribute("data-id"))return node;
+    node=node.parentNode;
+  }
+  return null;
+}
+
+function renderGrid(){
+  var win=windowOf(), n=rows.length, start=win.start, count=win.count;
+  var board=document.getElementById("board");
+  board.style.setProperty("--n", String(count));
+  var heads=document.getElementById("heads");
+  var h="<span class=\"lab h\"></span>";
+  var j;
+  for(j=0;j<count;j++)h+="<span class=\"lab h\">"+(start+j+1)+"</span>";
+  heads.innerHTML=h;
+  var html="", i, jj, b, cls, kind;
+  for(i=0;i<count;i++){
+    var ri=start+i;
+    html+="<div class=\"grow\">";
+    html+="<span class=\"lab\">"+(ri+1)+"</span>";
+    for(jj=0;jj<count;jj++){
+      var cj=start+jj;
+      b=bit(ri,cj);
+      cls="bit "+(b?"on":"off");
+      if(ri===cj)cls+=" diag";
+      kind="bit";
+      html+="<button type=\"button\" class=\""+cls+"\" data-kind=\""+kind+"\" data-i=\""+ri+"\" data-j=\""+cj+"\" aria-label=\"Row "+(ri+1)+", place "+(cj+1)+", bit "+b+(ri===cj?", on the diagonal":"")+"\">"+b+"</button>";
+    }
+    html+="</div>";
+  }
+  document.getElementById("rows").innerHTML=html;
+  var esc="<span class=\"lab\">new</span>";
+  for(jj=0;jj<count;jj++){
+    var cj2=start+jj, eb=escapeBit(cj2);
+    esc+="<button type=\"button\" class=\"bit esc\" data-kind=\"esc\" data-j=\""+cj2+"\" aria-label=\"Escapee, place "+(cj2+1)+", bit "+eb+", opposite of row "+(cj2+1)+"\">"+eb+"</button>";
+  }
+  document.getElementById("escrow").innerHTML=esc;
+  var read=document.getElementById("read");
+  var range=count===n?"":" · rows "+(start+1)+"–"+(start+count)+" of "+n;
+  read.innerHTML="<div class=\"r1\"><b>0.</b>"+escString()+"<b>…₂</b></div><div class=\"r2\">matches "+countMatches()+" of "+n+" rows"+range+" · the witness is the diagonal</div>";
+  document.getElementById("earlier").hidden=start===0;
+  document.getElementById("later").hidden=start+count>=n;
+  document.getElementById("add").disabled=n>=MAX;
+  invariant();
+}
+function explainCell(i,j,kind){
+  var place=+j+1, d=escapeBit(+j), html;
+  if(kind==="esc"){
+    html="<b>Escapee, place "+place+".</b> Computed, not typed. It is the opposite of row "+place+" at this place, so this bit is "+d+". That one difference is enough: row "+place+" is not this string.";
+  }else if(+i===+j){
+    var b=bit(+i,+j);
+    html="<b>Diagonal, row "+(+i+1)+", place "+place+".</b> This bit is "+b+", so the escapee has "+(1-b)+" here. Flip it and the escapee flips with it. The row still loses at this place.";
+  }else{
+    html="<b>Row "+(+i+1)+", place "+place+".</b> This bit is "+bit(+i,+j)+", off the diagonal. Flipping it does not change the escapee. Row "+(+i+1)+" is already ruled out at place "+(+i+1)+", where it has "+bit(+i,+i)+" and the escapee has "+escapeBit(+i)+".";
+  }
+  document.getElementById("why").innerHTML=html;
+}
+function countMatches(){
+  var i,j,n=rows.length,c=0,ok;
+  for(i=0;i<n;i++){
+    ok=true;
+    for(j=0;j<n;j++)if(bit(i,j)!==escapeBit(j)){ok=false;break;}
+    if(ok)c++;
+  }
+  return c;
+}
+function flip(i,j){
+  setBit(i,j,1-bit(i,j));
+  renderGrid();
+  var again=document.querySelector("#rows button[data-i=\""+i+"\"][data-j=\""+j+"\"]");
+  if(again&&again.focus)again.focus({preventScroll:true});
+}
+function addEscapee(){
+  if(rows.length>=MAX)return;
+  var n=rows.length, neu=[], j;
+  for(j=0;j<n;j++)neu.push(escapeBit(j));
+  neu.push(0);
+  rows.push(neu);
+  var cap=capacity();
+  viewStart=Math.max(0, rows.length-cap);
+  renderGrid();
+  document.getElementById("why").innerHTML="<b>Added.</b> The list now has "+rows.length+" rows. The new gold row was built the same way, and it is already missing. A longer list loses the same way.";
+}
+function resetList(){
+  fresh();
+  renderGrid();
+  document.getElementById("why").innerHTML=hintWhy();
+}
+
+function byId(id){
+  var i;
+  for(i=0;i<RUNGS.length;i++)if(RUNGS[i].id===id)return RUNGS[i];
+  return null;
+}
+function nameFor(r){
+  if(r.id==="a0")return "the integers · ruled out";
+  if(r.id==="aw")return "not a place for the reals";
+  if(r.id==="skip")return "skipped rungs";
+  if(r.id===rung)return "the reals, in this world";
+  if(world==="not"&&r.id==="a1")return "an intermediate size";
+  return "";
+}
+function betweenFor(id){
+  if(id==="a1")return "No set of reals sits strictly between the integers and the reals.";
+  if(id==="a2")return "One size sits strictly between: ℵ<sub>1</sub>. Some set of reals has that size.";
+  if(id==="a3")return "ℵ<sub>1</sub> and ℵ<sub>2</sub> sit strictly between the integers and the reals.";
+  if(id==="a4")return "ℵ<sub>1</sub>, ℵ<sub>2</sub> and ℵ<sub>3</sub> sit strictly between the integers and the reals.";
+  if(id==="aw1")return "Every ℵ<sub>n</sub> for finite n, and also ℵ<sub>ω</sub>, is smaller than the reals. ℵ<sub>ω</sub> is still not a possible size for the reals themselves.";
+  return "";
+}
+function judge(id){
+  var r=byId(id);
+  if(!r)return {ok:false,reason:"unknown"};
+  if(r.kind==="gap")return {ok:false,reason:"skip"};
+  if(r.id==="a0")return {ok:false,reason:"cantor"};
+  if(r.id==="aw")return {ok:false,reason:"konig"};
+  if(world==="ch"&&r.id!=="a1")return {ok:false,reason:"ch"};
+  if(world==="not"&&r.id==="a1")return {ok:false,reason:"not"};
+  return {ok:true,reason:"ok"};
+}
+function place(id){
+  var res=judge(id);
+  if(res.ok)rung=id;
+  return res;
+}
+function whyRung(id, res){
+  var r=byId(id);
+  if(res.reason==="cantor")return "<b>Too small.</b> Cantor's theorem says 2<sup>ℵ₀</sup> is strictly above ℵ<sub>0</sub>. The reals cannot sit on the integers.";
+  if(res.reason==="konig")return "<b>Ruled out by König's theorem.</b> 2<sup>ℵ₀</sup> is not a countable union of smaller cardinals, so it is not ℵ<sub>ω</sub>. The rung is a real size. It cannot be the size of the reals. ℵ<sub>ω+1</sub> can.";
+  if(res.reason==="skip")return "<b>The ruler skips.</b> ℵ<sub>4</sub> is not followed by ℵ<sub>ω</sub>. ℵ<sub>5</sub>, ℵ<sub>6</sub>, and the rest sit in between, and each of those is also a consistent size for the reals, if ZFC is consistent. They are left off so ℵ<sub>ω</sub> is not drawn as the next step.";
+  if(res.reason==="ch")return "<b>That is the other world.</b> Putting the reals above ℵ<sub>1</sub> means the continuum hypothesis is false. Press not CH to move the marker.";
+  if(res.reason==="not")return "<b>That placement is the continuum hypothesis.</b> Press CH to put the reals on ℵ<sub>1</sub>.";
+  if(world==="ch")return "<b>Continuum hypothesis.</b> 2<sup>ℵ₀</sup> = ℵ<sub>1</sub>. "+betweenFor("a1")+" Consistent with ZFC, if ZFC is consistent. Not proved.";
+  return "<b>Negation.</b> 2<sup>ℵ₀</sup> = ℵ<sub>"+r.sup+"</sub>. "+betweenFor(id)+" Consistent with ZFC, if ZFC is consistent. Not proved. Moving the marker picks a different consistent value, not a second size at the same time.";
+}
+function renderLadder(){
+  var host=document.getElementById("ladder"), html="", i, r, on, sym;
+  for(i=0;i<RUNGS.length;i++){
+    r=RUNGS[i];
+    on=r.id===rung;
+    sym=r.kind==="gap"?"···":"ℵ<sub>"+r.sup+"</sub>";
+    html+="<div class=\"rung"+(on?" on":"")+(r.kind==="gap"?" gap":"")+"\" data-rung=\""+r.id+"\">";
+    html+="<button type=\"button\" class=\"sym\" data-id=\""+r.id+"\" aria-pressed=\""+(on?"true":"false")+"\" aria-label=\""+ (r.kind==="gap"?"Skipped rungs":"aleph "+r.sup)+". "+nameFor(r)+"\">"+sym+"</button>";
+    html+="<div class=\"slot\">"+(on?"<span class=\"pill\">2<sup>ℵ₀</sup></span>":"")+"</div>";
+    html+="<p class=\"nm\">"+nameFor(r)+"</p>";
+    html+="</div>";
+  }
+  host.innerHTML=html;
+  var cur=byId(rung);
+  document.getElementById("eqnow").innerHTML="2<sup>ℵ₀</sup> = ℵ<sub>"+cur.sup+"</sub>";
+  document.getElementById("wch").setAttribute("aria-pressed", world==="ch"?"true":"false");
+  document.getElementById("wnot").setAttribute("aria-pressed", world==="not"?"true":"false");
+  var line=world==="ch"
+    ?"CH world · marker fixed · ZFC does not say this is the true one"
+    :"not-CH world · each stop is one consistent value · ZFC does not say which";
+  var detail=betweenFor(rung);
+  document.getElementById("lread").innerHTML="<div class=\"r1\"><b>2<sup>ℵ₀</sup></b> = ℵ<sub>"+cur.sup+"</sub></div><div class=\"r2\">"+line+(detail?" · "+detail:"")+"</div>";
+}
+function setWorld(w){
+  world=w==="not"?"not":"ch";
+  if(world==="ch")rung="a1";
+  else if(rung==="a1"||rung==="a0"||rung==="aw"||rung==="skip")rung="a2";
+  renderLadder();
+}
+function hintWhy(){
+  return "<b>Tap a bit.</b> Hold a cell to read it. The gold row is the flipped diagonal, and it matches no row.";
+}
+function hintLadder(){
+  return "<b>Tap a rung.</b> Hold one to read why the reals can or cannot sit there. CH fixes them on ℵ<sub>1</sub>. Not CH lets the marker move.";
+}
+function vibrate(){if(navigator.vibrate){try{navigator.vibrate(8);}catch(e){}}}
+function armHold(e, fn){
+  hx=e.clientX; hy=e.clientY; suppressClick=false;
+  clearTimeout(holdT);
+  holdT=setTimeout(function(){suppressClick=true; fn(); vibrate();}, 320);
+}
+function moveHold(e){
+  if(holdT&&Math.hypot(e.clientX-hx, e.clientY-hy)>10)clearTimeout(holdT);
+}
+
+var board=document.getElementById("board");
+board.addEventListener("pointerdown", function(e){
+  var b=btnFrom(e.target); if(!b)return;
+  var i=b.getAttribute("data-i"), j=b.getAttribute("data-j"), k=b.getAttribute("data-kind");
+  armHold(e, function(){explainCell(i,j,k);});
+});
+board.addEventListener("pointermove", moveHold);
+board.addEventListener("pointerup", function(){clearTimeout(holdT);});
+board.addEventListener("pointercancel", function(){clearTimeout(holdT);});
+board.addEventListener("pointerleave", function(){clearTimeout(holdT);});
+board.addEventListener("pointerover", function(e){
+  if(e.pointerType!=="mouse")return;
+  var b=btnFrom(e.target); if(!b)return;
+  explainCell(b.getAttribute("data-i"), b.getAttribute("data-j"), b.getAttribute("data-kind"));
+});
+board.addEventListener("click", function(e){
+  var b=btnFrom(e.target); if(!b)return;
+  var i=b.getAttribute("data-i"), j=b.getAttribute("data-j"), k=b.getAttribute("data-kind");
+  if(suppressClick){suppressClick=false; explainCell(i,j,k); return;}
+  if(k!=="esc")flip(+i,+j);
+  explainCell(i,j,k);
+});
+document.getElementById("add").addEventListener("click", addEscapee);
+document.getElementById("reset").addEventListener("click", resetList);
+document.getElementById("earlier").addEventListener("click", function(){
+  viewStart=Math.max(0, viewStart-capacity()); renderGrid();
+});
+document.getElementById("later").addEventListener("click", function(){
+  var cap=capacity(); viewStart=Math.min(rows.length-cap, viewStart+cap); renderGrid();
+});
+
+var ladder=document.getElementById("ladder");
+ladder.addEventListener("pointerdown", function(e){
+  var b=rungBtn(e.target); if(!b)return;
+  var id=b.getAttribute("data-id");
+  armHold(e, function(){document.getElementById("lwhy").innerHTML=whyRung(id, judge(id));});
+});
+ladder.addEventListener("pointermove", moveHold);
+ladder.addEventListener("pointerup", function(){clearTimeout(holdT);});
+ladder.addEventListener("pointercancel", function(){clearTimeout(holdT);});
+ladder.addEventListener("pointerleave", function(){clearTimeout(holdT);});
+ladder.addEventListener("click", function(e){
+  var b=rungBtn(e.target); if(!b)return;
+  var id=b.getAttribute("data-id");
+  if(suppressClick){suppressClick=false; document.getElementById("lwhy").innerHTML=whyRung(id, judge(id)); return;}
+  var res=place(id);
+  renderLadder();
+  document.getElementById("lwhy").innerHTML=whyRung(id, res);
+});
+document.getElementById("wch").addEventListener("click", function(){
+  setWorld("ch");
+  document.getElementById("lwhy").innerHTML=whyRung("a1", {ok:true,reason:"ok"});
+});
+document.getElementById("wnot").addEventListener("click", function(){
+  setWorld("not");
+  document.getElementById("lwhy").innerHTML=whyRung(rung, {ok:true,reason:"ok"});
+});
+window.addEventListener("resize", function(){renderGrid();});
+
+fresh();
+renderGrid();
+renderLadder();
+document.getElementById("why").innerHTML=hintWhy();
+document.getElementById("lwhy").innerHTML=hintLadder();
+
+window.__cont={
+  rows:function(){return rows.map(function(r){return r.slice();});},
+  escapee:function(){var o=[], j; for(j=0;j<rows.length;j++)o.push(escapeBit(j)); return o;},
+  allDiffer:function(){var i; for(i=0;i<rows.length;i++)if(escapeBit(i)===bit(i,i))return false; return rows.length>0;},
+  matches:function(){var i,j,n=rows.length,ok; for(i=0;i<n;i++){ok=true; for(j=0;j<n;j++)if(bit(i,j)!==escapeBit(j)){ok=false; break;} if(ok)return i;} return -1;},
+  flip:function(i,j){flip(i,j);},
+  add:function(){addEscapee();},
+  reset:function(){resetList();},
+  world:function(){return world;},
+  rung:function(){return rung;},
+  setWorld:function(w){setWorld(w);},
+  place:function(id){var res=place(id); renderLadder(); return res;},
+  judge:function(id){return judge(id);}
+};
+})();
+</script>
+</body>
+</html>
