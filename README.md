@@ -15,7 +15,6 @@ Zeros have been computer-checked to height 3·10¹² (Platt & Trudgian). A Lean 
 - [Zeta Circuit](https://fibonacciai.github.io/critical-line/pages/zeta-circuit.html)
 - [Hyperfold](https://fibonacciai.github.io/critical-line/pages/hyperfold.html)
 - [GRH map](https://fibonacciai.github.io/critical-line/pages/grh-map.html)
-- [Continuum](https://fibonacciai.github.io/critical-line/pages/continuum.html)
 
 `code/` has the page sources and the experiment notes and scripts. Python cache files are not included.
 
@@ -29,7 +28,6 @@ Zeros have been computer-checked to height 3·10¹² (Platt & Trudgian). A Lean 
 - zeta-circuit.html: build sheet for the LC board that rings at the zeros
 - hyperfold.html: the hypercube film
 - grh-map.html: which GRH-conditional results the Lean proof settled
-- continuum.html: Cantor's theorem, the continuum hypothesis, and Gödel's and Cohen's two consistent worlds
 
 ## code/
 - viz/: page sources and their scripts (lattice_hears.py, loops/)
