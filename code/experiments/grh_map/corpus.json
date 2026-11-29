@@ -1,0 +1,1672 @@
+{
+ "2610.40267": {
+  "id": "2610.40267v1",
+  "title": "Extreme values of Artin $L$-functions at $s=1$",
+  "abstract": "Let $K/\\mathbb{Q}$ be a Galois extension of number fields with Galois group $G$. Let $\u03c7$ be any character on $G$ and $\u03ba(\u03c7)$ be the leading coefficient of the Laurent series of the Artin $L$-function $L(s,\u03c7)$ at $s=1$. Cho, Lemke Oliver, and Zaman (2026) recently established a conditional bound for $\u03ba(\u03c7)$ assuming GRH for the Dedekind zeta function of $K$. Up to implied constants, we show that the extremal values of these bounds are attained for an infinite family of extensions $K/\\mathbb{Q}$ and all irreducible faithful characters $\u03c7$, provided $G$ is a regular Galois group over $\\mathbb{Q}$. All characters $\u03c7$ are permitted without restriction when $G$ is abelian, $A_n, S_n$, or any sporadic group. Our method removes the assumptions of GRH and Artin's holomorphy conjecture from an argument of Duke (2003) by following the strategy of Lemke Oliver, Thorner, and Zaman (2024) on the existence of extremal class numbers for number fields of arbitrary degree. Key ingredients include progress by D\u00e9bes (2017) towards Malle's conjecture, and an Artin $L$-function large sieve by Lemke Oliver and Smith (2024).",
+  "published": "2026-10-29",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2610.38884": {
+  "id": "2610.38884v2",
+  "title": "Serre's conjectures for $\\Q(\\sqrt{13})$",
+  "abstract": "The present article proves (assuming GRH and a minor technical result) the veracity of Serre's conjectures for the field $\\Q(\\sqrt{13})$. In doing so, we prove a ``reduction to level 1'' result that holds for any real quadratic field with narrow class number one. However we can only establish the needed base cases for $\\Q(\\sqrt{13})$.",
+  "published": "2026-10-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2610.25793": {
+  "id": "2610.25793v1",
+  "title": "Orders in the Euclidean Court",
+  "abstract": "Following Johnson, Queen, and Sevilla, we call an order $\\mathcal{O}$ in a number field $K$ \\textsf{generalized Euclidean} if for all $\u03b1,\u03b2\\in \\mathcal{O}$ with $\u03b2\\ne 0$ for which $\u03b1\\mathcal{O}+\u03b2\\mathcal{O}$ is a principal ideal of $\\mathcal{O}$, there are $\u03b3, \u03c1\\in \\mathcal{O}$ with $\u03b1=\u03b2\u03b3+ \u03c1$ and $|N_{K/\\mathbb{Q}}(\u03c1)| < |N_{K/\\mathbb{Q}}(\u03b2)|$. We prove that only finitely many quadratic orders are generalized Euclidean. Additionally, assuming GRH, we show that for each fixed $d > 1$ there are only finitely many integers $m$ for which $T^d-m$ is irreducible over $\\mathbb{Q}$ and $\\mathbb{Z}[m^{1/d}] = \\mathbb{Z}[T]/(T^d-m)$ is generalized Euclidean. When $d$ is even, we can remove the assumption of GRH.",
+  "published": "2026-10-19",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2610.24958": {
+  "id": "2610.24958v1",
+  "title": "Large values of derivatives of quadratic Dirichlet $L$-functions",
+  "abstract": "e study large values of fixed derivatives of quadratic Dirichlet $L$-functions on the real segment $1/2\\leq\u03c3\\leq1$. Assuming GRH, we prove lower bounds in terms of GCD sums and finite Euler products. At the central point, every fixed derivative order is compared with the same square-free GCD sum. In the mesoscopic band $\u03c3=1/2+A/\\log_2X$, a renormalized resonator estimates contributions from both halves of the differentiated approximate functional equation. The resulting lower bound has a relative error. On a smaller boundary scale, a common finite product appears in both contributions to this lower bound. This allows us to locate the crossover between their derivative weights. The coarser exponential bounds have constant $1$ at the center and $\\mathrm e^{-A}$ in the mesoscopic band. For fixed $1/2<\u03c3<1$, the lower bound includes the full typical logarithmic weight of the resonating Euler product. Burgess truncation improves the exponential constant when a shorter cutoff allows a longer resonator. Near the $1$-line, our lower bounds involve Dickman constants on the $1/\\log_2X$ scale. We also prove a uniform transition estimate outside a shrinking neighborhood of the central point. All results hold in the positive even subfamily of fundamental discriminants.",
+  "published": "2026-10-18",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2610.14257": {
+  "id": "2610.14257v1",
+  "title": "Bounds for the residue of Dedekind zeta functions under GRH and applications",
+  "abstract": "Let $\u03ba_{\\mathbb{K}}$ be the residue at $1$ of the Dedekind zeta function of a number field $\\mathbb{K}$. We prove explicit upper and lower bounds for $\u03ba_{\\mathbb{K}}$ under the Generalized Riemann Hypothesis (GRH). Previous explicit bounds of comparable generality are weaker and require a weak form of Artin's holomorphy conjecture: our bounds improve the constants while assuming only GRH for the relevant Dedekind zeta functions. The new lower bound enables all imaginary quadratic fields with class number $\\leq 2000$ to be detected (assuming GRH). Furthermore, we demonstrate that the upper bound can be significantly reduced when considering extensions of any fixed, nontrivial field.",
+  "published": "2026-10-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2609.30573": {
+  "id": "2609.30573v1",
+  "title": "Congruence obstructions in the refined Koblitz conjecture",
+  "abstract": "Let $E/\\mathbb{Q}$ be an elliptic curve. Zywina's refinement of Koblitz's conjecture predicts that there are infinitely many primes $p$ of good reduction for which $\\#E_p(\\mathbb{F}_p)$ is prime precisely when $E$ has no congruence obstruction. For non-CM elliptic curves over $\\mathbb{Q}$, we classify all primitive congruence obstructions. In particular, we show that a primitive obstruction of composite level can occur only at $6$, $10$, $14$, $15$, or $30$ and determine the corresponding Galois images. As a consequence, for non-CM elliptic curves, the existence of any congruence obstruction is detected by the mod $210$ Galois image, so the positivity of the Koblitz--Zywina constant is determined at level $210$. We also determine which primitive obstruction levels can occur simultaneously. Finally, we prove, assuming GRH, that if $E$ has no congruence obstruction, then for every $0<\u03ba<1/8$ there are infinitely many primes $p$ of good reduction for which the least prime divisor of $\\#E_p(\\mathbb{F}_p)$ is greater than $\u03ba\\log p$.",
+  "published": "2026-09-24",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2609.16807": {
+  "id": "2609.16807v1",
+  "title": "Extreme values of quadratic Hecke $L$-functions",
+  "abstract": "We study large values of quadratic Hecke $L$-functions in the conductor aspect. Let $K$ be a fixed number field, and assume GRH for its finite-order Hecke $L$-functions. In a fixed ray class component with conductor norm comparable to $X$, we prove that \\[ \\max_\u03c7L\\left(\\frac12+\\frac A{\\log_2X},\u03c7\\right) \\geq\\exp\\left\\{(e^{-A}+o(1)) \\sqrt{\\frac{\\log X\\log_3X}{\\log_2X}}\\right\\} \\] for every fixed $A\\geq0$. Every fixed smaller constant is attained by at least $X^{1-o(1)}$ characters. The same count holds at a suitably slowly moving threshold approaching the displayed constant. The combinatorial input is a sparse squarefree G\u00e1l set of cardinality $N$, retaining the known leading constant $2$ and having square multiplicative energy $N^{2+o(1)}$. The energy bound reflects the low degree of the associated Boolean polynomial. Together with the resonance estimate, it yields the abundance bound. We also prove unconditional analogues for quadratic characters with prime conductor away from one fixed place over any global function field of odd characteristic. Finally, we give bounds in the fixed strip and at $s=1$, including the dependence on the residue of the Dedekind zeta function and the prescribed local factors.",
+  "published": "2026-09-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2609.01101": {
+  "id": "2609.01101v1",
+  "title": "Sharp lower bounds for shifted moments of Dedekind zeta functions",
+  "abstract": "Let $K_1,\\cdots,K_r$ be fixed number fields, and let $L$ be the compositum of their Galois closures. Assuming GRH for $\u03b6_L$, we prove a sharp lower bound for products of shifted Dedekind zeta functions on the critical line, for arbitrary fixed positive real exponents and uniformly for shifts of size at most $T/2$. The correlation factor is expressed as a product of Dedekind zeta functions of the fixed fields of double-coset stabilisers in $\\textrm{Gal}(L/\\mathbb{Q})$. Combined with the corresponding upper bound by the authors, determines the order of magnitude of these shifted moments for both Galois and non-Galois fields.",
+  "published": "2026-09-01",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2608.23500": {
+  "id": "2608.23500v4",
+  "title": "Logarithmic Chowla Correlations Across All Shift Scales",
+  "abstract": "Let $\u03bb(n)=(-1)^{\u03a9(n)}$ be the Liouville function. We prove a fixed power-logarithmic bound for its logarithmically weighted two-point correlations across the full shift range. There is an absolute $c>0$ such that every sufficiently large $x$ admits a single set $\\mathcal E_x\\subseteq[1,x]$ with $|\\mathcal E_x\\cap[1,H]|\\ll_A H(\\log x)^{-A}$ $(1\\le H\\le x)$ for every fixed $A>0$, while $\\max_{\\substack{1\\le h\\le x\\ h\\notin\\mathcal E_x}}\\sup_{1\\le y\\le x}\\left|\\sum_{n\\le y}\\frac{\u03bb(n)\u03bb(n+h)}{n}\\right|\\ll(\\log x)^{1-c}$. The same exceptional-set formulation extends, without an upper cutoff, to all positive integer shifts. Earlier full-range theorems average over the shift; here a fixed saving holds pointwise outside one set whose density in every initial segment is smaller than every fixed negative power of $\\log x$. The new middle-scale argument combines a general-good-modulus Liouville deletion lemma with a linear bad-modulus score, a progression Fourier estimate, and a Mellin-localized dilation that separates divisor-dependent endpoints. Maximal fixed-moment bounds evacuate the low prefix and control the long-shift range. Assuming GRH for primitive Dirichlet $L$-functions, we also prove, uniformly for $h\\in\\mathbb N$ and $1\\le y\\le x$, $\\left|\\sum_{n\\le y}\\frac{\u03bb(n)\u03bb(n+h)}{n}\\right|\\le\\log(2\\min{h,y})+O((\\log x)^{1-c_{\\mathrm G}})$ for an absolute $c_{\\mathrm G}>0$, with no exceptional shifts.",
+  "published": "2026-08-24",
+  "cats": [
+   "math.NT",
+   "cs.DM",
+   "math.CA"
+  ]
+ },
+ "2608.12709": {
+  "id": "2608.12709v2",
+  "title": "Uniform bounds on prime levels of abelian division fields of elliptic curves over number fields without rationally defined CM",
+  "abstract": "Enrique Gonz\u00e1lez-Jim\u00e9nez and \u00c1lvaro Lozano-Robledo proved that there exists a uniform bound on the levels $n$ for which the $n$-division field $\\mathbb{Q}\\left(E\\left[n\\right]\\right) / \\mathbb{Q}$ of an elliptic curve $E/\\mathbb{Q}$ defined over $\\mathbb{Q}$ is abelian. Assuming GRH (Generalized Riemann Hypothesis), Allen and Genao partially generalized this result by restricting to prime levels while allowing arbitrary number fields without rationally defined CM. In this paper, we remove the GRH assumption and prove that the property established by Allen and Genao is in fact equivalent to the absence of rationally defined CM.",
+  "published": "2026-08-13",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2607.01703": {
+  "id": "2607.01703v1",
+  "title": "On Euclidean systems of ray classes",
+  "abstract": "Lenstra introduced the notion of Euclidean ideal classes, and Treatman extended it to Euclidean systems. In this paper, we formulate Euclidean systems for ray classes, and study their basic properties. In particular, we show that every Euclidean system of ray classes generates the corre sponding ray class group. We further prove, assuming GRH, that if $K$ is a totally real Galois number field of degree $n\\ge 3$ and $p$ is an odd ratio nal prime which does not split completely in $K$, then for every $N>0$, every generating set of the ray class group $Cl_K^{(p)^N}$ with modulus $(p)^N$ is a Euclidean system.",
+  "published": "2026-07-02",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2512.20066": {
+  "id": "2512.20066v2",
+  "title": "One-level density of zeros of $\u0393_1(q)$ $L$-functions",
+  "abstract": "We study the one-level density of zeros for a family of $\u0393_1(q)$ $L$-functions. Assuming GRH, we are able to extend the support of the Fourier transform of the test function to $\\left(-\\frac{8}{3},\\frac{8}{3}\\right)$ and verify the Katz-Sarnak prediction for our unitary family. As an application, we obtain that the proportion of forms in the family with non-vanishing at the central point is at least $62.5\\%$, assuming GRH. This is the highest non-vanishing proportion for any family associated with a unitary group. Moreover, this result indicates that the structural properties of $L$-functions play a more important role in extending the support than the associated symmetry group.",
+  "published": "2025-12-23",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2509.01602": {
+  "id": "2509.01602v1",
+  "title": "Joint equidistribution of newforms",
+  "abstract": "Let $Y_1$ be a compact arithmetic hyperbolic surface associated to a maximal quaternion order, let $Y_q$ be a cover associated to an Eichler suborder of prime level $q$, and let $\u03b9_q$ be embedding of $Y_q$ as the Hecke correspondence into $Y_1 \\times Y_1$. Let $\u03bc_1$ and $\u03bc_q$ be the invariant probability measures on $Y_1$ and $Y_q$, respectively. If $F$ is a newform on $Y_q$, we conjecture that the pushforward measure $(\u03b9_q)_\\ast(\\lvert F \\rvert^2 \u03bc_q)$ converges weakly to the uniform measure $\u03bc_1 \\times \u03bc_1$, as $q$ tends to infinity. We prove this conjecture with an effective rate of equidistribution, assuming GRH.",
+  "published": "2025-09-01",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2505.06213": {
+  "id": "2505.06213v2",
+  "title": "Determining monogenity of pure cubic number fields using elliptic curves",
+  "abstract": "We study monogenity of pure cubic number fields by means of Selmer groups of certain elliptic curves. A cubic number field with discriminant $D$ determines a unique nontrivial $\\mathbb{F}_3$-orbit in the first cohomology group of the elliptic curve $E^D: y^2 = 4x^3 + D$ with respect to a certain 3-isogeny $\u03c6$. Orbits corresponding to monogenic fields must lie in the soluble part of the Selmer group $S^\u03c6(E^D/\\mathbb{Q})$, and this gives a criterion to discard monogenity. From this, we can derive bounds on the number of monogenic cubic fields in terms of the rank of the elliptic curve. We can also determine the monogenity of many concrete pure cubic fields assuming GRH.",
+  "published": "2025-05-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2412.17199": {
+  "id": "2412.17199v1",
+  "title": "On Shusterman's Goldbach-type problem for sign patterns of the Liouville function",
+  "abstract": "Let $\u03bb$ be the Liouville function. Assuming the Generalised Riemann Hypothesis for Dirichlet $L$-functions (GRH), we show that for every sufficiently large even integer $N$ there are $a,b \\geq 1$ such that $$ a+b = N \\text{ and } \u03bb(a) = \u03bb(b) = -1. $$ This conditionally answers an analogue of the binary Goldbach problem for the Liouville function, posed by Shusterman. The latter is a consequence of a quantitative lower bound on the frequency of sign patterns attained by $(\u03bb(n),\u03bb(N-n))$, for sufficiently large primes $N$. We show, assuming GRH, that there is a constant $C > 0$ such that for each pattern $(\u03b7_1,\u03b7_2) \\in \\{-1,+1\\}^2$ and each prime $N \\geq N_0$, $$ |\\{n < N : (\u03bb(n),\u03bb(N-n)) = (\u03b7_1,\u03b7_2)\\}| \\gg N e^{-C(\\log \\log N)^{6}}. $$ The proof makes essential use of the Pierce expansion of rational numbers $n/N$, which may be of interest in other binary problems.",
+  "published": "2024-12-23",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2408.12723": {
+  "id": "2408.12723v3",
+  "title": "Murmurations and ratios conjectures",
+  "abstract": "We introduce a new method for studying murmurations, based on random matrix theory. With this method, we exhibit murmurations or similar phenomena: assuming ratios conjectures, for elliptic curves ordered by height, quadratic twists of a fixed elliptic curve, and the inverse Mellin transform of the shifted second moment of $\u03b6'/\u03b6$ on vertical lines; assuming GRH, for primitive quadratic Dirichlet characters, and holomorphic modular forms of prime level tending to infinity with sign and weight fixed; and unconditionally the inverse Mellin transform of the shifted second moment of $\u03b6$ on vertical lines. We also present a generalization of our approach which relies only on the approximate functional equation in place of ratios conjectures.",
+  "published": "2024-08-22",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2408.09050": {
+  "id": "2408.09050v3",
+  "title": "On the Density of Low Lying Zeros of a Large Family of Automorphic $L$-functions",
+  "abstract": "Under the generalized Riemann Hypothesis (GRH), Baluyot, Chandee, and Li nearly doubled the range in which the density of low lying zeros predicted by Katz and Sarnak is known to hold for a large family of automorphic $L$-functions with orthogonal symmetry. We generalize their main techniques to the study of higher centered moments of the one-level density of this family, leading to better results on the behavior near the central point. Numerous technical obstructions emerge that are not present in the one-level density. Averaging over the level of the forms and assuming GRH, we prove the density predicted by Katz and Sarnak holds for the $n$-th centered moments for test functions whose Fourier transform is compactly supported in $(-\u03c3, \u03c3)$ for $\u03c3~=~\\min\\left\\{3/2(n-1), 4/(2n-\\mathbf{1}_{2\\nmid n})\\right\\}$. For $n=3$, our results improve the previously best known $\u03c3=2/3$ to $\u03c3=3/4$. We also prove the two-level density agrees with the Katz-Sarnak density conjecture for test functions whose Fourier transform is compactly supported in $\u03c3_1 = 3/2$ and $\u03c3_2 = 5/6$, respectively, extending the previous best known sum of supports $\u03c3_1 + \u03c3_2 = 2$. This work is the first evidence of an interesting new phenomenon: by taking different test functions, we are able to extend the range in which the Katz-Sarnak density predictions hold. The techniques we develop can be applied to understanding quantities related to this family containing sums over multiple primes.",
+  "published": "2024-08-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2311.17231": {
+  "id": "2311.17231v1",
+  "title": "The Counting function for Elkies primes",
+  "abstract": "Let $E$ be an elliptic curve over a finite field $\\mathbb{F}_q$ where $q$ is a prime power. The Schoof--Elkies--Atkin (SEA) algorithm is a standard method for counting the number of $\\mathbb{F}_q$-points on $E$. The asymptotic complexity of the SEA algorithm depends on the distribution of the so-called Elkies primes. Assuming GRH, we prove that the least Elkies prime is bounded by $(2\\log 4q+4)^2$ when $q\\geq 10^9$. This is the first such explicit bound in the literature. Previously, Satoh and Galbraith established an upper bound of $O((\\log q)^{2+\\varepsilon})$. Let $N_E(X)$ denote the number of Elkies primes less than $X$. Assuming GRH, we also show $$ N_E(X)=\\frac{\u03c0(X)}{2}+O\\left(\\frac{\\sqrt{X}(\\log qX)^2}{\\log X}\\right)\\,. $$",
+  "published": "2023-11-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2310.07873": {
+  "id": "2310.07873v1",
+  "title": "Stability under scaling in the local phases of multiplicative functions",
+  "abstract": "We introduce a strategy to tackle some known obstructions of current approaches to the Fourier uniformity conjecture. Assuming GRH, we then show the conjecture holds for intervals of length at least $(\\log X)^{\u03c8(X)}$, with $\u03c8(X) \\rightarrow \\infty$ an arbitrarily slowly growing function of $X$. We expect the methods should adapt to nilsequences, thus also showing that the Generalised Riemann Hypothesis implies close to exponential growth in the sign patterns of the Liouville function.",
+  "published": "2023-10-11",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2306.03051": {
+  "id": "2306.03051v2",
+  "title": "Computing supersingular endomorphism rings using inseparable endomorphisms",
+  "abstract": "We give an algorithm for computing an inseparable endomorphism of a supersingular elliptic curve $E$ defined over $\\mathbb F_{p^2}$, which, conditional on GRH, runs in expected $O(p^{1/2}(\\log p)^2(\\log\\log p)^3)$ bit operations and requires $O((\\log p)^2)$ storage. This matches the time and storage complexity of the best conditional algorithms for computing a nontrivial supersingular endomorphism, such as those of Eisentr\u00e4ger-Hallgren-Leonardi-Morrison-Park and Delfs-Galbraith. Unlike these prior algorithms, which require two paths from $E$ to a curve defined over $\\mathbb F_p$, the algorithm we introduce only requires one; thus when combined with the algorithm of Corte-Real Santos-Costello-Shi, our algorithm will be faster in practice. Moreover, our algorithm produces endomorphisms with predictable discriminants, enabling us to prove properties about the orders they generate. With two calls to our algorithm, we can provably compute a Bass suborder of $\\operatorname{End}(E)$. This result is then used in an algorithm for computing a basis for $\\operatorname{End}(E)$ with the same time complexity, assuming GRH. We also argue that $\\operatorname{End}(E)$ can be computed using $O(1)$ calls to our algorithm along with polynomial overhead, conditional on a heuristic assumption about the distribution of the discriminants of these endomorphisms. Conditional on GRH and this additional heuristic, this yields a $O(p^{1/2}(\\log p)^2(\\log\\log p)^3)$ algorithm for computing $\\operatorname{End}(E)$ requiring $O((\\log p)^2)$ storage.",
+  "published": "2023-06-05",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2303.14043": {
+  "id": "2303.14043v1",
+  "title": "Two problems on the distribution of Carmichael's lambda function",
+  "abstract": "Let $\u03bb(n)$ denote the exponent of the multiplicative group modulo $n$. We show that when $q$ is odd, each coprime residue class modulo $q$ is hit equally often by $\u03bb(n)$ as $n$ varies. Under the stronger assumption that $\\gcd(q,6)=1$, we prove that equidistribution persists throughout a Siegel--Walfisz-type range of uniformity. By similar methods we show that $\u03bb(n)$ obeys Benford's leading digit law with respect to natural density. Moreover, if we assume GRH, then Benford's law holds for the order of $a$ mod $n$, for any fixed integer $a\\notin \\{0,\\pm 1\\}$.",
+  "published": "2023-03-24",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2202.07961": {
+  "id": "2202.07961v4",
+  "title": "Identity Testing for Radical Expressions",
+  "abstract": "We study the Radical Identity Testing problem (RIT): Given an algebraic circuit representing a polynomial $f\\in \\mathbb{Z}[x_1, \\ldots, x_k]$ and nonnegative integers $a_1, \\ldots, a_k$ and $d_1, \\ldots,$ $d_k$, written in binary, test whether the polynomial vanishes at the real radicals $\\sqrt[d_1]{a_1}, \\ldots,\\sqrt[d_k]{a_k}$, i.e., test whether $f(\\sqrt[d_1]{a_1}, \\ldots,\\sqrt[d_k]{a_k}) = 0$. We place the problem in coNP assuming the Generalised Riemann Hypothesis (GRH), improving on the straightforward PSPACE upper bound obtained by reduction to the existential theory of reals. Next we consider a restricted version, called $2$-RIT, where the radicals are square roots of prime numbers, written in binary. It was known since the work of Chen and Kao that $2$-RIT is at least as hard as the polynomial identity testing problem, however no better upper bound than PSPACE was known prior to our work. We show that $2$-RIT is in coRP assuming GRH and in coNP unconditionally. Our proof relies on theorems from algebraic and analytic number theory, such as the Chebotarev density theorem and quadratic reciprocity.",
+  "published": "2022-02-16",
+  "cats": [
+   "cs.CC",
+   "cs.LO",
+   "cs.SC"
+  ]
+ },
+ "2201.01885": {
+  "id": "2201.01885v2",
+  "title": "Moments and One level density of sextic Hecke $L$-functions of $\\mathbb{Q}(\u03c9)$",
+  "abstract": "In this paper, we study moments of central values of sextic Hecke $L$-functions of $\\mathbb{Q}(\u03c9)$ and one level density result for the low-lying zeros of sextic Hecke $L$-functions of $\\mathbb{Q}(\u03c9)$. As a corollary, we deduce that, assuming GRH, at least $2/45$ of the members of the sextic family do not vanish at $s=1/2$.",
+  "published": "2022-01-06",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2104.11175": {
+  "id": "2104.11175v1",
+  "title": "The size of arboreal images, I: exponential lower bounds for PCF and unicritical polynomials",
+  "abstract": "Let $f$ be a polynomial over a global field $K$. For each $\u03b1$ in $K$ and $N$ in $\\mathbb{Z}_{\\geq 0}$ denote by $K_N(f,\u03b1)$ the arboreal field $K(f^{-N}(\u03b1))$ and by $D_N(f,\u03b1)$ its degree over $K$. It is conjectured that $D_N(f,\u03b1)$ should grow as a double exponential function of $N$, unless $f$ is post-critically finite (PCF), in which case there are examples like $D_N(x^2,\u03b1) \\leq 4^{N}$. There is evidence conditionally on Vojta's conjecture. However, before the present work, no unconditional non-trivial lower bound was known for post-critically infinite $f$. In the case $f$ is PCF, no non-trivial lower bound was known, not even under Vojta's conjecture. In this paper we give two simple methods that turn the finiteness of the critical orbit into an exploitable feature, also in the post-critically infinite case. First, assuming GRH for number fields, we establish for all PCF polynomials $f$ of degree at least $2$ and all $\u03b1$ outside of the critical orbits of $f$, the existence of a positive constant $c(f,\u03b1)$ such that $$D_N(f,\u03b1) \\geq \\text{exp}(c(f,\u03b1)N), $$ for all $N$, which is sharp up to, possibly, improve the constant $c(f,\u03b1)$. Second, we show unconditionally that if $f$ is post-critically infinite over any number field $K$ and unicritical, then, for each $\u03b1$ in $K$, there exists a positive constant $c(f,\u03b1)$ such that $$D_N(f,\u03b1) \\geq \\text{exp}(c(f,\u03b1)N), $$ for all $N$. The main input here is to work modulo a suitably chosen prime and use a construction available for PCF unicritical polynomials with periodic critical orbit.",
+  "published": "2021-04-22",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2011.12089": {
+  "id": "2011.12089v1",
+  "title": "Normal CM-fields with class number one",
+  "abstract": "We show that assuming the generalized Riemann hypothesis there are no normal CM-fields with class number one of degree 64 and 96. This is done by constructing complete tables of normal CM-fields using discriminant bounds of Lee--Kwon. This solves the class number one problem for normal CM-fields assuming GRH. Using the same technique to solve the relative class number one problem in degrees 16, 32, 56 and 82, also the corresponding relative class number one problem is solved assuming GRH.",
+  "published": "2020-11-24",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2010.01789": {
+  "id": "2010.01789v2",
+  "title": "Composite values of shifted exponentials",
+  "abstract": "A well-known open problem asks to show that $2^n+5$ is composite for almost all values of $n$. This was proposed by Gil Kalai as a possible Polymath project, and was posed originally by Christopher Hooley. We show that, assuming GRH and a form of the pair correlation conjecture, the answer to this problem is affirmative. We in fact do not need the full power of the pair correlation conjecture, and it suffices to assume a generalization of the Brun-Titchmarsh inequality for the Chebotarev density theorem that is implied by it. Our methods apply to any shifted exponential sequence of the form $a^n-b$ and show that, under the same assumptions, such numbers are $k$-almost primes for a density $0$ of natural numbers $n$. Furthermore, we show that $a^p-b$ is composite for almost all primes $p$ whenever $(a, b) \\neq (2, 1)$.",
+  "published": "2020-10-05",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2007.13179": {
+  "id": "2007.13179v2",
+  "title": "Cyclotomic Identity Testing and Applications",
+  "abstract": "We consider the cyclotomic identity testing (CIT) problem: given a polynomial $f(x_1,\\ldots,x_k)$, decide whether $f(\u03b6_n^{e_1},\\ldots,\u03b6_n^{e_k})$ is zero, where $\u03b6_n = e^{2\u03c0i/n}$ is a primitive complex $n$-th root of unity and $e_1,\\ldots,e_k$ are integers, represented in binary. When $f$ is given by an algebraic circuit, we give a randomized polynomial-time algorithm for CIT assuming the generalised Riemann hypothesis (GRH), and show that the problem is in coNP unconditionally. When $f$ is given by a circuit of polynomially bounded degree, we give a randomized NC algorithm. In case $f$ is a linear form we show that the problem lies in NC. Towards understanding when CIT can be solved in deterministic polynomial-time, we consider so-called diagonal depth-3 circuits, i.e., polynomials $f=\\sum_{i=1}^m g_i^{d_i}$, where $g_i$ is a linear form and $d_i$ a positive integer given in unary. We observe that a polynomial-time algorithm for CIT on this class would yield a sub-exponential-time algorithm for polynomial identity testing. However, assuming GRH, we show that if the linear forms~$g_i$ are all identical then CIT can be solved in polynomial time. Finally, we use our results to give a new proof that equality of compressed strings, i.e., strings presented using context-free grammars, can be decided in randomized NC.",
+  "published": "2020-07-26",
+  "cats": [
+   "cs.CC",
+   "cs.SC"
+  ]
+ },
+ "2006.01257": {
+  "id": "2006.01257v1",
+  "title": "Steinberg homology, modular forms, and real quadratic fields",
+  "abstract": "We compare the homology of a congruence subgroup Gamma of GL_2(Z) with coefficients in the Steinberg modules over Q and over E, where E is a real quadratic field. If R is any commutative base ring, the last connecting homomorphism psi_{Gamma,E} in the long exact sequence of homology stemming from this comparison has image in H_0(Gamma, St(Q^2;R)) generated by classes z_\u03b2indexed by beta in E \\ Q. We investigate this image. When R=C, H_0(Gamma, St(Q^2;C)) is isomorphic to a space of classical modular forms of weight 2, and the image lies inside the cuspidal part. In this case, z_beta is closely related to periods of modular forms over the geodesic in the upper half plane from beta to its conjugate beta'. Assuming GRH we prove that the image of $\u03c8_{\u0393,E}$ equals the entire cuspidal part. When R=Z, we have an integral version of the situation. We define the cuspidal part of the Steinberg homology, H_0^cusp(Gamma, St(Q^2;Z)). Assuming GRH we prove that for any congruence subgroup, psi_{Gamma,E} always has finite index in H_0^cusp(Gamma, St(Q^2;Z)), and if Gamma=Gamma_1(N)^pm or \u0393_1(N), then the image is all of H_0^cusp(Gamma, St(Q^2;Z)). If Gamma=Gamma_0(N)^pm or Gamma_0(N), we prove (still assuming GRH) an upper bound for the size of H_0^cusp(Gamma, St(Q^2;Z))/image(psi_{Gamma,E}). We conjecture that the results in this paragraph are true unconditionally. We also report on extensive computations of the image of psi_{Gamma,E} that we made for Gamma=Gamma_0(N)^pm and Gamma=Gamma_0(N). Based on these computations, we believe that the image of psi_{Gamma,E} is not all of H_0^cusp(Gamma, St(Q^2;Z)) for these groups, for general N.",
+  "published": "2020-06-01",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2005.10354": {
+  "id": "2005.10354v4",
+  "title": "Variants of Lehmer's speculation for newforms",
+  "abstract": "In the spirit of Lehmer's unresolved speculation on the nonvanishing of Ramanujan's tau-function, it is natural to ask whether a fixed integer is a value of $\u03c4(n)$ or is a Fourier coefficient $a_f(n)$ of any given newform $f(z)$. We offer a method, which applies to newforms with integer coefficients and trivial residual mod 2 Galois representation, that answers this question for odd integers. We determine infinitely many spaces for which the primes $3\\leq \\ell\\leq 37$ are not absolute values of coefficients of newforms with integer coefficients. For $\u03c4(n)$ with $n>1$, we prove that $$\u03c4(n)\\not \\in \\{\\pm 1, \\pm 3, \\pm 5, \\pm 7, \\pm 13, \\pm 17, -19, \\pm 23, \\pm 37, \\pm 691\\},$$ and assuming GRH we show for primes $\\ell$ that $$\u03c4(n)\\not \\in \\left \\{ \\pm \\ell\\ : \\ 41\\leq \\ell\\leq 97 \\ {\\textrm{with}}\\ \\left(\\frac{\\ell}{5}\\right)=-1\\right\\} \\cup \\left \\{ -11, -29, -31, -41, -59, -61, -71, -79, -89\\right\\}. $$ We also obtain sharp lower bounds for the number of prime factors of such newform coefficients. In the weight aspect, for powers of odd primes $\\ell$, we prove that $\\pm \\ell^m$ is not a coefficient of any such newform $f$ with weight $2k>M^{\\pm}(\\ell,m)=O_{\\ell}(m)$ and even level coprime to $\\ell,$ where $M^{\\pm}(\\ell,m)$ is effectively computable.",
+  "published": "2020-05-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2003.01253": {
+  "id": "2003.01253v1",
+  "title": "The absolute discriminant of the endomorphism ring of most reductions of a non-CM elliptic curve is close to maximal",
+  "abstract": "Let $E/\\mathbb{Q}$ be a non-CM elliptic curve. Assuming GRH, we prove that, for a set of primes $p$ of density $1$, the absolute discriminant of the $\\mathbb{F}_p$-endomorphism ring of the reduction of $E$ modulo $p$ is close to maximal.",
+  "published": "2020-03-02",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1807.03607": {
+  "id": "1807.03607v1",
+  "title": "A mod p variant of the Andr\u00e9-Oort conjecture",
+  "abstract": "We state and prove a variant of the Andr\u00e9-Oort conjecture for the product of 2 modular curves in positive characteristic, assuming GRH for quadratic fields.",
+  "published": "2018-07-10",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1804.09850": {
+  "id": "1804.09850v1",
+  "title": "Explicit Bounds for $L$-Functions on the Edge of the Critical Strip",
+  "abstract": "Assuming GRH and the Ramanujan-Petersson conjecture we prove explicit bounds for $L(1,f)$ for a large class of $L$-functions $L(s,f)$, which includes $L$-functions attached to automorphic cuspidal forms on $GL(n)$. The proof generalizes work of Lamzouri, Li and Soundararajan. Furthermore, the main results improve the classical bounds of Littlewood \\[(1+o(1))\\left(\\frac{12e^\u03b3}{\u03c0^2}\\log\\log C(f)\\right)^{-d} \\leq |L(1,f)|\\leq (1+o(1))\\Big(2e^\u03b3\\log\\log C(f)\\Big)^d,\\] where $C(f)$ is the analytic conductor of $L(s,f)$.",
+  "published": "2018-04-26",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1802.06193": {
+  "id": "1802.06193v3",
+  "title": "The least prime ideal in a given ideal class",
+  "abstract": "Let $K$ be a number field with the discriminant $D_K$ and the class number $h_{K}$, which has bounded degree over $\\mathbb{Q}$. By assuming GRH, we prove that every ideal class of $K$ contains a prime ideal with norm less than $h_{K}^2\\log(D_K)^{2}$ and also all but $o(h_K)$ of them have a prime ideal with norm less than $h_{K}\\log(D_K)^{2+\u03b5}$. For imaginary quadratic fields $K=\\mathbb{Q}(\\sqrt{D})$, by assuming Conjecture~\\ref{piarcor} (a weak version of the pair correlation conjecure), we improve our bounds by removing a factor of $\\log(D)$ from our bounds and show that these bounds are optimal.",
+  "published": "2018-02-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1710.08914": {
+  "id": "1710.08914v1",
+  "title": "Primes represented by positive definite binary quadratic forms",
+  "abstract": "Let $f$ be a primitive positive definite integral binary quadratic form of discriminant $-D$ and let $\u03c0_f(x)$ be the number of primes up to $x$ which are represented by $f$. We prove several types of upper bounds for $\u03c0_f(x)$ within a constant factor of its asymptotic size: unconditional, conditional on the Generalized Riemann Hypothesis (GRH), and for almost all discriminants. The key feature of these estimates is that they hold whenever $x$ exceeds a small power of $D$ and, in some cases, this range of $x$ is essentially best possible. In particular, if $f$ is reduced then this optimal range of $x$ is achieved for almost all discriminants or by assuming GRH. We also exhibit an upper bound for the number of primes represented by $f$ in a short interval and a lower bound for the number of small integers represented by $f$ which have few prime factors.",
+  "published": "2017-10-24",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1709.09637": {
+  "id": "1709.09637v2",
+  "title": "An effective Chebotarev density theorem for families of number fields, with an application to $\\ell$-torsion in class groups",
+  "abstract": "We prove a new effective Chebotarev density theorem for Galois extensions $L/\\mathbb{Q}$ that allows one to count small primes (even as small as an arbitrarily small power of the discriminant of $L$); this theorem holds for the Galois closures of \"almost all\" number fields that lie in an appropriate family of field extensions. Previously, applying Chebotarev in such small ranges required assuming the Generalized Riemann Hypothesis. The error term in this new Chebotarev density theorem also avoids the effect of an exceptional zero of the Dedekind zeta function of $L$, without assuming GRH. We give many different \"appropriate families,\" including families of arbitrarily large degree. To do this, we first prove a new effective Chebotarev density theorem that requires a zero-free region of the Dedekind zeta function. Then we prove that almost all number fields in our families yield such a zero-free region. The innovation that allows us to achieve this is a delicate new method for controlling zeroes of certain families of non-cuspidal $L$-functions. This builds on, and greatly generalizes the applicability of, work of Kowalski and Michel on the average density of zeroes of a family of cuspidal $L$-functions. A surprising feature of this new method, which we expect will have independent interest, is that we control the number of zeroes in the family of $L$-functions by bounding the number of certain associated fields with fixed discriminant. As an application of the new Chebotarev density theorem, we prove the first nontrivial upper bounds for $\\ell$-torsion in class groups, for all integers $\\ell \\geq 1$, applicable to infinite families of fields of arbitrarily large degree.",
+  "published": "2017-09-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1609.06563": {
+  "id": "1609.06563v1",
+  "title": "Quadratic forms representing all integers coprime to 3",
+  "abstract": "Following Bhargava and Hanke's celebrated 290-theorem, we prove a universality theorem for all positive-definite integer-valued quadratic forms that represent all positive integers coprime to $3$. In particular, if a positive-definite quadratic form represents all positive integers coprime to $3$ and $\\leq 290$, then it represents all positive integers coprime to $3$. We use similar methods to those used by Rouse to prove (assuming GRH) that a positive-definite quadratic form representing every odd integer between $1$ and $451$ represents all positive odd integers.",
+  "published": "2016-09-21",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1407.7186": {
+  "id": "1407.7186v1",
+  "title": "Bounded gaps between primes with a given primitive root, II",
+  "abstract": "Let $m$ be a natural number, and let $\\mathcal{Q}$ be a set containing at least $\\exp(C m)$ primes. We show that one can find infinitely many strings of $m$ consecutive primes each of which has some $q\\in\\mathcal{Q}$ as a primitive root, all lying in an interval of length $O_{\\mathcal{Q}}(\\exp(C'm))$. This is a bounded gaps variant of a theorem of Gupta and Ram Murty. We also prove a result on an elliptic analogue of Artin's conjecture. Let $E/\\mathbb{Q}$ be an elliptic curve with an irrational $2$-torsion point. Assume GRH. Then for every $m$, there are infinitely many strings of $m$ consecutive primes $p$ for which $E(\\mathbb{F}_p)$ is cyclic, all lying an interval of length $O_E(\\exp(C'' m))$. If $E$ has CM, then the GRH assumption can be removed. Here $C$, $C'$, and $C''$ are absolute constants.",
+  "published": "2014-07-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1407.1375": {
+  "id": "1407.1375v3",
+  "title": "Zeros of Dedekind zeta functions under GRH",
+  "abstract": "Assuming GRH, we prove an explicit upper bound for the number of zeros of a Dedekind zeta function having imaginary part in $[T-a,T+a]$. We also prove a bound for the multiplicity of the zeros.",
+  "published": "2014-07-05",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1309.4030": {
+  "id": "1309.4030v2",
+  "title": "Perfect powers expressible as sums of two fifth or seventh powers",
+  "abstract": "We show that the generalized Fermat equations with signatures (5,5,7), (5,5,19), and (7,7,5) (and unit coefficients) have no non-trivial primitive integer solutions. Assuming GRH, we also prove the nonexistence of non-trivial primitive integer solutions for the signatures (5,5,11), (5,5,13), and (7,7,11). The main ingredients for obtaining our results are descent techniques, the method of Chabauty-Coleman, and the modular approach to Diophantine equations.",
+  "published": "2013-09-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1305.0035": {
+  "id": "1305.0035v1",
+  "title": "Computing the residue of the Dedekind zeta function",
+  "abstract": "Assuming the Generalized Riemann Hypothesis, Bach has shown that one can calculate the residue of the Dedekind zeta function of a number field K by a clever use of the splitting of primes p < X, with an error asymptotically bounded by 8.33 log D_K/(\\sqrt{X}\\log X), where D_K is the absolute value of the discriminant of K. Guided by Weil's explicit formula and still assuming GRH, we make a different use of the splitting of primes and thereby improve Bach's constant to 2.33. This results in substantial speeding of one part of Buchmann's class group algorithm.",
+  "published": "2013-04-30",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1304.5910": {
+  "id": "1304.5910v1",
+  "title": "On fixed-polynomial size circuit lower bounds for uniform polynomials in the sense of Valiant",
+  "abstract": "Assuming the Generalised Riemann Hypothesis (GRH), we show that for all k, there exist polynomials with coefficients in $\\MA$ having no arithmetic circuits of size O(n^k) over the complex field (allowing any complex constant). We also build a family of polynomials that can be evaluated in AM having no arithmetic circuits of size O(n^k). Then we investigate the link between fixed-polynomial size circuit bounds in the Boolean and arithmetic settings. In characteristic zero, it is proved that $\\NP \\not\\subset \\size(n^k)$, or $\\MA \\subset \\size(n^k)$, or NP=MA imply lower bounds on the circuit size of uniform polynomials in n variables from the class VNP over the complex field, assuming GRH. In positive characteristic p, uniform polynomials in VNP have circuits of fixed-polynomial size if and only if both VP=VNP over F_p and Mod_pP has circuits of fixed-polynomial size.",
+  "published": "2013-04-22",
+  "cats": [
+   "cs.CC"
+  ]
+ },
+ "1208.4069": {
+  "id": "1208.4069v2",
+  "title": "Moments of L'(1/2) in the Family of Quadratic Twists",
+  "abstract": "We prove the asymptotic formulae for several moments of derivatives of GL(2) L-functions over quadratic twists. The family of L-functions we consider has root number fixed to -1 and odd orthogonal symmetry. Assuming GRH we prove the asymptotic formulae for (1) the second moment with one secondary term, (2) the moment of two distinct modular forms f and g and (3) the first moment with controlled weight and level dependence. We also include some immediate corollaries to elliptic curves via the modularity theorem and the work of Gross and Zagier.",
+  "published": "2012-08-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1205.5653": {
+  "id": "1205.5653v1",
+  "title": "Deterministic Polynomial Factoring and Association Schemes",
+  "abstract": "The problem of finding a nontrivial factor of a polynomial f(x) over a finite field F_q has many known efficient, but randomized, algorithms. The deterministic complexity of this problem is a famous open question even assuming the generalized Riemann hypothesis (GRH). In this work we improve the state of the art by focusing on prime degree polynomials; let n be the degree. If (n-1) has a `large' r-smooth divisor s, then we find a nontrivial factor of f(x) in deterministic poly(n^r,log q) time; assuming GRH and that s > sqrt{n/(2^r)}. Thus, for r = O(1) our algorithm is polynomial time. Further, for r > loglog n there are infinitely many prime degrees n for which our algorithm is applicable and better than the best known; assuming GRH. Our methods build on the algebraic-combinatorial framework of m-schemes initiated by Ivanyos, Karpinski and Saxena (ISSAC 2009). We show that the m-scheme on n points, implicitly appearing in our factoring algorithm, has an exceptional structure; leading us to the improved time complexity. Our structure theorem proves the existence of small intersection numbers in any association scheme that has many relations, and roughly equal valencies and indistinguishing numbers.",
+  "published": "2012-05-25",
+  "cats": [
+   "cs.CC",
+   "cs.DM",
+   "cs.DS",
+   "math.CO"
+  ]
+ },
+ "0904.1608": {
+  "id": "0904.1608v1",
+  "title": "CM liftings of Supersingular Elliptic Curves",
+  "abstract": "Assuming GRH, we present an algorithm which inputs a prime $p$ and outputs the set of fundamental discriminants $D<0$ such that the reduction map modulo a prime above $p$ from elliptic curves with CM by $\\order_{D}$ to supersingular elliptic curves in characteristic $p$. In the algorithm we first determine an explicit constant $D_p$ so that $|D|> D_p$ implies that the map is necessarily surjective and then we compute explicitly the cases $|D|<D_p$.",
+  "published": "2009-04-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "0804.1974": {
+  "id": "0804.1974v1",
+  "title": "Schemes for Deterministic Polynomial Factoring",
+  "abstract": "In this work we relate the deterministic complexity of factoring polynomials (over finite fields) to certain combinatorial objects we call m-schemes. We extend the known conditional deterministic subexponential time polynomial factoring algorithm for finite fields to get an underlying m-scheme. We demonstrate how the properties of m-schemes relate to improvements in the deterministic complexity of factoring polynomials over finite fields assuming the generalized Riemann Hypothesis (GRH). In particular, we give the first deterministic polynomial time algorithm (assuming GRH) to find a nontrivial factor of a polynomial of prime degree n where (n-1) is a smooth number.",
+  "published": "2008-04-11",
+  "cats": [
+   "cs.CC",
+   "cs.SC"
+  ]
+ },
+ "math/0603439v11": {
+  "id": "math/0603439v11",
+  "title": "Remarks on Serre's modularity conjecture",
+  "abstract": "In this article we give a proof of Serre's conjecture for the case of odd level and arbitrary weight. Our proof does not depend on any generalization of Kisin's modularity lifting results to characteristic 2 (moreover, we will not consider at all characteristic 2 representations at any step of our proof). The key tool in the proof is a very general modularity lifting result of Kisin, which is combined with the methods and results of previous articles on Serre's conjecture by Khare, Wintenberger, and the author, and modularity results of Schoof for semistable abelian varieties of small conductor. Assuming GRH, infinitely many cases of even level will also be proved.",
+  "published": "2006-03-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "math/9912253v1": {
+  "id": "math/9912253v1",
+  "title": "Prime divisors of the Lagarias sequence",
+  "abstract": "For integer a let us consider the sequence X_a={x_0,x_1,x_2,...} defined by x_0=a, x_1=1 and, for n>=1, x_{n+1}=x_n+x_{n-1}. We say that a prime p divides X_a if p divides at least one term of the sequence. It is easy to see that every prime p divides X_1, the sequence of Fibonacci numbers. Lagarias, using a technique involving the computation of degrees of various Kummerian extensions first employed by Hasse, showed in 1985 that X_2, the set of primes dividing some Lucas number has natural density 2/3 and posed as a challenge finding the density of prime divisors of X_3. In this paper we resolve this challenge, assuming GRH, by showing that the density of X_3 equals 1573727S/1569610, with S the so called Stephens constant. This is the first example of a `non-torsion' second order recurrent sequence with irreducible recurrence relation for which we can determine the associated density of prime divisors.",
+  "published": "1999-12-22",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "math/9911272v1": {
+  "id": "math/9911272v1",
+  "title": "On the Andre-Oort conjecture for Hilbert modular surfaces",
+  "abstract": "We prove, assuming the generalized Riemann hypothesis, the Andre-Oort conjecture for Hilbert modular surfaces. More precisely, let K be a real quadratic field and let S be the coarse moduli space of complex abelian surfaces with multiplications by the ring of integers of K. Let C be an irreducible closed curve in S, and suppose that C contains infinitely many complex multiplication points. Then we prove, assuming GRH, that C is of Hodge type, meaning, in this case, that it parametrizes abelian varieties with more endomorphisms. Also, if we assume that C has infinitely many CM points that correspond to abelian surfaces that lie in one isogeny class, we prove that C is of Hodge type without assuming GRH. This last result is motivated by applications by Wolfart, Cohen and Wustholz.",
+  "published": "1999-11-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2611.19610": {
+  "id": "2611.19610v1",
+  "title": "On the number of elite primes",
+  "abstract": "A prime $p$ is elite if all sufficiently large Fermat numbers $F_n=2^{2^n}+1$ are quadratic nonresidues modulo $p$. Let $E(x)$ be the number of elite primes up to $x$. The best published bounds are $E(x)\\ll x/(\\log x)^{3/2}$ unconditionally and $E(x)\\ll x^{5/6}$ under the Generalized Riemann Hypothesis (GRH), both due to Just. Just and Pollack remarked, without a written proof, that sorting primes by the exact power of $2$ dividing $p-1$ should give $x/(\\log x)^{2-\\varepsilon}$ and $x^{3/4+\\varepsilon}$. We give complete proofs of slightly sharper statements: $E(x)\\le(16+o(1))x\\log\\log x/(\\log x)^2$ unconditionally, and $E(x)\\ll x^{3/4}(\\log x)^{1/2}$ under GRH. We also recall, with short proofs, known facts about the period of $(F_n\\bmod p)$ that go back to Aigner: every elite prime $p$ satisfies the defining condition from the index $v_2(\\operatorname{ord}_p 2)$ onwards, and the period is even unless $p\\in\\{3,5\\}$. Finally, we show under GRH that, when the moduli involved are at most $x^{1/3}$, the set of primes bounded by the sieve argument has size $\\asymp x\\log\\log x/(\\log x)^2$. This indicates that the remaining factor $\\log\\log x$ cannot be removed by this method alone. All theorems of the paper have been formalized in the Lean 4 proof assistant, with the Brun--Titchmarsh inequality and two standard consequences of GRH as explicit hypotheses.",
+  "published": "2026-11-14",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2611.10489": {
+  "id": "2611.10489v1",
+  "title": "Local vanishing density of order $1$ and Divisor moments",
+  "abstract": "We establish a general framework relating local vanishing densities of order $1$ to logarithmic growth of divisor moments on regular arithmetic curves. As applications, we recover classical divisor moment estimates for polynomial values and establish their function field analogue. Furthermore, under GRH, we obtain a result on divisor moments for polynomials in the Fourier coefficients of non-CM cuspidal eigenforms with trivial nebentypus and trivial inner twist. The Fourier coefficients need not be integers, and the polynomials need not be squarefree. Under additional analytic hypotheses, we also allow a Sato--Tate angle restriction.",
+  "published": "2026-11-07",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2611.02280": {
+  "id": "2611.02280v1",
+  "title": "Deterministic Polynomial-Time Primality Testing with a Single Binomial Congruence",
+  "abstract": "We give a deterministic polynomial-time primality test whose main verification is the congruence $(1+X)^n=1+X^n$ in $C_n[X]/(X^r-b(Y))$, where $C_n=(\\mathbb{Z}/n\\mathbb{Z})[Y]/(\u03a6_r(Y))$. Two identities in the coefficient ring normalize $b$ and ensure compatibility with the main congruence. A finite-field root count and a lattice bound show that an accepted input is a prime power; elementary preprocessing excludes nontrivial perfect powers. We construct $b$ deterministically using Jacobi sums and the uniform Dedekind-zeta zero-free theorem of Cureton and Thorner, which extends OpenAI's Hecke zero-free theorem. The total bit complexity is $L^{32+o(1)}$, where $L=\\lceil\\log_2 n\\rceil$, and verification after constructing $b$ costs $L^{6+o(1)}$. More generally, for a fixed real algebraic $1/2\\le\u03b8<1$, a common zero-free boundary $\\Re s>\u03b8$ for the relevant Dedekind zeta functions gives $L^{\\max\\{6,(1-\u03b8)^{-1}\\}+o(1)}$. This bound reaches $L^{6+o(1)}$ at $\u03b8=5/6$, and hence under GRH. We state a fixed-base modification of Agrawal's conjecture for odd integers passing the base-$2$ Fermat test, using the modulus $X^r-2$ with $r$ the least positive integer not dividing $n(n-1)$.",
+  "published": "2026-11-01",
+  "cats": [
+   "math.NT",
+   "cs.CC"
+  ]
+ },
+ "2611.01452": {
+  "id": "2611.01452v1",
+  "title": "Improved first moments of primitive quartic and sextic Dirichlet $L$-functions",
+  "abstract": "We study the smoothed first moments of primitive quartic and sextic Dirichlet $L$-functions for which every nontrivial power of the character remains primitive. Assuming the generalized Riemann hypothesis for the Dirichlet and finite order Hecke $L$-functions occurring in the proof, we obtain asymptotic formulas with errors $O(Q^{\\frac{49}{58}+\\eps})$ and $O(Q^{\\frac{23}{26}+\\eps})$, respectively. We follow the double Dirichlet series approach of Gao and Zhao. The main ingredient is a joint estimate for the two sums arising from the removal of rational prime divisors, with the M\u00f6bius coefficients retained. This gives a quotient of Dirichlet $L$-functions. Under GRH, we bound both the Dirichlet $L$-functions and their reciprocals. Combining the joint estimate with estimates for the generating series of Gauss sums gives larger regions of meromorphic continuation. These regions do not separate the possible secondary terms.",
+  "published": "2026-11-01",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2610.23660": {
+  "id": "2610.23660v1",
+  "title": "On a series related to the M\u00f6bius function",
+  "abstract": "For a natural number $n>1$ let $P^-(n)$ denote its smallest prime divisor. Alladi and Johnson proved that $\\sum_{P^{-}(n)\\equiv l \\Mod{k}} \\frac{\u03bc(n)\u03c9(n)}{n} = 0$ for $(l,k)=1$, and Tenenbaum showed that the partial sums of this series up to $X$ are $O_\\varepsilon\\bigl((\\log\\log X)^{5/3+\\varepsilon}/\\log X\\bigr)$. In this article, we prove that these partial sums are in fact equal to $C(k,l)/\\log X + O\\bigl((\\log\\log X)^4/(\\log X)^2\\bigr)$, with an explicit constant $C(k,l)$. We also investigate the behaviour of these constants. In particular, we show under GRH that the number of reduced classes $l\\Mod{k}$ for which $C(k,l)<0$ is $\\varphi(k)(1- o(1))$ as $k\\to\\infty$.",
+  "published": "2026-10-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2610.10177": {
+  "id": "2610.10177v1",
+  "title": "Improved average and almost-all bounds for $G(n)$",
+  "abstract": "In this paper we study the least positive integer $G(n)$ such that the integers $a\\leq G(n)$ with $(a,n)=1$ generate $(\\mathbb Z/n\\mathbb Z)^\\times$. We prove that, for every $\\varepsilon>0$, \\[ \\sum_{n\\leq x}G(n)\\ll_\\varepsilon x(\\log x)^{8/3+\\varepsilon}, \\] improving the previously known bound $\\ll x(\\log x)^{97}$. We also prove that $G(n)\\leq(\\log n)^2$ for almost all $n$, unconditionally. Thus, for almost all $n$, we obtain the same logarithmic exponent $2$ as in the classical pointwise bound under GRH.",
+  "published": "2026-10-07",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2609.28526": {
+  "id": "2609.28526v1",
+  "title": "Effective logarithmic two-point Chowla bounds in every window",
+  "abstract": "We quantify the entropy-decrement proof of the logarithmically averaged two-point Chowla theorem, uniformly in the affine forms and the averaging window. For L_i(n)=a_i n+b_i with positive integral slopes and nonzero determinant Delta=a_1 b_2-a_2 b_1, put h=max(a_1,a_2,|b_1|,|b_2|,|Delta|,2). For either the Liouville or Mobius function in each position and 0<epsilon<=1/10, the correlation sum over x/omega<n<=x, weighted by 1/n, has absolute value at most epsilon log omega whenever x>=omega>=exp_4(C h epsilon^(-2)), where exp_4 denotes four iterated exponentials. A translation lemma separates the common translation from the tower: for lambda(n+b)lambda(n+b+k), with k nonzero, cancellation is uniform when |k|=o(log_4 omega) and |b|=omega^(o(1)), where log_4 is the fourth iterated logarithm. The same thresholds give logarithmic equidistribution of the four Liouville sign pairs. The constant C is effective but depends on uncomputed constants in two analytic inputs. Separately, writing ell=log log x, we prove fully explicit bounds ell/3-(4/3)log ell-7 <= N_lambda(x) <= ell-log ell+2.53/ell for ell>=64, where N_lambda is the non-pretentiousness level in Tao's hypothesis. Under GRH the lower bound improves to ell-log ell-log 2-2/ell; hence N_lambda(x)=ell-log ell+O(1). The arguments use an explicit zero-free region, Harnack's inequality, a finite resonator, and a comparison of smoothed Euler products. These results concern logarithmic averages, not natural-density two-point Chowla correlations.",
+  "published": "2026-09-22",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2609.17390": {
+  "id": "2609.17390v1",
+  "title": "Improved bounds for Szpiro's conjecture",
+  "abstract": "In the direction of Szpiro's conjecture for all elliptic curves $E$ over $\\mathbb{Q}$, the current best bound is $\\log \u0394\\ll N \\log N$ where $\u0394$ is the absolute value of the minimal discriminant of $E$ and $N$ is the conductor of $E$ (the implicit constant is absolute). This bound dates back to 2013. We obtain the stronger bound $\\log \u0394\\ll N\\log \\log N$ which was previously known only under GRH. In addition, for semistable elliptic curves we prove $\\log \u0394\\ll N$. Our methods build on the theory developed by the author for approaching the $abc$ conjecture via Shimura curves.",
+  "published": "2026-09-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2609.16048": {
+  "id": "2609.16048v1",
+  "title": "The Waring-Goldbach problem in short intervals under the Generalized Riemann Hypothesis",
+  "abstract": "Let N be a sufficiently large odd integer. We study the representation of a large integer m N^k as a sum of m almost equal k-th powers of primes, where the common distribution scale is at least N^theta. Assuming the Generalized Riemann Hypothesis (GRH), we prove that for any epsilon > 0 one may take theta > 1/2, provided that m < k(k+1)/2 and that m, k are odd integers sufficiently large. This is achieved by employing a new tool closely related to earlier work. For sufficiently large m, by refining the discussion of the minor arcs, we further show that under GRH the equation has a solution provided m > 16k log k + 4k + 2. Moreover, we give an asymptotic formula for the number of solutions, with main term involving N^{2k theta (1 - (1 - 1/k)^{m_1}) + theta(m-1) + 1 - k}, where m_1 = 4k. Under GRH and for sufficiently large m, k, the short-interval Waring-Goldbach problem is essentially settled.",
+  "published": "2026-09-12",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2608.02494": {
+  "id": "2608.02494v1",
+  "title": "Isogeny graphs of elliptic curves in characteristic zero",
+  "abstract": "For an elliptic curve $E$ defined over a field $K$ of characteristic $0$ with $\\operatorname{End}_K \\! E \\cong \\mathbb{Z}$, we classify which isogeny graphs $\\mathcal{G}(E/K)$ can occur. We first show that $\\mathcal{G}(E/K)$ decomposes as a weak Cartesian product of its $p$-primary isogeny graphs, one for each prime $p$, thereby reducing the problem to classifying $p$-primary isogeny graphs. We then show that each such graph is isomorphic, as an edge-weighted graph, to a member of an explicit family of edge-weighted graphs $\\mathcal{H}_{p^k}^r$ and $\\mathcal{H}_{p^{\\infty,+}}^r$, every member of which occurs as a $p$-primary isogeny graph except for $\\mathcal{H}_{2^k}^0$ for $k\\ge 2$. The proof relies on a detailed study of the $p$-adic Galois representation attached to $E$, through which we identify each graph with a subgroup of $\\operatorname*{GL}\\nolimits_{2}(\\mathbb{Z}_{p})$. More generally, we identify subgroups of $\\operatorname*{GL}\\nolimits_{2}(\\widehat{\\mathbb{Z}})$ for each possible isogeny graph and describe their corresponding modular curves, completing, in the genus $0$ case, the explicit parameterization of isogeny graphs via parameterized isogenous families of elliptic curves. We also introduce the $p$-blooming invariant $\\mathfrak{I}_p(E/K)$, an isogeny class invariant determining the value of $r$ in the $p$-primary isogeny graph, and show that elliptic curves over fields with a real embedding attain the smallest possible value. As applications, we characterize the isogeny graphs of elliptic curves with potential complex multiplication; give an algorithm for determining the isogeny graph from the adelic Galois representation; recover the classification of rational isogeny graphs; and, under GRH, classify the isogeny graphs occurring over certain number fields.",
+  "published": "2026-08-03",
+  "cats": [
+   "math.NT",
+   "math.AG",
+   "math.CO"
+  ]
+ },
+ "2607.14515": {
+  "id": "2607.14515v1",
+  "title": "Beyond the Riemann Hypothesis bounds: A pair-correlation approach to the least prime in arithmetic progression and the smallest quadratic non-residue",
+  "abstract": "The Generalized Riemann Hypothesis (GRH) has long defined the expected bounds for the smallest prime in an arithmetic progression and the least quadratic non-residue. However, this hypothesis primarily addresses the horizontal location of non-trivial zeros. In this paper, we show that incorporating the vertical spacing--or pair-correlation--of these zeros allows us to surpass these classical bounds. By combining these two zero-distribution perspectives, we establish sharper estimates for both problems under GRH and specific pair-correlation hypotheses, thereby providing a new link between pair-correlation phenomena for Dirichlet L-functions and these two classical problems.",
+  "published": "2026-07-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2606.10242": {
+  "id": "2606.10242v1",
+  "title": "A Tsang-range high-moment bound for $\\operatorname{Im}\\log L(\\tfrac12+it,\u03c7)$ under GRH",
+  "abstract": "Conditional on the Generalized Riemann Hypothesis for $L(s,\u03c7)$, we prove the Selberg--Tsang high-moment bound for $X_\u03c7(t) = \\operatorname{Im}\\log L(\\tfrac12+it,\u03c7)$ at fixed squarefree odd conductor $q \\ge 3$ and primitive non-principal character $\u03c7$. Writing $L_T = \\log\\log(qT)$: for every $K > 0$ there exist constants $C_K$ and $T_0$ such that $\\frac{1}{T}\\int_T^{2T} |X_\u03c7(t)|^{2k}\\,dt \\le (C_K\\,k\\,L_T)^k$ for all $T \\ge T_0$ and every integer $1 \\le k \\le K L_T$. The proof ports Selberg's pointwise approximate formula for $S(t)$ to $L(s,\u03c7)$ at fixed conductor under GRH, splits it into three prime-power Dirichlet polynomials, and evaluates their moments via Soundararajan's mean-value lemma. As a corollary, Markov's inequality yields a Gaussian-scale tail $\\exp(-c V^2 / L_T)$ for $\\sqrt{L_T} \\ll V \\ll L_T$ -- a GRH-conditional, fixed-conductor, imaginary-part analogue of the large-deviation upper bounds known for $\\log|\u03b6(\\tfrac12+it)|$.",
+  "published": "2026-06-08",
+  "cats": [
+   "math.NT",
+   "math.PR"
+  ]
+ },
+ "2605.09251": {
+  "id": "2605.09251v1",
+  "title": "On the coefficients of the Taylor expansion of $L$-functions of elliptic curves",
+  "abstract": "In this paper, we investigate the coefficients of the Taylor expansion of the complex $L$-series of any elliptic curve over $\\mathbb{Q}$. We prove that, in the family of quadratic twists by all the discriminants $d$, these coefficients are nonvanishing under GRH when $d$ is sufficiently large. Unconditionally, we obtain a general lower bound for the number of nonvanishing coefficients in the family of quadratic twists, through a series of results from the moments of the central values of the derivatives of quadratic twists of modular $L$-function.",
+  "published": "2026-05-10",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2604.21601": {
+  "id": "2604.21601v2",
+  "title": "The Smallest Invariant Factor of Elliptic Curves, and Coincidences",
+  "abstract": "For an elliptic curve E over Q and a natural number j, Cojocaru has shown that there is an explicit constant C_E,j giving (under GRH) the density of primes p of good reduction such that the smallest invariant factor of E(F_p) is j. For E without complex multiplication, we study the question of when C_E,j is positive (a necessary and, on GRH, sufficient condition for there to be infinitely many such p), strengthening a result by Kim. Our arguments are group-theoretic using the image of the adelic Galois representation of E. Experimentally, C_E,j appears to vanish only when there is a coincidence of division fields; we document a number of families of such coincidences arising from abelian division fields.",
+  "published": "2026-04-23",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2510.14167": {
+  "id": "2510.14167v1",
+  "title": "The maximal order of the shifted-prime divisor function",
+  "abstract": "For each positive integer $n$, we denote by $\u03c9^*(n)$ the number of shifted-prime divisors $p-1$ of $n$, i.e., \\[\u03c9^*(n):=\\sum_{p-1\\mid n}1.\\] First introduced by Prachar in 1955, this function has interesting applications in primality testing and bears a strong connection with counting Carmichael numbers. Prachar showed that for a certain constant $c_0 > 0$, \\[\u03c9^*(n)>\\exp\\left(c_0\\frac{\\log n}{(\\log\\log n)^2}\\right)\\] for infinitely many $n$. This result was later improved by Adleman, Pomerance and Rumely, who established an inequality of the same shape with $(\\log\\log n)^2$ replaced by $\\log\\log n$. Assuming the Generalized Riemann Hypothesis for Dirichlet $L$-functions, Prachar also proved the stronger inequality \\[\u03c9^*(n)>\\exp\\left(\\left(\\frac{1}{2}\\log2+o(1)\\right)\\frac{\\log n}{\\log\\log n}\\right)\\] for infinitely many $n$. By refining the arguments of Prachar and of Adleman, Pomerance and Rumely, we improve on their results by establishing \\begin{align*} \u03c9^*(n)&>\\exp\\left(0.6736\\log 2\\cdot\\frac{\\log n}{\\log\\log n}\\right) \\quad\\text{(unconditionally)},\\\\ \u03c9^*(n)&>\\exp\\left(\\left(\\log\\left(\\frac{1+\\sqrt{5}}{2}\\right)+o(1)\\right)\\frac{\\log n}{\\log\\log n}\\right) \\quad\\text{(under GRH)}, \\end{align*} for infinitely many $n$.",
+  "published": "2025-10-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2509.00635": {
+  "id": "2509.00635v2",
+  "title": "The non-existence of some Galois representations of moderate dimension in small characteristic",
+  "abstract": "Refining arguments of Hyunsuk Moon, under the assumption of the Generalized Riemann Hypothesis, we prove the non-existence of irreducible mod 2 Galois representations unramified outside 2 of dimensions $\\leq 4$, and of totally real such representations of dimensions $\\leq 8$. We also prove the non-existence of irreducible totally real mod 3 representations unramified outside 3 of dimensions $\\leq 4$. We show unconditionally that the image of an irreducible mod 2 symplectic 4-dimensional Galois representation that is unramified outside 2 must be large. Under GRH, we then deduce the non-existence of such representations.",
+  "published": "2025-08-30",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2508.11125": {
+  "id": "2508.11125v1",
+  "title": "Number Fields With Large P\u00f3lya Groups",
+  "abstract": "The P\u00f3lya group ${\\rm Po}(K)$ of a number field $K$ is the subgroup of the ideal class group ${\\rm Cl}(K)$ of $K$ generated by the classes of all the products of the prime ideals of $K$ with the same norm. Motivated by the classical \"one class in each genus problem\", we prove general finiteness theorems for the number fields $K$ with a fixed P\u00f3lya index $\\left[{\\rm Cl}(K):{\\rm Po}(K)\\right]$ in the families of Galois number fields, solvable CM-fields, and real quadratic fields of extended R-D type. We also give classification results for specific families. Most notably, we classify, unconditionally, all imaginary bi-quadratic and imaginary tri-quadratic fields with the P\u00f3lya index one. Furthermore, we classify all real quadratic fields of extended R-D type (with possibly only one more field) with the P\u00f3lya index one. Also, under GRH, we give the complete list of 161 imaginary quadratic fields with the P\u00f3lya index two. Finally, as a byproduct of our results, we extend, from narrow R-D types to the extended R-D types, Dohmae's classification of real quadratic fields of narrow R-D type whose narrow genus numbers equal their narrow class numbers.",
+  "published": "2025-08-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2505.11226": {
+  "id": "2505.11226v1",
+  "title": "Counting integral points in thin sets of type II: singularities, sieves, and stratification",
+  "abstract": "Consider an absolutely irreducible polynomial $F(Y,X_1,\\ldots,X_n) \\in \\mathbb{Z}[Y,X_1,\\ldots,X_n]$ that is monic in $Y$ and is a polynomial in $Y^m$ for an integer $m \\geq 1$. Let $N(F,B)$ count the number of $\\mathbf{x} \\in [-B,B]^n \\cap \\mathbb{Z}^n$ such that $F(y,\\mathbf{x})=0$ is solvable for $y \\in\\mathbb{Z}$. In nomenclature of Serre, bounding $N(F,B)$ corresponds to counting integral points in an affine thin set of type II. Previously, in this generality Serre proved $N(F,B) \\ll_F B^{n-1/2}(\\log B)^\u03b3$ for some $\u03b3<1$. When $m \\geq 2$, this new work proves $N(F,B) \\ll_{n,F,\u03b5} B^{n-1+1/(n+1) + \u03b5}$ under a nondegeneracy condition that encapsulates that $F(Y,\\mathbf{X})$ is truly a polynomial in $n+1$ variables, even after performing any $\\text{GL}_n(\\mathbb{Q})$ change of variables on $X_1,\\ldots,X_n$. Under GRH, this result also holds when $m=1$. We show that generic polynomials satisfy the relevant nondegeneracy condition. Moreover, for a certain class of polynomials, we prove the stronger bound $N(F,B) \\ll_{F} B^{n-1}(\\log B)^{e(n)}$, comparable to a conjecture of Serre. A key strength of these results is that they require no nonsingularity property of $F(Y,\\mathbf{X})$. The Katz-Laumon stratification for character sums, in a new uniform formulation appearing in a companion paper of Bonolis, Kowalski and Woo, is a key ingredient in the sieve method we develop to prove upper bounds that explicitly control any dependence on the size of the coefficients of $F$.",
+  "published": "2025-05-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2505.05601": {
+  "id": "2505.05601v2",
+  "title": "Counting primes with a given primitive root, uniformly",
+  "abstract": "The celebrated Artin conjecture on primitive roots asserts that given any integer $g$ which is neither $-1$ nor a perfect square, there is an explicit constant $A(g)>0$ such that the number $\u03a0(x;g)$ of primes $p\\le x$ for which $g$ is a primitive root is asymptotically $A(g)\u03c0(x)$ as $x\\to\\infty$, where $\u03c0(x)$ counts the number of primes not exceeding $x$. Artin's conjecture has remained unsolved since its formulation in 1927. Nevertheless, Hooley demonstrated in 1967 that Artin's conjecture is a consequence of the Generalized Riemann Hypothesis (GRH) for Dedekind zeta functions of certain cyclotomic-Kummer extensions over $\\mathbb{Q}$. In this paper, we use GRH to establish a uniform version of the Artin--Hooley asymptotic formula. Specifically, we prove that $\u03a0(x;g) \\sim A(g) x/\\log{x}$ whenever $\\log{x}/\\log\\log{2|g|} \\to \\infty$, i.e., whenever $x$ tends to infinity faster than any power of $\\log{(2|g|)}$. Under GRH, we also show that the least prime $p_g$ possessing $g$ as a primitive root satisfies the upper bound $p_g=O(\\log^{19}(2|g|))$ uniformly for all non-square $g\\ne-1$. We conclude with an application to the average value of $p_g$ and a discussion of an analogue concerning the least \"almost-primitive'' root.",
+  "published": "2025-05-08",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2504.18732": {
+  "id": "2504.18732v1",
+  "title": "Almost Prime Orders of Elliptic Curves Over Prime Power Fields",
+  "abstract": "In 1988, Koblitz conjectured the infinitude of primes p for which |E(F_p)| is prime for elliptic curves E over Q, drawing an analogy with the twin prime conjecture. He also proposed studying the primality of |E(F_{p^l})| / |E(F_p)|, in parallel with the primality of (p^l - 1)/(p - 1). Motivated by these problems and earlier work on |E(F_p)|, we study the infinitude of primes p such that |E(F_{p^l})| / |E(F_p)| has a bounded number of prime factors for primes l >= 2, considering both CM and non-CM elliptic curves over Q. In the CM case, we focus on the curve y^2 = x^3 - x to address gaps in the literature and present a more concrete argument. The result is unconditional and applies Huxley's large sieve inequality for the associated CM field. In the non-CM case, analogous results follow under GRH via the effective Chebotarev density theorem. For the CM curve y^2 = x^3 - x, we further apply a vector sieve to combine the almost prime properties of |E(F_p)| and |E(F_{p^2})| / |E(F_p)|, establishing a lower bound for the number of primes p <= x for which |E(F_{p^2})| / 32 is a square-free almost prime. We also study cyclic subgroups of finite index in E(F_p) and E(F_{p^2}) for CM curves.",
+  "published": "2025-04-25",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2503.21535": {
+  "id": "2503.21535v2",
+  "title": "Computing Isomorphisms between Products of Supersingular Elliptic Curves",
+  "abstract": "The Deligne-Ogus-Shioda theorem guarantees the existence of isomorphisms between products of supersingular elliptic curves over finite fields. In this paper, we present methods for explicitly computing these isomorphisms in polynomial time, given the endomorphism rings of the curves involved. Our approach leverages the Deuring correspondence, enabling us to reformulate computational isogeny problems into algebraic problems in quaternions. Specifically, we reduce the computation of isomorphisms to solving systems of quadratic and linear equations over the integers derived from norm equations. We develop $\\ell$-adic techniques for solving these equations when we have access to a low discriminant subring. Combining these results leads to the description of an efficient probabilistic Las Vegas algorithm for computing the desired isomorphisms. Under GRH, it is proved to run in expected polynomial time.",
+  "published": "2025-03-27",
+  "cats": [
+   "math.NT",
+   "cs.CR",
+   "cs.SC"
+  ]
+ },
+ "2503.05269": {
+  "id": "2503.05269v2",
+  "title": "Bounds for moments of quadratic character sums and theta functions",
+  "abstract": "In this paper, we investigate the size of moments of quadratic character sums averaged over the family of fundamental discriminants. We obtain an asymptotic formula for all integer moments in a restricted range of parameters using a multivariate tauberian theorem. As a consequence, we prove unconditional lower bounds for all even integer moments of quadratic character sums in a wide range of parameters. Moreover, assuming the Generalised Riemann Hypothesis (GRH), we prove a sharp upper bound on moments of character sums of arbitrary length. In a similar fashion, we obtain unconditional lower bounds on moments of quadratic theta functions and matching conditional upper bounds under GRH. In the case of the second moment of theta functions, we prove an optimal upper bound unconditionally improving the previous results of Louboutin and the first named author.",
+  "published": "2025-03-07",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2502.11987": {
+  "id": "2502.11987v2",
+  "title": "On the average least negative Hecke eigenvalue",
+  "abstract": "We show that the first sign change of Hecke eigenvalues of classical newforms has a finite mean, which we also compute. We distinguish between the first negative prime Hecke eigenvalue, and the first negative Hecke eigenvalue. This problem can be considered to be an analogue of the least quadratic non-residue problem, of which the average was explored by Erd\u0151s in 1961. In fact, the average least negative prime Hecke eigenvalue has the same value as the average least quadratic non-residue, under GRH. To compute these averages, we develop large sieve inequalities that are uniform in both the weight and level aspect.",
+  "published": "2025-02-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2412.05568": {
+  "id": "2412.05568v3",
+  "title": "On Lenstra's criterion for norm-Euclideanity of number fields and properties of Dedekind zeta-functions",
+  "abstract": "In 1977, Lenstra provided a criterion for norm-Euclideanity of number fields and noted that this criterion becomes ineffective for number fields of large enough degrees under the Generalised Riemann Hypothesis (GRH) for the Dedekind zeta-functions. In the first part of the paper we make Lenstra's observation explicit by proving that, under GRH, the criterion becomes ineffective for all number fields of degree $n \\geq 62238$. This follows from combining the criterion assumption with the explicit lower bound for the discriminant of $K$ under GRH, and the (trivial) upper bound for the minimal proper ideal norm in $\\mathcal{O}_K$. Unconditionally, the lower bound for the discriminant is too weak to lead to such a contradiction. However, we show that GRH can be replaced by another condition on the Dedekind zeta functions $\u03b6_K$, a conjectural lower bound for $\u03b6_K$ at a point to the right of $s = 1$. Combined with Zimmert's approach, this condition implies a different type of upper bound for the minimal proper ideal norm and again contradicts Lenstra's criterion for all $n$ large enough. The advantage of the new potential condition on $\u03b6_K$ is that it can be computationally checked for number fields of not too large degrees.",
+  "published": "2024-12-07",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2408.13027": {
+  "id": "2408.13027v3",
+  "title": "A parametric version of the Hilbert Nullstellensatz",
+  "abstract": "Hilbert's Nullstellensatz is a fundamental result in algebraic geometry that gives a necessary and sufficient condition for a finite collection of multivariate polynomials to have a common zero in an algebraically closed field. Associated with this result, there is the computational problem HN of determining whether a system of polynomials with coefficients in the field of rational numbers has a common zero over the field of algebraic numbers. In an influential paper, Koiran showed that HN can be determined in the polynomial hierarchy assuming the Generalised Riemann Hypothesis (GRH). More precisely, he showed that HN lies in the complexity class AM under GRH. In a later work he generalised this result by showing that the problem DIM, which asks to determine the dimension of the set of solutions of a given polynomial system, also lies in AM subject to GRH. In this paper we study the solvability of polynomial equations over arbitrary algebraically closed fields of characteristic zero. Up to isomorphism, every such field is the algebraic closure of a field of rational functions. We thus formulate a parametric version of HN, called HNP, in which the input is a system of polynomials with coefficients in a function field $\\mathbb{Q}(\\mathbf{x})$ and the task is to determine whether the polynomials have a common zero in the algebraic closure $\\overline{\\mathbb{Q}(\\mathbf{x})}$. We observe that Koiran's proof that DIM lies in AM can be interpreted as a randomised polynomial-time reduction of DIM to HNP, followed by an argument that HNP lies in AM. Our main contribution is a self-contained proof that HNP lies in AM that follows the same basic idea as Koiran's argument -- namely random instantiation of the parameters -- but whose justification is purely algebraic, relying on a parametric version of Hilbert's Nullstellensatz, and avoiding recourse to semi-algebraic geometry.",
+  "published": "2024-08-23",
+  "cats": [
+   "cs.CC"
+  ]
+ },
+ "2406.03073": {
+  "id": "2406.03073v2",
+  "title": "Joint distribution of Hecke eigenforms",
+  "abstract": "In this paper, we formulate conjectures on the joint distribution of several Hecke eigenforms. We prove an asymptotic formula of the joint mass of two Hecke eigenforms under the generalized Riemann Hypothesis (GRH) and the generalized Ramanujan conjecture (GRC). We also show that a higher decorrelation of two Hecke eigenforms asymptotically vanishes under GRH. As a consequence, we prove an asymptotic formula for the first moment of the triple product $L$-functions under GRH and GRC.",
+  "published": "2024-06-05",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2406.01533": {
+  "id": "2406.01533v1",
+  "title": "Coprime-Universal Quadratic Forms",
+  "abstract": "Given a prime $p>3$, we characterize positive-definite integral quadratic forms that are coprime-universal for $p$, i.e. representing all positive integers coprime to $p$. This generalizes the $290$-Theorem by Bhargava and Hanke and extends later works by Rouse ($p=2$) and De Benedetto and Rouse ($p=3$). When $p=5,23,29,31$, our results are conditional on the coprime-universality of specific ternary forms. We prove this assumption under GRH (for Dirichlet and modular $L$-functions), following a strategy introduced by Ono and Soundararajan, together with some more elementary techniques borrowed from Kaplansky and Bhargava. Finally, we discuss briefly the problem of representing all integers in an arithmetic progression.",
+  "published": "2024-06-03",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2405.05507": {
+  "id": "2405.05507v3",
+  "title": "New isogenies of elliptic curves over number fields",
+  "abstract": "Using Galois representations, we analyze fields of definition of cyclic isogenies on elliptic curves to prove the following uniformity result: for any number field $F$ which has no rational CM, under GRH there exists an effectively computable constant $B:=B(F)\\in\\mathbb{Z}^+$ such that for any finite extension $L/F$ whose degree $[L:F]$ is coprime to $B$, one has for all elliptic curves $E_{/F}$ that any $L$-rational isogeny on $E$ is $F$-rational. For any number field $F$, under GRH we also prove results for the mod-$\\ell$ Galois representations of non-CM elliptic curves with an $F$-rational isogeny of uniformly large prime degree $\\ell$.",
+  "published": "2024-05-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2404.12466": {
+  "id": "2404.12466v1",
+  "title": "Quantitative upper bounds related to an isogeny criterion for elliptic curves",
+  "abstract": "For $E_1$ and $E_2$ elliptic curves defined over a number field $K$, without complex multiplication, we consider the function ${\\mathcal{F}}_{E_1, E_2}(x)$ counting non-zero prime ideals $\\mathfrak{p}$ of the ring of integers of $K$, of good reduction for $E_1$ and $E_2$, of norm at most $x$, and for which the Frobenius fields $\\mathbb{Q}(\u03c0_{\\mathfrak{p}}(E_1))$ and $\\mathbb{Q}(\u03c0_{\\mathfrak{p}}(E_2))$ are equal. Motivated by an isogeny criterion of Kulkarni, Patankar, and Rajan, which states that $E_1$ and $E_2$ are not potentially isogenous if and only if ${\\mathcal{F}}_{E_1, E_2}(x) = \\operatorname{o} \\left(\\frac{x}{\\log x}\\right)$, we investigate the growth in $x$ of ${\\mathcal{F}}_{E_1, E_2}(x)$. We prove that if $E_1$ and $E_2$ are not potentially isogenous, then there exist positive constants $\u03ba(E_1, E_2, K)$, $\u03ba'(E_1, E_2, K)$, and $\u03ba''(E_1, E_2, K)$ such that the following bounds hold: (i) ${\\mathcal{F}}_{E_1, E_2}(x) < \u03ba(E_1, E_2, K) \\frac{ x (\\log\\log x)^{\\frac{1}{9}}}{ (\\log x)^{\\frac{19}{18}}}$; (ii) ${\\mathcal{F}}_{E_1, E_2}(x) < \u03ba'(E_1, E_2, K) \\frac{ x^{\\frac{6}{7}}}{ (\\log x)^{\\frac{5}{7}}}$ under the Generalized Riemann Hypothesis for Dedekind zeta functions (GRH); (iii) ${\\mathcal{F}}_{E_1, E_2}(x) < \u03ba''(E_1, E_2, K) x^{\\frac{2}{3}} (\\log x)^{\\frac{1}{3}}$ under GRH, Artin's Holomorphy Conjecture for the Artin $L$-functions of number field extensions, and a Pair Correlation Conjecture for the zeros of the Artin $L$-functions of number field extensions.",
+  "published": "2024-04-18",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2404.08380": {
+  "id": "2404.08380v2",
+  "title": "Fourier optimization, the least quadratic non-residue, and the least prime in an arithmetic progression",
+  "abstract": "By means of a Fourier optimization framework, we improve the current asymptotic bounds under GRH for two classical problems in number theory: the problem of estimating the least quadratic non-residue modulo a prime, and the problem of estimating the least prime in an arithmetic progression.",
+  "published": "2024-04-12",
+  "cats": [
+   "math.NT",
+   "math.CA"
+  ]
+ },
+ "2402.13127": {
+  "id": "2402.13127v2",
+  "title": "Explicit upper bounds on the average of Euler-Kronecker constants of narrow ray class fields",
+  "abstract": "For a number field $K$, the Euler-Kronecker constant $\u03b3_K$ associated to $K$ is an arithmetic invariant the size and nature of which is linked to some of the deepest questions in number theory. This theme was given impetus by Ihara who obtained bounds, both unconditional as well as under GRH for Dedekind zeta functions. In this note, we study the analogous constants associated to the narrow ray class fields of an imaginary quadratic field. Our goal for studying such families is twofold. First to show that for such families, the conditional bounds obtained by Ihara can be improved on the average, again under GRH for Dedekind zeta functions. Further, our family of number fields are non-abelian while such average bounds have earlier been studied for cyclotomic fields. The technical part of our work is to make the dependence of these upper bounds on the ambient number field explicit. Such explicit dependence is essential to further our objective.",
+  "published": "2024-02-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2311.15976": {
+  "id": "2311.15976v2",
+  "title": "A Quantitative Selberg's Lemma",
+  "abstract": "We show that an arithmetic lattice $\u0393$ in a semi-simple Lie group $G$ contains a torsion-free subgroup of index $\u03b4(v)$ where $v = \u03bc(G/\u0393)$ is the co-volume of the lattice. We prove that $\u03b4$ is polynomial in general and poly-logarithmic under GRH. We then show that this poly-logarithmic bound is almost optimal, by constructing certain lattices with torsion elements of order $\\sim \\frac{\\log v}{\\log \\log v}$.",
+  "published": "2023-11-27",
+  "cats": [
+   "math.GR"
+  ]
+ },
+ "2309.13009": {
+  "id": "2309.13009v3",
+  "title": "Mass equidistribution for Saito-Kurokawa lifts",
+  "abstract": "Let $F$ be a holomorphic cuspidal Hecke eigenform for $\\mathrm{Sp}_4(\\mathbb{Z})$ of weight $k$ that is a Saito--Kurokawa lift. Assuming the Generalized Riemann Hypothesis (GRH), we prove that the mass of $F$ equidistributes on the Siegel modular variety as $k\\longrightarrow \\infty$. As a corollary, we show under GRH that the zero divisors of Saito--Kurokawa lifts equidistribute as their weights tend to infinity.",
+  "published": "2023-09-22",
+  "cats": [
+   "math.NT",
+   "math.AP"
+  ]
+ },
+ "2308.04878": {
+  "id": "2308.04878v2",
+  "title": "Irreducibility of Littlewood polynomials of special degrees",
+  "abstract": "Let $f$ be sampled uniformly at random from the set of degree $n$ polynomials whose coefficients lie in $\\{ \\pm 1\\}$. A folklore conjecture, known to hold under GRH, states that the probability that $f$ is irreducible tends to $1$ as $n$ goes to infinity. We prove unconditionally that $$\\limsup_{n \\to \\infty} \\mathbb{P}(f \\text{ is irreducible}) = 1.$$",
+  "published": "2023-08-09",
+  "cats": [
+   "math.NT",
+   "math.PR"
+  ]
+ },
+ "2305.15293": {
+  "id": "2305.15293v1",
+  "title": "Extending the support of $1$- and $2$-level densities for cusp form $L$-functions under square-root cancellation hypotheses",
+  "abstract": "The Katz-Sarnak philosophy predicts that the behavior of zeros near the central point in families of $L$-functions agrees with that of eigenvalues near 1 of random matrix ensembles. Under GRH, Iwaniec, Luo and Sarnak showed agreement in the one-level densities for cuspidal newforms with the support of the Fourier transform of the test function in $(-2, 2)$. They increased the support further under a square-root cancellation conjecture, showing that a ${\\rm GL}(1)$ estimate led to additional agreement between number theory and random matrix theory. We formulate a two-dimensional analog and show it leads to improvements in the two-level density. Specifically, we show that a square-root cancellation of certain classical exponential sums over primes increases the support of the test functions such that the main terms in the $1$- and $2$-level densities of cuspidal newforms averaged over bounded weight $k$ (and fixed level $1$) converge to their random matrix theory predictions. We also conjecture a broad class of such exponential sums where we expect improvement in the case of arbitrary $n$-level densities, and note that the arguments in [ILS] yield larger support than claimed.",
+  "published": "2023-05-24",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2304.03964": {
+  "id": "2304.03964v1",
+  "title": "Locally imprimitive points on elliptic curves",
+  "abstract": "Under GRH, any element in the multiplicative group of a number field $K$ that is globally primitive (i.e., not a perfect power in $K^*$) is a primitive root modulo a set of primes of $K$ of positive density. For elliptic curves $E/K$ that are known to have infinitely many primes $\\mathfrak p$ of cyclic reduction, possibly under GRH, a globally primitive point $P\\in E(K)$ may fail to generate any of the point groups $E(k_{\\mathfrak p})$. We describe this phenomenon in terms of an associated Galois representation $\u03c1_{E/K, P}:G_K\\to\\mathrm{GL}_3(\\hat{\\mathbf Z})$, and use it to construct non-trivial examples of global points on elliptic curves that are locally imprimitive.",
+  "published": "2023-04-08",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ]
+ },
+ "2303.16864": {
+  "id": "2303.16864v2",
+  "title": "Moments of derivatives of modular $L$-functions",
+  "abstract": "Let $f$ be an Hecke eigenform for the group $\u0393_{0}(q)$ and $\u03c7_{d}$ be a primitive quadratic character of conductor $|d|$. In this article, we prove an asymptotic for the second moment of the derivative of $L(s, f \\otimes \u03c7_{8d})$ at the central point $1/2$, which was previously known under GRH by Petrow \\cite{petrow}.",
+  "published": "2023-03-29",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2303.09510": {
+  "id": "2303.09510v3",
+  "title": "The Generalized Riemann Hypothesis from zeros of the zeta function",
+  "abstract": "We show that the Generalized Riemann Hypothesis for all Dirichlet L-functions is a consequence of certain conjectural properties of the zeros of the Riemann zeta function. Conversely, we prove that the zeros of $\u03b6(s)$ satisfy those properties under GRH.",
+  "published": "2023-03-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2301.10979": {
+  "id": "2301.10979v3",
+  "title": "Mollified Moments of Cubic Dirichlet L-Functions over the Eisenstein Field",
+  "abstract": "We prove, assuming the generalized Riemann Hypothesis (GRH) that there is a positive density of $L$-functions associated with primitive cubic Dirichlet characters over the Eisenstein field that do not vanish at the central point $s=1/2$. This is achieved by computing the first mollified moment, which is obtained unconditionally, and finding a sharp upper bound for the higher mollified moments for these $L$-functions, under GRH. The proportion of non-vanishing is explicit, but extremely small.",
+  "published": "2023-01-26",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2212.11472": {
+  "id": "2212.11472v5",
+  "title": "An effective open image theorem for products of principally polarized abelian varieties",
+  "abstract": "Let $A = \\prod_{1\\leq i\\leq n} A_i$ be the product of principally polarized abelian varieties $A_1, \\ldots, A_n$ of dimensions $g_1, \\ldots, g_n$, respectively, each defined over a number field $K$, and pairwise nonisogenous over $\\overline{K}$. We make effective an open image theorem for $A$ due to Hindry and Ratazzi. More specifically, we give an explicit bound of the constant $c(A)$ under GRH, in terms of standard invariants of $K$ and each $A_i$, where $c(A)$ is defined to be the smallest positive integer such that for any prime $\\ell>c(A)$, the image of the $\\ell$-adic Galois representation of $A$ is \"as large as possible\" in a suitable sense.",
+  "published": "2022-12-22",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2211.15614": {
+  "id": "2211.15614v1",
+  "title": "Unified treatment of Artin-type problems II",
+  "abstract": "This work concerns Artin's Conjecture on primitive roots and related problems for number fields. Let $K$ be a number field and let $W_1$ to $W_n$ be finitely generated subgroups of $K^\\times$ of positive rank. We consider the index map, which maps a prime $\\mathfrak p$ of $K$ to the $n$-tuple of the indices of $(W_i \\bmod \\mathfrak p)$. Conditionally under GRH, any preimage under the index map admits a density, and the aim of this work is describing it. For example, we express the density as a limit in various ways. We study in particular the preimages of sets of $n$-tuples that are defined by prescribing valuations for their entries. Under some mild assumptions we can express the density as a multiple of a (suitably defined) Artin-type constant.",
+  "published": "2022-11-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2210.16977": {
+  "id": "2210.16977v3",
+  "title": "Growth of torsion groups of elliptic curves upon base change from number fields",
+  "abstract": "Given a number field $F_0$ that contains no Hilbert class field of any imaginary quadratic field, we show that under GRH there exists an effectively computable constant $B:=B(F_0)\\in\\mathbb{Z}^+$ for which the following holds: for any finite extension $L/F_0$ whose degree $[L:F_0]$ is coprime to $B$, one has for all elliptic curves $E_{/F_0}$ that the $L$-rational torsion subgroup $E(L)[\\textrm{tors}]=E(F_0)[\\textrm{tors}]$. This generalizes a previous result of Gonz\u00e1lez-Jim\u00e9nez and Najman over $F_0=\\mathbb{Q}$. Towards showing this, we also prove a result on relative uniform divisibility of the index of a mod-$\\ell$ Galois representation of an elliptic curve over $F_0$. Additionally, we show that the main result's conclusion fails when we allow $F_0$ to have rationally defined CM, due to the existence of $F_0$-rational isogenies of arbitrarily large prime degrees satisfying certain congruency conditions.",
+  "published": "2022-10-30",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2208.13240": {
+  "id": "2208.13240v2",
+  "title": "Sur une g\u00e9n\u00e9ralisation de la conjecture d'Artin parmi les presque-premiers",
+  "abstract": "An integer is a primitive root modulo a prime $p$ if it generates the whole multiplicative group $(\\mathbb{Z}/p\\mathbb{Z})^*$. In 1927 Artin conjectured that an integer $a$ which is not $-1$ or a square is a primitive root for infintely many primes, and that the set of those primes has a positive asymptotic density among all primes. This conjectured was proved, under the generalized Riemann hypothesis (GRH), in 1967 by Hooley. More generally, an integer is called a generalized primitive root modulo $n$ if it generates a subgroup of $(\\mathbb{Z}/n\\mathbb{Z})^*$ of maximal size. Li and Pomerance showed, under GRH, that the set of integers for which a given integer is a generalized primitive root doesn't have an asymptotic density among all integers. We study here the set of the $\\ell$-almost primes, i.e. integers with at most $\\ell$ prime factors, for which a given integer $a\\in\\mathbb{Z}\\backslash\\{-1\\}$, which is not a square, is a generalized primitive root, and we prove, under GRH, that this set has an asymptotic density among all the $\\ell$-almost primes.",
+  "published": "2022-08-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2207.08322": {
+  "id": "2207.08322v1",
+  "title": "Non-CM elliptic curves with infinitely many almost prime Frobenius traces",
+  "abstract": "Let $E$ be an elliptic curve defined over $\\mathbb{Q}$ and without complex multiplication. For a prime $p$ of good reduction for $E$, we write $\\#E_p(\\mathbb{F}_p) = p + 1 - a_p(E)$ for the number of $\\mathbb{F}_p$-rational points of the reduction $E_p$ of $E$ modulo $p$. Under the Generalized Riemann Hypothesis (GRH), we study the primes $p$ for which the integer $|a_p(E)|$ is a prime. In particular, we prove the following results: (i) the number of primes $p < x$ for which $|a_p(E)|$ is a prime is bounded from above by $C_1(E) \\frac{x}{(\\log x)^2}$ for some constant $C_1(E)$; (ii) the number of primes $p < x$ for which $|a_p(E)|$ is the product of at most 4 distinct primes, counted without multiplicity, is bounded from below by $C_2(E) \\frac{x}{(\\log x)^2}$ for some constant $C_2(E)$; (iii) the number of primes $p < x$ for which $|a_p(E)|$ is the product of at most 5 distinct primes, counted with multiplicity, is bounded from below by $C_3(E) \\frac{x}{(\\log x)^2}$ for some positive constant $C_3(E) > 0$. Under GRH, we also prove the convergence of the sum of the reciprocals of the primes $p$ for which $|a_p(E)|$ is a prime. Furthermore, under GRH, together with Artin's Holomorphy Conjecture and a Pair Correlation Conjecture for Artin L-functions, we prove that the number of primes $p < x$ for which $|a_p(E)|$ is the product of at most 2 distinct primes, counted with multiplicity, is bounded from below by $C_4(E) \\frac{x}{(\\log x)^2}$ for some constant $C_4(E)$. The constants $C_i(E)$, $1 \\leq i \\leq 4$, are defined explicitly in terms of $E$ and are factors of another explicit constant $C(E)$ that appears in the conjecture that $\\#\\{p < x: |a_p(E)| \\ \\text{is prime}\\} \\sim C(E) \\frac{x}{(\\log x)^2}$.",
+  "published": "2022-07-18",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2202.11329": {
+  "id": "2202.11329v2",
+  "title": "Unified treatment of Artin-type problems",
+  "abstract": "Since Hooley's seminal 1967 resolution of Artin's primitive root conjecture under the Generalized Riemann Hypothesis, numerous variations of the conjecture have been considered. We present a framework generalizing and unifying many previously considered variants, and prove results in this full generality (under GRH).",
+  "published": "2022-02-23",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2111.12662": {
+  "id": "2111.12662v4",
+  "title": "Sums of two squares are strongly biased towards quadratic residues",
+  "abstract": "Chebyshev famously observed empirically that more often than not, there are more primes of the form $3 \\bmod 4$ up to $x$ than of the form $1 \\bmod 4$. This was confirmed theoretically much later by Rubinstein and Sarnak in a logarithmic density sense. Our understanding of this is conditional on the generalized Riemann hypothesis as well as on the linear independence of the zeros of $L$-functions. We investigate similar questions for sums of two squares in arithmetic progressions. We find a significantly stronger bias than in primes, which happens for almost all integers in a \\emph{natural density} sense. Because the bias is more pronounced, we do not need to assume linear independence of zeros, only a Chowla-type conjecture on nonvanishing of $L$-functions at $1/2$. To illustrate, we have under GRH that the number of sums of two squares up to $x$ that are $1 \\bmod 3$ is greater than those that are $2 \\bmod 3$ 100% of the time in natural density sense.",
+  "published": "2021-11-24",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2109.06829": {
+  "id": "2109.06829v2",
+  "title": "Weighted central limit theorems for central values of $L$-functions",
+  "abstract": "We establish a central limit theorem for the central values of Dirichlet $L$-functions with respect to a weighted measure on the set of primitive characters modulo $q$ as $q \\rightarrow \\infty$. Under the Generalized Riemann Hypothesis (GRH), we also prove a weighted central limit theorem for the joint distribution of the central $L$-values corresponding to twists of two distinct primitive Hecke eigenforms. As applications, we obtain (under GRH) positive proportions of twists for which the central $L$-values simultaneously grow or shrink with $q$ as well as a positive proportion of twists for which linear combinations of the central $L$-values are nonzero.",
+  "published": "2021-09-14",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2106.09813": {
+  "id": "2106.09813v1",
+  "title": "Orders of algebraic numbers in finite fields",
+  "abstract": "For an algebraic number $\u03b1$ we consider the orders of the reductions of $\u03b1$ in finite fields. In the case where $\u03b1$ is an integer, it is known by the work on Artin's primitive root conjecture that the order is \"almost always almost maximal\" assuming the generalized Riemann hypothesis, but unconditional results remain modest. We consider higher degree variants under GRH. First, we modify an argument of Roskam to settle the case where $\u03b1$ and the reduction have degree two. Second, we give a positive lower density result when $\u03b1$ is of degree three and the reduction is of degree two. Third, we give higher rank results in situations where the reductions are of degree two, three, four or six. As an application we give an almost equidistribution result for linear recurrences modulo primes. Finally, we present a general result conditional to GRH and a hypothesis on smooth values of polynomials at prime arguments.",
+  "published": "2021-06-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2104.10055": {
+  "id": "2104.10055v2",
+  "title": "Divisors of Fourier coefficients of two newforms",
+  "abstract": "For a pair of distinct non-CM newforms of weights at least 2, having rational integral Fourier coefficients $a_{1}(n)$ and $a_{2}(n)$, under GRH, we obtain an estimate for the set of primes $p$ such that $$ \u03c9(a_1(p)-a_2(p)) \\le [ 7k+{1}/{2}+k^{1/5}],$$ where $\u03c9(n)$ denotes the number of distinct prime divisors of an integer $n$ and $k$ is the maximum of their weights. As an application, under GRH, we show that the number of primes giving congruences between two such newforms is bounded by $[7k+{1}/{2}+k^{1/5} ]$. We also obtain a multiplicity one result for newforms via congruences.",
+  "published": "2021-04-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2102.02469": {
+  "id": "2102.02469v1",
+  "title": "One-level density and non-vanishing for cubic $L$-functions over the Eisenstein field",
+  "abstract": "We study the one-level density for families of L-functions associated with cubic Dirichlet characters defined over the Eisenstein field. We show that the family of $L$-functions associated with the cubic residue symbols $\u03c7_n$ with $n$ square-free and congruent to 1 modulo 9 satisfies the Katz-Sarnak conjecture for all test functions whose Fourier transforms are supported in $(-13/11, 13/11)$, under GRH. This is the first result extending the support outside the \\emph{trivial range} $(-1, 1)$ for a family of cubic L-functions. This implies that a positive density of the L-functions associated with these characters do not vanish at the central point $s=1/2$. A key ingredient in our proof is a bound on an average of generalized cubic Gauss sums at prime arguments, whose proof is based on the work of Heath-Brown and Patterson.",
+  "published": "2021-02-04",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2101.11853": {
+  "id": "2101.11853v5",
+  "title": "Explicit estimates for Artin $L$-functions: Duke's short-sum theorem and Dedekind Zeta Residues",
+  "abstract": "Under GRH, we establish a version of Duke's short-sum theorem for entire Artin $L$-functions. This yields corresponding bounds for residues of Dedekind zeta functions. All numerical constants in this work are explicit.",
+  "published": "2021-01-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2010.05944": {
+  "id": "2010.05944v2",
+  "title": "Moments of moments of primes in arithmetic progressions",
+  "abstract": "We establish unconditional $\u03a9$-results for all weighted even moments of primes in arithmetic progressions. We also study the moments of these moments and establish lower bounds under GRH. Finally, under GRH and LI we prove an asymptotic for all moments of the associated limiting distribution, which in turn indicates that our unconditional and GRH results are essentially best possible. Using our probabilistic results, we formulate a conjecture on the moments with a precise associated range of validity, which we believe is also best possible. This last conjecture implies a $q$-analogue of the Montgomery-Soundararajan conjecture on the Gaussian distribution of primes in short intervals. The ideas in our proofs include a novel application of positivity in the explicit formula and the combinatorics of arrays of characters which are fixed by certain involutions.",
+  "published": "2020-10-12",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2007.08683": {
+  "id": "2007.08683v3",
+  "title": "Fourier Coefficients of Level 1 Hecke Eigenforms",
+  "abstract": "Lehmer's 1947 conjecture on whether $\u03c4(n)$ vanishes is still unresolved. In this context, it is natural to consider variants of Lehmer's conjecture. We determine many integers that cannot be values of $\u03c4(n)$. For example, among the odd numbers $\u03b1$ such that $|\u03b1|<99$, we determine that $$\u03c4(n) \\notin \\{-9, \\pm 15, \\pm 21, -25, -27, -33, \\pm 35, \\pm 45, \\pm 49, -55, \\pm 63, \\pm 77, -81, \\pm 91 \\}.$$ Moreover, under GRH, we have that $\u03c4(n) \\neq -|\u03b1|$ and that $\u03c4(n) \\notin \\{9,25,27,39,$ $75,81\\}.$ We also consider the level 1 Hecke eigenforms in dimension 1 spaces of cusp forms. For example, for $\u0394E_4 = \\sum_{n = 1}^{\\infty} \u03c4_{16}(n)q^n$, we show that \\begin{align*}\u03c4_{16}(n) \\notin &\\{\\pm \\ell: 1\\leq \\ell \\leq 99, \\ell \\text{ is odd}, \\ell \\neq 33,55,59,67,73,83,89,91\\} \\\\ & \\quad \\quad \\quad \\quad \\quad \\cup \\{-33,-55,-59,-67,-89,-91\\}.\\end{align*} Furthermore, we implement congruences given by Swinnerton-Dyer to rule out additional large primes which divide numerators of specific Bernoulli numbers. To obtain these results, we make use of the theory of Lucas sequences, methods for solving high degree Thue equations, Barros' algorithm for solving hyperelliptic equations, and the theory of continued fractions.",
+  "published": "2020-07-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2006.05417": {
+  "id": "2006.05417v2",
+  "title": "On the distribution of the order and index for the reductions of algebraic numbers",
+  "abstract": "Let $\u03b1_1,\\ldots,\u03b1_r$ be algebraic numbers in a number field $K$ generating a subgroup of rank $r$ in $K^\\times$. We investigate under GRH the number of primes $\\mathfrak p$ of $K$ such that each of the orders of $(\u03b1_i\\bmod\\mathfrak p)$ lies in a given arithmetic progression associated to $\u03b1_i$. We also study the primes $\\mathfrak p$ for which the index of $(\u03b1_i\\bmod\\mathfrak p)$ is a fixed integer or lies in a given set of integers for each $i$. An additional condition on the Frobenius conjugacy class of $\\mathfrak p$ may be considered. Such results are generalizations of a theorem of Ziegler from 2006, which concerns the case $r=1$ of this problem.",
+  "published": "2020-06-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2005.06862": {
+  "id": "2005.06862v3",
+  "title": "Average analytic rank of elliptic curves with prescribed torsion",
+  "abstract": "We show that average analytic rank of elliptic curves with prescribed torsion $G$ is bounded for every torsion group $G$ under GRH for elliptic curve $L$-functions.",
+  "published": "2020-05-14",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2005.04811": {
+  "id": "2005.04811v2",
+  "title": "One level density of low-lying zeros of quadratic Hecke $L$-functions to prime moduli",
+  "abstract": "In this paper, we study the one level density of low-lying zeros of a family of quadratic Hecke $L$-functions to prime moduli over the Gaussian field under the generalized Riemann hypothesis (GRH) and the ratios conjecture. As a corollary, we deduce that at least $75 \\%$ of the members of this family do not vanish at the central point under GRH.",
+  "published": "2020-05-10",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2004.12528": {
+  "id": "2004.12528v1",
+  "title": "The fourth moment of central values of quadratic Hecke $L$-functions in the Gaussian field",
+  "abstract": "We obtain an asymptotic formula for the fourth moment of central values of a family of quadratic Hecke $L$-functions in the Gaussian field under the generalized Riemann hypothesis (GRH). We also establish lower bounds unconditionally and upper bounds under GRH for higher moments of the same family.",
+  "published": "2020-04-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2003.09102": {
+  "id": "2003.09102v2",
+  "title": "On the distribution of analytic ranks of elliptic curves",
+  "abstract": "In this paper, under GRH for elliptic $L$-functions, we give an upper bound for the probability for an elliptic curve with analytic rank $\\leq a$ for $a \\geq 11$, and also give an upper bound of $n$-th moments of analytic ranks of elliptic curves. These are applications of counting elliptic curves with local conditions, for example, having good reduction at $p$.",
+  "published": "2020-03-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2002.12332": {
+  "id": "2002.12332v4",
+  "title": "Norm relations and computational problems in number fields",
+  "abstract": "For a finite group $G$, we introduce a generalization of norm relations in the group algebra $\\mathbb Q[G]$. We give necessary and sufficient criteria for the existence of such relations and apply them to obtain relations between the arithmetic invariants of the subfields of a normal extension of algebraic number fields with Galois group $G$. On the algorithmic side this leads to subfield based algorithms for computing rings of integers, $S$-unit groups and class groups. For the $S$-unit group computation this yields a polynomial time reduction to the corresponding problem in subfields. We compute class groups of large number fields under GRH, and new unconditional values of class numbers of cyclotomic fields.",
+  "published": "2020-02-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2001.05428": {
+  "id": "2001.05428v2",
+  "title": "Distribution of Frobenius elements in families of Galois extensions",
+  "abstract": "Given a Galois extension $L/K$ of number fields, we describe fine distribution properties of Frobenius elements via invariants from representations of finite Galois groups and ramification theory. We exhibit explicit families of extensions in which we evaluate these invariants, and deduce a detailed understanding and a precise description of the possible asymmetries. We establish a general bound on the generic fluctuations of the error term in the Chebotarev density theorem which under GRH is sharper than the Murty-Murty-Saradha and Bella\u00efche refinements of the Lagarias-Odlyzko and Serre bounds, and which we believe is best possible (assuming simplicity, it is of the quality of Montgomery's conjecture on primes in arithmetic progressions). Under GRH and a hypothesis on the multiplicities of zeros up to a certain height, we show that in certain families these fluctuations are dominated by a constant lower order term. As an application of our ideas we refine and generalize results of K. Murty and of J. Bella\u00efche and we answer a question of N. Ng. In particular, in the case where $L/\\mathbb Q$ is Galois and supersolvable, we prove a strong form of a conjecture of K. Murty on the unramified prime ideal of least norm in a given Frobenius set. The tools we use include the Rubinstein-Sarnak machinery based on limiting distributions and a blend of algebraic, analytic, representation theoretic, probabilistic and combinatorial techniques.",
+  "published": "2020-01-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2001.03077": {
+  "id": "2001.03077v1",
+  "title": "Pointwise Bound for $\\ell$-torsion in Class Groups: Elementary Abelian Extensions",
+  "abstract": "Elementary abelian groups are finite groups in the form of $A=(\\mathbb{Z}/p\\mathbb{Z})^r$ for a prime number $p$. For every integer $\\ell>1$ and $r>1$, we prove a non-trivial upper bound on the $\\ell$-torsion in class groups of every $A$-extension. Our results are pointwise and unconditional. When $r$ is large enough, the pointwise bound we obtain also breaks the previously best known bound shown by Ellenberg-Venkatesh under GRH.",
+  "published": "2020-01-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1910.06388": {
+  "id": "1910.06388v2",
+  "title": "Comparing the density of D_4 and S_4 quartic extensions of number fields",
+  "abstract": "When ordered by discriminant, it is known that about 83% of quartic fields over Q have associated Galois group S_4, while the remaining 17% have Galois group D_4. We study these proportions over a general number field F. We find that asymptotically 100% of quadratic number fields have more D_4 extensions than S_4 and that the ratio between the number of D_4 and S_4 quartic extensions is biased arbitrarily in favor of D_4 extensions. Under GRH, we give a lower bound that holds for general number fields.",
+  "published": "2019-10-14",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1907.12185": {
+  "id": "1907.12185v1",
+  "title": "Endomorphism rings of supersingular elliptic curves over $\\mathbb{F}_p$",
+  "abstract": "Let $p>3$ be a fixed prime. For a supersingular elliptic curve $E$ over $\\mathbb{F}_p$ with $j$-invariant $j(E)\\in \\mathbb{F}_p\\backslash\\{0, 1728\\}$, it is well known that the Frobenius map $\u03c0=((x,y)\\mapsto (x^p, y^p))\\in \\mathrm{End}(E)$ satisfies $\u03c0^2=-p$. A result of Ibukiyama tells us that $\\mathrm{End}(E)$ is a maximal order in $\\mathrm{End}(E)\\otimes \\mathbb{Q}$ associated to a (minimal) prime $q$ satisfying $q\\equiv 3 \\bmod 8$ and the quadratic residue $\\bigl(\\frac{p}{q}\\bigr)=-1$ according to $\\frac{1+\u03c0}{2}\\notin \\mathrm{End}(E)$ or $\\frac{1+\u03c0}{2}\\in \\mathrm{End}(E)$. Let $q_j$ denote the minimal $q$ for $E$ with $j=j(E)$. Firstly, we determine the neighborhood of the vertex $[E]$ in the supersingular $\\ell$-isogeny graph if $\\frac{1+\u03c0}{2}\\notin \\mathrm{End}(E)$ and $p>q\\ell^2$ or $\\frac{1+\u03c0}{2}\\in \\mathrm{End}(E)$ and $p>4q\\ell^2$. In particular, under our assumption, we show that there are at most two vertices defined over $\\mathbb{F}_p$ adjacent to $[E]$. Next, under GRH, we obtain the bound $M(p)$ of $q_j$ for all $j$ and estimate the number of supersingular elliptic curves with $q_j<c\\sqrt{p}$. We also computer the upper bound $M(p)$ for all $p<2000$ numerically and show that $M(p)>\\sqrt{p}$ except $p=11,23$ and $M(p)<p\\log^2 p$ for all $p$.",
+  "published": "2019-07-29",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1905.10362": {
+  "id": "1905.10362v2",
+  "title": "Lower Order Terms for the One-Level Density of a Symplectic Family of Hecke L-Functions",
+  "abstract": "In this paper we apply the $L$-function Ratios Conjecture to compute the one-level density for a symplectic family of $L$-functions attached to Hecke characters of infinite order. When the support of the Fourier transform of the corresponding test function $f$ reaches $1$, we observe a transition in the main term, as well as in the lower order term. The transition in the lower order term is in line with behavior recently observed by D. Fiorilli, J. Parks, and A. S\u00f6dergren in their study of a symplectic family of quadratic Dirichlet $L$-functions. We then directly calculate main and lower order terms for test functions $f$ such that supp($\\widehat{f}) \\subset [-\u03b1,\u03b1]$ for some $\u03b1<1$, and observe that this unconditional result is in agreement with the prediction provided by the Ratios Conjecture. As the analytic conductor of these L-functions grow twice as large (on a logarithmic scale) as the cardinality of the family in question, this is the optimal support that can be expected with current methods. Finally as a corollary we deduce that, under GRH, at least 75$\\%$ of these $L$-functions do not vanish at the central point.",
+  "published": "2019-05-23",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1812.06884": {
+  "id": "1812.06884v1",
+  "title": "On the distribution of $\\text{Cl}(K)[l^\\infty]$ for degree $l$ cyclic fields",
+  "abstract": "Using a recent breakthrough of Alexander Smith, we prove that $l^\\infty$-class groups of cyclic degree $l$ fields have the distribution conjectured by Gerth under GRH.",
+  "published": "2018-12-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1812.01048": {
+  "id": "1812.01048v1",
+  "title": "Complete Generalized Fibonacci Sequences Modulo Primes",
+  "abstract": "We study generalized Fibonacci sequences $F_{n+1}=PF_n-QF_{n-1}$ with initial values $F_0=0$ and $F_1=1$. Let $P,Q$ be nonzero integers such that $P^2-4Q$ is not a perfect square. We show that if $Q=\\pm 1$ then the sequence $\\{F_n\\}_{n=0}^\\infty$ misses a congruence class modulo every prime large enough. On the other hand, if $Q \\neq \\pm 1$, we prove that (under GRH) the sequence $\\{F_n\\}_{n=0}^\\infty$ hits every congruence class modulo infinitely many primes.",
+  "published": "2018-12-03",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1710.06834": {
+  "id": "1710.06834v1",
+  "title": "Low-lying zeros of quadratic Dirichlet $L$-functions: A transition in the Ratios Conjecture",
+  "abstract": "We study the $1$-level density of low-lying zeros of quadratic Dirichlet $L$-functions by applying the $L$-functions Ratios Conjecture. We observe a transition in the main term as was predicted by the Katz-Sarnak heuristic as well as in the lower order terms when the support of the Fourier transform of the corresponding test function reaches the point $1$. Our results are consistent with those obtained in previous work under GRH and are furthermore analogous to results of Rudnick in the function field case.",
+  "published": "2017-10-18",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1709.10137": {
+  "id": "1709.10137v1",
+  "title": "Bounds for the $\\ell$-torsion in class groups",
+  "abstract": "We prove for each integer $\\ell\\geq 1$ an unconditional upper bound for the size of the $\\ell$-torsion subgroup $Cl_K[\\ell]$ of the class group of $K$, which holds for all but a zero density set of number fields $K$ of degree $d\\in\\{4,5\\}$ (with the additional restriction in the case $d = 4$ that the field be non-$D_4$). For sufficiently large $\\ell$ this improves recent results of Ellenberg, Matchett Wood, and Pierce, and is also stronger than the best currently known pointwise bounds under GRH. Conditional on GRH and on a weak conjecture on the distribution of number fields our bounds also hold for arbitrary degrees $d$.",
+  "published": "2017-09-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1709.07546": {
+  "id": "1709.07546v2",
+  "title": "On self-dual negacirculant codes of index two and four",
+  "abstract": "In this paper, we study a special kind of factorization of $x^n+1$ over $\\mathbb{F}_q, $ with $q$ a prime power $\\equiv 3~({\\rm mod}~4)$ when $n=2p,$ with $p\\equiv 3~({\\rm mod}~4)$ and $p$ is a prime. Given such a $q$ infinitely many such $p$'s exist that admit $q$ as a primitive root by the Artin conjecture in arithmetic progressions. This number theory conjecture is known to hold under GRH. We study the double (resp. four)-negacirculant codes over finite fields $\\mathbb{F}_q, $ of co-index such $n$'s, including the exact enumeration of the self-dual subclass, and a modified Varshamov-Gilbert bound on the relative distance of the codes it contains.",
+  "published": "2017-09-22",
+  "cats": [
+   "cs.IT"
+  ]
+ },
+ "1610.00226": {
+  "id": "1610.00226v2",
+  "title": "The Distribution of p-Torsion in Degree p Cyclic Fields",
+  "abstract": "We compute all the moments of the p-torsion in the first step of a filtration of the class group defined by Gerth for cyclic fields of degree p, unconditionally for p=3 and under GRH in general. We show that it satisfies a distribution which Gerth conjectured as an extension of the Cohen-Lenstra-Martinet conjectures. In the p=3 case this gives the distribution of the 3-torsion of the class group modulo the Galois invariant part. We follow the strategy used by Fouvry and Kluners in their proof of the distribution of the 4-torsion in quadratic fields.",
+  "published": "2016-10-02",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1606.04119": {
+  "id": "1606.04119v1",
+  "title": "Quantum Unique Ergodicity for half-integral weight forms",
+  "abstract": "We investigate the analogue of the Quantum Unique Ergodicity (QUE) conjecture for half-integral weight automorphic forms. Assuming the Generalized Riemann Hypothesis (GRH) we establish QUE for both half-integral weight holomorphic Hecke cusp forms for $\u0393_0(4)$ lying in Kohnen's plus subspace and for half-integral weight Hecke Maa\u00df cusp forms for $\u0393_0(4)$ lying in Kohnen's plus subspace. By combining the former result along with an argument of Rudnick, it follows that under GRH the zeros of these holomorphic Hecke cusp equidistribute with respect to hyperbolic measure on $\u0393_0(4)\\backslash \\mathbb H$ as the weight tends to infinity.",
+  "published": "2016-06-13",
+  "cats": [
+   "math.NT",
+   "math.DS",
+   "math.SP"
+  ]
+ },
+ "1602.03515": {
+  "id": "1602.03515v3",
+  "title": "Explicit versions of the prime ideal theorem for Dedekind zeta functions under GRH, II",
+  "abstract": "We have proved recently several explicit versions of the prime ideal theorem under GRH. Here we prove a version with optimal asymptotic behaviour.",
+  "published": "2016-02-10",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1508.07682": {
+  "id": "1508.07682v1",
+  "title": "Bounds for the Lang-Trotter conjectures",
+  "abstract": "For a non-CM elliptic curve $E$ defined over the rationals, Lang and Trotter made very deep conjectures concerning the number of primes $p\\leq x$ for which $a_p(E)$ is a fixed integer (and for which the Frobenius field at $p$ is a fixed imaginary quadratic field). Under GRH, we use a smoothed version of the Chebotarev density theorem to improve the best known Lang-Trotter upper bounds of Murty, Murty and Saradha, and Cojocaru and David.",
+  "published": "2015-08-31",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1508.05182": {
+  "id": "1508.05182v1",
+  "title": "Resolving Grosswald's conjecture on GRH",
+  "abstract": "In this paper we examine Grosswald's conjecture on $g(p)$, the least primitive root modulo $p$. Assuming the Generalized Riemann Hypothesis (GRH), and building on previous work by Cohen, Oliveira e Silva and Trudgian, we resolve Grosswald's conjecture by showing that $g(p)< \\sqrt{p} - 2$ for all $p>409$. Our method also shows that under GRH we have $\\hat{g}(p)< \\sqrt{p}-2$ for all $p>2791$, where $\\hat{g}(p)$ is the least prime primitive root modulo $p$.",
+  "published": "2015-08-21",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1412.7373": {
+  "id": "1412.7373v1",
+  "title": "On primitive elements in finite fields of low characteristic",
+  "abstract": "We discuss the problem of constructing a small subset of a finite field containing primitive elements of the field. Given a finite field, $\\mathbb{F}_{q^n}$, small $q$ and large $n$, we show that the set of all low degree polynomials contains the expected number of primitive elements. The main theorem we prove is a bound for character sums over short intervals in function fields. Our result is unconditional and slightly better than what is known (conditionally under GRH) in the integer case and might be of independent interest.",
+  "published": "2014-12-20",
+  "cats": [
+   "math.NT",
+   "cs.CC"
+  ]
+ },
+ "1412.2990": {
+  "id": "1412.2990v1",
+  "title": "Uniform distribution of zeroes of $L$-functions of modular forms",
+  "abstract": "We prove under GRH that zeros of $L$-functions of modular forms of level $N$ and weight $k$ become uniformly distributed on the critical line when $N+k\\to\\infty.$",
+  "published": "2014-12-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1404.1813": {
+  "id": "1404.1813v3",
+  "title": "l-Class groups of cyclic extensions of prime degree l",
+  "abstract": "Let K/F be a cyclic extension of prime degree l over a number field F. If F has class number coprime to l, we study the structure of the l-Sylow subgroup of the class group of K. In particular, when F contains the l-th roots of unity, we obtain bounds for the F_ rank of the l-Sylow subgroup of K using genus theory. We obtain some results valid for general l. Following that, we obtain more complete results for l=5 and F =Q(\u03b6_5). The rank of the 5-class group of K is expressed in terms of power residue symbols. We compare our results with tables obtained using SAGE (the latter is under GRH). We obtain explicit results in several cases. Using these results, and duality theory, we deduce results on the 5-class numbers of fields of the form Q(n^1/5).",
+  "published": "2014-04-07",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1312.4465": {
+  "id": "1312.4465v5",
+  "title": "Explicit smoothed prime ideals theorems under GRH",
+  "abstract": "Let $\u03c8_{\\mathbb K}$ be the Chebyshev function of a number field $\\mathbb K$. Let $\u03c8^{(1)}_{\\mathbb K}(x):=\\int_{0}^{x}\u03c8_{\\mathbb K}(t)\\,d t$ and $\u03c8^{(2)}_{\\mathbb K}(x):=2\\int_{0}^{x}\u03c8^{(1)}_{\\mathbb K}(t)\\,d t$. We prove under GRH explicit inequalities for the differences $|\u03c8^{(1)}_{\\mathbb K}(x) - \\tfrac{x^2}{2}|$ and $|\u03c8^{(2)}_{\\mathbb K}(x) - \\tfrac{x^3}{3}|$. We deduce an efficient algorithm for the computation of the residue of the Dedekind zeta function and a bound on small-norm prime ideals.",
+  "published": "2013-12-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1312.4463": {
+  "id": "1312.4463v4",
+  "title": "Explicit versions of the prime ideal theorem for Dedekind zeta functions under GRH",
+  "abstract": "Let $\u03c8_\\K$ be the Chebyshev function of a number field $\\K$. Under GRH we prove an explicit upper bound for $|\u03c8_\\K(x)-x|$ in terms of the degree and the discriminant of $\\K$. The new bound improves significantly on previous known results.",
+  "published": "2013-12-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1302.1477": {
+  "id": "1302.1477v1",
+  "title": "Arithmetic of abelian varieties with constrained torsion",
+  "abstract": "Let $K$ be a number field. We present several new finiteness results for isomorphism classes of abelian varieties over $K$ whose $\\ell$-power torsion fields are arithmetically constrained for some rational prime $\\ell$. Such arithmetic constraints are related to an unresolved question of Ihara regarding the kernel of the canonical outer Galois representation on the pro-$\\ell$ fundamental group of $P^1 - \\{0,1,\\infty\\}$. Under GRH, we demonstrate the set of classes is finite for any fixed $K$ and any fixed dimension. Without GRH, we prove a semistable version of the result. In addition, several unconditional results are obtained when the degree of $K/\\Q$ and the dimension of abelian varieties are not too large, through a careful analysis of the special fiber of such abelian varieties. In some cases, the results (viewed as a bound on the possible values of $\\ell$) are uniform in the degree of the extension $K/\\Q$.",
+  "published": "2013-02-06",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1301.5663": {
+  "id": "1301.5663v2",
+  "title": "The distribution of the variance of primes in arithmetic progressions",
+  "abstract": "Hooley conjectured that the variance V(x;q) of the distribution of primes up to x in the arithmetic progressions modulo q is asymptotically x log q, in some unspecified range of q\\leq x. On average over 1\\leq q \\leq Q, this conjecture is known unconditionally in the range x/(log x)^A \\leq Q \\leq x; this last range can be improved to x^{\\frac 12+\u03b5} \\leq Q \\leq x under the Generalized Riemann Hypothesis (GRH). We argue that Hooley's conjecture should hold down to (loglog x)^{1+o(1)} \\leq q \\leq x for all values of q, and that this range is best possible. We show under GRH and a linear independence hypothesis on the zeros of Dirichlet L-functions that for moderate values of q, \u03c6(q)e^{-y}V(e^y;q) has the same distribution as that of a certain random variable of mean asymptotically \u03c6(q) log q and of variance asymptotically 2\u03c6(q)(log q)^2. Our estimates on the large deviations of this random variable allow us to predict the range of validity of Hooley's Conjecture.",
+  "published": "2013-01-23",
+  "cats": [
+   "math.NT",
+   "math.PR"
+  ]
+ },
+ "1301.3158": {
+  "id": "1301.3158v2",
+  "title": "Notes on Low discriminants and the generalized Newman conjecture",
+  "abstract": "Generalizing work of Polya, de Bruijn and Newman, we allow the backward heat equation to deform the zeros of quadratic Dirichlet L-functions. There is a real constant \u039b_Kr (generalizing the de Bruijn-Newman constant \u039b) such that for time t>=\u039b_Kr all such L-functions have all their zeros on the critical line; for time t<\u039b_Kr there exist zeros off the line. Under GRH, \u039b_Kr<=0; we make the complementary conjecture 0<=\u039b_Kr. Following the work of Csordas et. al. on Lehmer pairs of Riemann zeros, we use low-lying zeros of quadratic Dirichlet L-functions to show that -1.13* 10^{-7}<\u039b_Kr. In the last section we develop a precise definition of a Low discriminant which is motivated by considerations of random matrix theory. The existence of infinitely many Low discriminants would imply 0<=\u039b_Kr.",
+  "published": "2013-01-14",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1208.5962": {
+  "id": "1208.5962v4",
+  "title": "Low-lying zeros of quadratic Dirichlet L-functions, hyper-elliptic curves and Random Matrix Theory",
+  "abstract": "The statistics of low-lying zeros of quadratic Dirichlet L-functions were conjectured by Katz and Sarnak to be given by the scaling limit of eigenvalues from the unitary symplectic ensemble. The n-level densities were found to be in agreement with this in a certain neighborhood of the origin in the Fourier domain by Rubinstein in his Ph.D. thesis in 1998. An attempt to extend the neighborhood was made in the Ph.D. thesis of Peng Gao (2005), who under GRH gave the density as a complicated combinatorial factor, but it remained open whether it coincides with the Random Matrix Theory factor. For n at most 7 this was recently confirmed by Levinson and Miller. We resolve this problem for all n, not by directly doing the combinatorics, but by passing to a function field analogue, of L-functions associated to hyper-elliptic curves of given genus g over a field of q elements. We show that the answer in this case coincides with Gao's combinatorial factor up to a controlled error. We then take the limit of large finite field size q to infinity and use the Katz-Sarnak equidistribution theorem, which identifies the monodromy of the Frobenius conjugacy classes for the hyperelliptic ensemble with the group USp(2g). Further taking the limit of large genus g to infinity allows us to identify Gao's combinatorial factor with the RMT answer.",
+  "published": "2012-08-29",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1206.5929": {
+  "id": "1206.5929v1",
+  "title": "The average exponent of elliptic curves modulo $p$",
+  "abstract": "Let $E$ be an elliptic curve defined over ${\\mathbb Q}$. For a prime $p$ of good reduction for $E$, denote by $e_p$ the exponent of the reduction of $E$ modulo $p$. Under GRH, we prove that there is a constant $C_E\\in (0, 1)$ such that $$ \\frac{1}{\u03c0(x)} \\sum_{p\\le x} e_p = 1/2 C_E x + O_E\\big(x^{5/6} (\\log x)^{4/3}\\big) $$ for all $x\\ge 2$, where the implied constant depends on $E$ at most. When $E$ has complex multiplication, the same asymptotic formula with a weaker error term $O_E(1/(\\log x)^{1/14})$ is established unconditionally. These improve some recent results of Freiberg and Kurlberg.",
+  "published": "2012-06-26",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1103.2207": {
+  "id": "1103.2207v4",
+  "title": "On GCD(\u03a6_N(a^n),\u03a6_N(b^n))",
+  "abstract": "There has been interest during the last decade in properties of the sequence {gcd(a^n-1,b^n-1)}, n=1,2,3,..., where a,b are fixed (multiplicatively independent) elements in either the rational integers, the polynomials in one variable over the complex numbers, or the polynomials in one variable over a finite field. In the case of the rational integers, Bugeaud, Corvaja and Zannier have obtained an upper bound exp(\u03b5n) for any given \u03b5>0 and all large n, and demonstrate its approximate sharpness by extracting from a paper of Adleman, Pomerance, and Rumely a lower bound \\exp(\\exp(c\\frac{log n}{loglog n})) for infinitely many n, where c is an absolute constant. The upper bound generalizes immediately to gcd(\u03a6_N(a^n), \u03a6_N(b^n)) for any positive integer N, where \u03a6_N(x)$ is the Nth cyclotomic polynomial, the preceding being the case N=1. The lower bound has been generalized in the first author's Ph.D. thesis to N=2. In this paper we generalize the lower bound for arbitrary N but under GRH (the generalized Riemann Hypothesis). The analogue of the lower bound result for gcd(a^n-1,b^n-1) over F_q[T] was proved by Silverman; we prove a corresponding generalization (without GRH).",
+  "published": "2011-03-11",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1102.4557": {
+  "id": "1102.4557v1",
+  "title": "Arithmetic of Division Fields",
+  "abstract": "We study the arithmetic of division fields of semistable abelian varieties A over the rationals. The Galois group of the 2-division field of A is analyzed when the conductor is odd and squarefree. The irreducible semistable mod 2 representations of small conductor are determined under GRH. These results are used in \"Paramodular abelian varieties of odd conductor,\" arXiv:1004.4699.",
+  "published": "2011-02-22",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1005.2998": {
+  "id": "1005.2998v1",
+  "title": "Remarks on the Fourier coefficients of modular forms",
+  "abstract": "We consider a variant of a question of N. Koblitz. For an elliptic curve $E/\\Q$ which is not $\\Q$-isogenous to an elliptic curve with torsion, Koblitz has conjectured that there exists infinitely many primes $p$ such that $N_p(E)=#E(\\F_p)=p+1-a_p(E)$ is also a prime. We consider a variant of this question. For a newform $f$, without CM, of weight $k\\geq 4$, on $\u0393_0(M)$ with trivial Nebentypus $\u03c7_0$ and with integer Fourier coefficients, let $N_p(f)=\u03c7_0(p)p^{k-1}+1-a_p(f)$ (here $a_p(f)$ is the $p^{th}$-Fourier coefficient of $f$). We show under GRH and Artin's Holomorphy Conjecture that there are infinitely many $p$ such that $N_p(f)$ has at most $[5k+1+\\sqrt{\\log(k)}]$ distinct prime factors. We give examples of about hundred forms to which our theorem applies.",
+  "published": "2010-05-17",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ]
+ },
+ "math/0703570v1": {
+  "id": "math/0703570v1",
+  "title": "Generalised Mertens and Brauer-Siegel Theorems",
+  "abstract": "In this article, we prove a generalisation of the Mertens theorem for prime numbers to number fields and algebraic varieties over finite fields, paying attention to the genus of the field (or the Betti numbers of the variety), in order to make it tend to infinity and thus to point out the link between it and the famous Brauer-Siegel theorem. Using this we deduce an explicit version of the generalised Brauer-Siegel theorem under GRH, and a unified proof of this theorem for asymptotically exact families of almost normal number fields.",
+  "published": "2007-03-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "math/0412366v1": {
+  "id": "math/0412366v1",
+  "title": "Higher Correlations of Divisor Sums Related to Primes II: Variations of the error term in the prime number theorem",
+  "abstract": "We calculate the triple correlations for the truncated divisor sum $\u03bb_{R}(n)$. The $\u03bb_{R}(n)$'s behave over certain averages just as the prime counting von Mangoldt function $\u039b(n)$ does or is conjectured to do. We also calculate the mixed (with a factor of $\u039b(n)$) correlations. The results for the moments up to the third degree, and therefore the implications for the distribution of primes in short intervals, are the same as those we obtained (in the first paper with this title) by using the simpler approximation $\u039b_{R}(n)$. However, when $\u03bb_{R}(n)$ is used the error in the singular series approximation is often much smaller than what $\u039b_{R}(n)$ allows. Assuming the Generalized Riemann Hypothesis for Dirichlet $L$-functions, we obtain an $\u03a9_{\\pm}$-result for the variation of the error term in the prime number theorem. Formerly, our knowledge under GRH was restricted to $\u03a9$-results for the absolute value of this variation. An important ingredient in the last part of this work is a recent result due to Montgomery and Soundararajan which makes it possible for us to dispense with a large error term in the evaluation of a certain singular series average. We believe that our results on $\u03bb_{R}(n)$'s and $\u039b_{R}(n)$'s can be employed in diverse problems concerning primes.",
+  "published": "2004-12-18",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "math/0302138v2": {
+  "id": "math/0302138v2",
+  "title": "Special points on products of modular curves",
+  "abstract": "We prove the Andre-Oort conjecture on special points of Shimura varieties for arbitrary products of modular curves, assuming the Generalized Riemann Hypothesis. More explicitly, this means the following. Let n be a positive integer, and let S be a subset of C^n (with C the complex numbers) consisting of points all of whose coordinates are j-invariants of elliptic curves with complex multiplications. Then we prove (under GRH) that the irreducible components of the Zariski closure of S are ``special subvarieties'', i.e., determined by isogeny conditions on coordinates and pairs of coordinates. A weaker variant is proved unconditionally.",
+  "published": "2003-02-12",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ]
+ },
+ "math/9912250v1": {
+  "id": "math/9912250v1",
+  "title": "A two variable Artin conjecture",
+  "abstract": "Let a and b be non-zero rational numbers that are multiplicatively independent. We study the natural density of the set of primes p for which the subgroup of the multiplicative group of the finite field with p elements generated by (a\\mod p) contains (b\\mod p). It is shown that, under assumption of the generalized Riemann hypothesis (GRH), this density exists and equals a positive rational multiple of the universal constant S=\\prod_{p prime}(1-p/(p^3-1)). An explicit value of the density is given under mild conditions on a and b. This extends and corrects earlier work of P.J. Stephens (1976). Our result, in combination with earlier work of the second author, allows us to deduce that any second order linear recurrence with reducible characteristic polynomial having integer elements, has a positive density of prime divisors (under GRH).",
+  "published": "1999-12-06",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2605.17012": {
+  "id": "2605.17012v1",
+  "title": "One-level densities of large even and odd orthogonal families of automorphic L-functions",
+  "abstract": "We prove one-level density results for L-functions attached to primitive forms of level q, averaged over square-free q, conditional on the Generalized Riemann Hypothesis (GRH). We treat the even and odd orthogonal families separately and extend the support of the Fourier transform of the test function to (-3,3). This extended support yields the strongest known non-vanishing results for these families of L-functions and their derivatives at the central point, conditional on GRH.",
+  "published": "2026-05-16",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2510.27573": {
+  "id": "2510.27573v1",
+  "title": "S\u00e1rk\u00f6zy's theorem in $\\mathbf{F}_2[x]$",
+  "abstract": "Green showed that, conditional on GRH, a subset $A \\subseteq [N]$ with $\\mid A \\mid \\gg_\u03b5 N^{\\frac{11}{12}+\u03b5}$ must contain two elements whose difference is $p-1$ for $p$ a prime. We prove an analogous unconditional result for $\\mathbf{F}_2[x]$, improving the exponent to $\\frac{7}{8}+\u03b5$.",
+  "published": "2025-10-31",
+  "cats": [
+   "math.NT",
+   "math.CO"
+  ]
+ },
+ "2309.15872": {
+  "id": "2309.15872v1",
+  "title": "Lower bound on height of algebraic numbers and low lying zeros of the Dedekind zeta-function",
+  "abstract": "In this paper, we establish lower bounds on Weil height of algebraic integers in terms of the low lying zeros of the Dedekind zeta-function. As a result, we prove Lehmer's conjecture for certain infinite non-Galois extensions conditional on GRH. We also introduce and study a condition on prime ideals with small norms for arbitrary infinite extensions, in the spirit of a prime splitting condition for infinite Galois extensions introduced by E. Bombieri and U. Zannier.",
+  "published": "2023-09-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2308.06359": {
+  "id": "2308.06359v1",
+  "title": "Low-Lying Zeros of a Thin Family of Automorphic $L$-Functions in the Level Aspect",
+  "abstract": "We calculate the one-level density of thin subfamilies of a family of Hecke cuspforms formed by twisting the forms in a smaller family by a character. The result gives support up to 1, conditional on GRH, and we also find several of the lower-order main terms. In addition, we find an unconditional result that has only slightly lower support. A crucial step in doing so is the establishment of an on-average version of the Weil bound that applies to twisted Kloosterman sums. Moreover, we average over these thin subfamilies by running over the characters in a coset, and observe that any amount of averaging at all is enough to allow us to get support greater than 1 and thus distinguish between the SO(even) and SO(odd) symmetry types. Finally, we also apply our results to nonvanishing problems for the families studied.",
+  "published": "2023-08-11",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2306.15973": {
+  "id": "2306.15973v3",
+  "title": "Artin's Primitive Root Conjecture in Number Fields and For Matrices",
+  "abstract": "In 1927, E. Artin conjectured that all non-square integers $a\\neq -1$ are a primitive root of $\\mathbb{F}_p$ for infinitely many primes $p$. In 1967, Hooley showed that this conjecture follows from the Generalized Riemann Hypothesis (GRH). In this paper we consider variants of the primitive root conjecture for number fields and for matrices. All results are conditional on GRH. For an algebraic number field $K$ and some element $\u03b1\\in K$, we examine the order of $\u03b1$ modulo various rational primes $p$. We extend previous results of Roskam which only worked for quadratic extensions $K/\\mathbb{Q}$ to more general field extensions of higher degree. Specifically, under some constraints on the Galois group of $K/\\mathbb{Q}$ and on the element $\u03b1\\in K$, we show that $\u03b1$ is of almost maximal order mod $p$ for almost all rational primes $p$ which factor into primes of degree 2 in $K$. We also consider Artin's primitive root conjecture for matrices. Given a matrix $A\\in\\text{GL}_n(\\mathbb{Q})$, we examine the order of $A\\bmod p$ in $\\text{GL}_n(\\mathbb{F}_p)$ for various primes $p$, which turns out to be equivalent to the number field setting.",
+  "published": "2023-06-28",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2006.14907": {
+  "id": "2006.14907v4",
+  "title": "Explicit uniform bounds for Brauer groups of singular K3 surfaces",
+  "abstract": "Let $k$ be a number field. We give an explicit bound, depending only on $[k:\\mathbf{Q}]$ and the discriminant of the N\u00e9ron--Severi lattice, on the size of the Brauer group of a K3 surface $X/k$ that is geometrically isomorphic to the Kummer surface attached to a product of isogenous CM elliptic curves. As an application, we show that the Brauer--Manin set for such a variety is effectively computable. Conditional on GRH, we can also make the explicit bound depend only on $[k:\\mathbf{Q}]$ and remove the condition that the elliptic curves be isogenous. In addition, we show how to obtain a bound, depending only on $[k:\\mathbf{Q}]$, on the number of $\\mathbf{C}$-isomorphism classes of singular K3 surfaces defined over $k$, thus proving an effective version of the strong Shafarevich conjecture for singular K3 surfaces.",
+  "published": "2020-06-26",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ]
+ },
+ "1805.10709": {
+  "id": "1805.10709v2",
+  "title": "Ranks, $2$-Selmer groups, and Tamagawa numbers of elliptic curves with $\\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/8\\mathbb{Z}$-torsion",
+  "abstract": "In 2016, Balakrishnan-Ho-Kaplan-Spicer-Stein-Weigandt produced a database of elliptic curves over $\\mathbb{Q}$ ordered by height in which they computed the rank, the size of the $2$-Selmer group, and other arithmetic invariants. They observed that after a certain point, the average rank seemed to decrease as the height increased. Here we consider the family of elliptic curves over $\\mathbb{Q}$ whose rational torsion subgroup is isomorphic to $\\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/8\\mathbb{Z}$. Conditional on GRH and BSD, we compute the rank of $92\\%$ of the $202461$ curves with parameter height less than $10^3$. We also compute the size of the $2$-Selmer group and the Tamagawa product, and prove that their averages tend to infinity for this family.",
+  "published": "2018-05-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1705.10401": {
+  "id": "1705.10401v1",
+  "title": "Pursuing polynomial bounds on torsion",
+  "abstract": "We show that for all epsilon > 0, there is a constant C(epsilon) > 0 such that for all elliptic curves E defined over a number field F with j(E) in Q we have #E(F)[tors] \\leq C(epsilon)[F:Q]^{5/2+epsilon}. We pursue further bounds on the size of the torsion subgroup of an elliptic curve over a number field E/F that are polynomial in [F:Q] under restrictions on j(E). We give an unconditional result for j(E) lying in a fixed quadratic field that is not imaginary of class number one as well as two further results, one conditional on GRH and one conditional on the strong boundedness of isogenies of prime degree for non-CM elliptic curves.",
+  "published": "2017-05-29",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1703.05058": {
+  "id": "1703.05058v3",
+  "title": "The generalized Fermat equation with exponents 2, 3, n",
+  "abstract": "We study the Generalized Fermat Equation $x^2 + y^3 = z^p$, to be solved in coprime integers, where $p \\ge 7$ is prime. Using modularity and level lowering techniques, the problem can be reduced to the determination of the sets of rational points satisfying certain 2-adic and 3-adic conditions on a finite set of twists of the modular curve $X(p)$. We first develop new local criteria to decide if two elliptic curves with certain types of potentially good reduction at 2 and 3 can have symplectically or anti-symplectically isomorphic $p$-torsion modules. Using these criteria we produce the minimal list of twists of $X(p)$ that have to be considered, based on local information at 2 and 3; this list depends on $p \\bmod 24$. Recent results on mod $p$ representations with image in the normalizer of a split Cartan subgroup allow us to reduce the list further in some cases. Our second main result is the complete solution of the equation when $p = 11$, which previously was the smallest unresolved $p$. One relevant new ingredient is the use of the `Selmer group Chabauty' method introduced by the third author in recent work, applied in an Elliptic Curve Chabauty context, to determine relevant points on $X_0(11)$ defined over certain number fields of degree 12. This result is conditional on GRH, which is needed to show correctness of the computation of the class groups of five specific number fields of degree 36. We also give some partial results for the case $p = 13$.",
+  "published": "2017-03-15",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1606.06103": {
+  "id": "1606.06103v2",
+  "title": "On $\\ell$-torsion in class groups of number fields",
+  "abstract": "For each integer $\\ell \\geq 1$, we prove an unconditional upper bound on the size of the $\\ell$-torsion subgroup of the class group, which holds for all but a zero-density set of field extensions of $\\mathbb{Q}$ of degree $d$, for any fixed $d \\in \\{2,3,4,5\\}$ (with the additional restriction in the case $d=4$ that the field be non-$D_4$). For sufficiently large $\\ell$ (specified explicitly), these results are as strong as a previously known bound that is conditional on GRH. As part of our argument, we develop a probabilistic \"Chebyshev sieve,\" and give uniform, power-saving error terms for the asymptotics of quartic (non-$D_4$) and quintic fields with chosen splitting types at a finite set of primes.",
+  "published": "2016-06-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1503.06634": {
+  "id": "1503.06634v2",
+  "title": "Bounded gaps between prime polynomials with a given primitive root",
+  "abstract": "A famous conjecture of Artin states that there are infinitely many prime numbers for which a fixed integer $g$ is a primitive root, provided $g \\neq -1$ and $g$ is not a perfect square. Thanks to work of Hooley, we know that this conjecture is true, conditional on the truth of the Generalized Riemann Hypothesis. Using a combination of Hooley's analysis and the techniques of Maynard-Tao used to prove the existence of bounded gaps between primes, Pollack has shown that (conditional on GRH) there are bounded gaps between primes with a prescribed primitive root. In the present article, we provide an unconditional proof of the analogue of Pollack's work in the function field case; namely, that given a monic polynomial $g(t)$ which is not an $v$th power for any prime $v$ dividing $q-1$, there are bounded gaps between monic irreducible polynomials $P(t)$ in $\\mathbb{F}_q[t]$ for which $g(t)$ is a primitive root (which is to say that $g(t)$ generates the group of units modulo $P(t)$). In particular, we obtain bounded gaps between primitive polynomials, corresponding to the choice $g(t) = t$.",
+  "published": "2015-03-23",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1304.6937": {
+  "id": "1304.6937v2",
+  "title": "Detecting squarefree numbers",
+  "abstract": "We present an algorithm, based on the explicit formula for $L$-functions and conditional on GRH, for proving that a given integer is squarefree with little or no knowledge of its factorization. We analyze the algorithm both theoretically and practically, and use it to prove that several RSA challenge numbers are not squarefull.",
+  "published": "2013-04-25",
+  "cats": [
+   "math.NT",
+   "cs.DS",
+   "math-ph"
+  ]
+ },
+ "1204.1823": {
+  "id": "1204.1823v1",
+  "title": "On monotonicity of certain weighted summatory functions associated with L-functions",
+  "abstract": "We state some sufficient or equivalent conditions to GRH of general L-functions in terms of monotonicity of certain weighted summatory functions.",
+  "published": "2012-04-09",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2607.01126": {
+  "id": "2607.01126v1",
+  "title": "Distribution of Selmer ranks in prime cyclic extensions",
+  "abstract": "Using modifications to work of Klagsbrun, Mazur, and Rubin, we study (assuming the Extended Riemann Hypothesis) the distribution of Selmer ranks of twist families of some given even-dimensional Galois modules satisfying some mild technical conditions. As a corollary, we study the probability with which a fixed elliptic curve gains (or does not gain) rank in $p$-cyclic extensions, obtaining bounds for this distribution. Likewise, for some superelliptic curves $C$, we bound the average size of $C(L)$ as $L$ ranges over $p$-cyclic extensions over a number field $K$ containing primitive $p$-th roots of unity. Lastly, we study the probability with which a fixed hyperelliptic curve gains (or does not gain) rank in quadratic extensions, also obtaining bounds for this distribution. In all three cases, the extensions under consideration are ordered by the product of ramified primes.",
+  "published": "2026-07-01",
+  "cats": [
+   "math.NT",
+   "math.PR"
+  ]
+ },
+ "2601.21901": {
+  "id": "2601.21901v2",
+  "title": "A generalisation of the Euclid-Mullin sequences",
+  "abstract": "We extend Mullin's prime-generating procedures to produce sequences of primes lying in given residue classes. In particular we study the sequences generated by cyclotomic polynomials $\u03a6_m(cx)$ for suitable $c\\in\\mathbb{Z}$. Under the Extended Riemann Hypothesis in general and unconditionally for some moduli, we show that the analogue of the second Euclid--Mullin sequence omits infinitely many primes $\\equiv1\\pmod{m}$. We further show unconditionally that at least one prime is omitted for infinitely many $m$. This generalises work of the first author for $m=1$ and the second author for $m=2^k$.",
+  "published": "2026-01-29",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2512.19761": {
+  "id": "2512.19761v1",
+  "title": "Some Series Related to Extended Riemann Hypothesis for Dedekind Zeta Functions",
+  "abstract": "We obtain closed form of some infinite series involving derivatives of an analogue of the Riemann xi function for Dedekind zeta function and nontrivial zeros of Dedekind zeta function assuming the Extended Riemann Hypothesis. Conversely, we prove that if this closed form holds, then all of the zeros of Dedekind zeta function beyond a certain height lie on the critical line. This yields a large number of equivalent statements of Riemann Hypothesis.",
+  "published": "2025-12-20",
+  "cats": [
+   "math.GM"
+  ]
+ },
+ "2512.01588": {
+  "id": "2512.01588v2",
+  "title": "Rigorous methods for computational number theory",
+  "abstract": "We present the first algorithm for computing class groups and unit groups of arbitrary number fields that provably runs in probabilistic subexponential time, assuming the Extended Riemann Hypothesis (ERH). Previous subexponential algorithms were either restricted to imaginary quadratic fields, or relied on several heuristic assumptions that have long resisted rigorous analysis. The heart of our method is a new general strategy to provably solve a recurring computational problem in number theory (assuming ERH): given an ideal class $[\\mathfrak{a}]$ of a number field $K$, sample an ideal $\\mathfrak b \\in [\\mathfrak{a}]$ belonging to a particular family of ideals (e.g., the family of smooth ideals, or near-prime ideals). More precisely, let $\\mathcal{S}$ be an arbitrary family of ideals, and $\\mathcal{S}_B$ the family of $B$-smooth ideals. We describe an efficient algorithm that samples ideals $\\mathfrak b \\in [\\mathfrak{a}]$ such that $\\mathfrak b \\in \\mathcal{S} \\cdot\\mathcal{S}_B$ with probability proportional to the density of $\\mathcal{S}$ within the set of all ideals. The case where $\\mathcal{S}$ is the set of prime ideals yields the family $\\mathcal{S}\\cdot\\mathcal{S}_B$ of near-prime ideals, of particular interest in that it constitutes a dense family of efficiently factorable ideals. The case of smooth ideals $\\mathcal{S} = \\mathcal{S}_B$ regularly comes up in index-calculus algorithms (notably to compute class groups and unit groups), where it has long constituted a theoretical obstacle overcome only by heuristic arguments.",
+  "published": "2025-12-01",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2511.13659": {
+  "id": "2511.13659v1",
+  "title": "Average hardness of SIVP for module lattices of fixed rank",
+  "abstract": "The problem of finding short vectors in Euclidean lattices is a central hard problem in complexity theory. The case of module lattices (i.e., lattices which are also modules over a number ring) is of particular interest for cryptography and computational number theory. The hardness of finding short vectors in the asymptotic regime where the rank (as a module) is fixed is supporting the security of quantum-resistant cryptographic standards such as ML-DSA and ML-KEM. In this article we prove the average-case hardness of this problem for uniformly random module lattices (with respect to the natural invariant measure on the space of module lattices of any fixed rank). More specifically, we prove a polynomial-time worst-case to average-case self-reduction for the approximate Shortest Independent Vector Problem ($\u03b3$-SIVP) where the average case is the (discretized) uniform distribution over module lattices, with a polynomially-bounded loss in the approximation factor, assuming the Extended Riemann Hypothesis. This result was previously known only in the rank-1 case (so-called ideal lattices). That proof critically relied on the fact that the space of ideal lattices is a compact group. In higher rank, the space is neither compact nor a group. Our main tool to overcome the resulting challenges is the theory of automorphic forms, which we use to prove a new quantitative rapid equidistribution result for random walks in the space of module lattices.",
+  "published": "2025-11-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2509.21518": {
+  "id": "2509.21518v3",
+  "title": "Some series equivalent to the extended Riemann hypothesis for Dedekind zeta functions",
+  "abstract": "The extended Riemann hypothesis (ERH) for Dedekind zeta functions remains one of the most elusive open problems in number theory. Over the last century, many equivalent statements to the classical Riemann hypothesis alone have been discovered. We prove that the closed form of some infinite series over the non-trivial zeros of Dedekind zeta functions holds if and only if ERH is true.",
+  "published": "2025-09-25",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "2407.05534": {
+  "id": "2407.05534v2",
+  "title": "Enumerating places of $\\mathbf P^1$ up to automorphisms of $\\mathbf P^1$ in quasilinear time",
+  "abstract": "We present an algorithm that, for every fixed degree $n\\ge 3$, will enumerate all degree-$n$ places of the projective line over a finite field $k$ up to the natural action of $\\operatorname{PGL}_2(k)$ using $O(\\log q)$ space and $\\widetilde{O}(q^{n-3})$ time, where $q=\\#k$. Since there are $\u0398(q^{n-3})$orbits of $\\operatorname{PGL}_2(k)$ acting on the set of degree-$n$ places, the algorithm is quasilinear in the size of its output. The algorithm is probabilistic unless we assume the extended Riemann hypothesis. We also present an algorithm for enumerating orbit representatives for the action of $\\operatorname{PGL}_2(k)$ on the degree-$n$ effective divisors of $\\mathbf{P}^1$ over finite fields $k$. The two algorithms depend on one another; our method of enumerating orbits of places of odd degree $n$ depends on enumerating orbits of effective divisors of degree $(n+1)/2$. As an application of the second algorithm, for $g=2$, $3$, and $4$ we implement an algorithm in Magma that computes all hyperelliptic curves of genus $g$ over finite fields $k$ using $O(q^{g-1})$ space and $\\widetilde{O}(q^{2g-1})$ time, where $q=\\#k$. Our implementation runs $60$--$80$ times faster than existing algorithms for computing genus-$2$ hyperelliptic curves, and about $280$ times faster than existing algorithms for computing genus-$3$ hyperelliptic curves. We know of no other implementations of algorithms to compute genus-$4$ hyperelliptic curves.",
+  "published": "2024-07-08",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ]
+ },
+ "2304.12075": {
+  "id": "2304.12075v3",
+  "title": "Chebotar\u00ebv's nonvanishing minors for eigenvectors of random matrices and graphs",
+  "abstract": "For a matrix $\\mathbf{M} \\in \\mathbb{K}^{n \\times n}$ we establish a condition on the Galois group of the characteristic polynomial $\\varphi_\\mathbf{M}$ that induces nonvanishing of the minors of the eigenvector matrix of $\\mathbf{M}$. For $\\mathbb{K}=\\mathbb{Z}$ recent results by Eberhard show that, conditionally on the extended Riemann hypothesis, this condition is satisfied with high probability and hence with high probability the minors of eigenvector matrices of random integer matrices are nonzero. For random graphs this yields a novel uncertainty principle, related to Chebotar\u00ebv's theorem on the roots of unity and results from Tao and Meshulam. We also show the application in graph signal processing and the connection to the rank of the walk matrix.",
+  "published": "2023-04-24",
+  "cats": [
+   "math.SP",
+   "math.PR"
+  ]
+ },
+ "2106.04049": {
+  "id": "2106.04049v1",
+  "title": "Random symmetric matrices: rank distribution and irreducibility of the characteristic polynomial",
+  "abstract": "Conditional on the extended Riemann hypothesis, we show that with high probability, the characteristic polynomial of a random symmetric $\\{\\pm 1\\}$-matrix is irreducible. This addresses a question raised by Eberhard in recent work. The main innovation in our work is establishing sharp estimates regarding the rank distribution of symmetric random $\\{\\pm 1\\}$-matrices over $\\mathbb{F}_p$ for primes $2 < p \\leq \\exp(O(n^{1/4}))$. Previously, such estimates were available only for $p = o(n^{1/8})$. At the heart of our proof is a way to combine multiple inverse Littlewood--Offord-type results to control the contribution to singularity-type events of vectors in $\\mathbb{F}_p^{n}$ with anticoncentration at least $1/p + \u03a9(1/p^2)$. Previously, inverse Littlewood--Offord-type results only allowed control over vectors with anticoncentration at least $C/p$ for some large constant $C > 1$.",
+  "published": "2021-06-08",
+  "cats": [
+   "math.PR",
+   "math.NT"
+  ]
+ },
+ "2008.01223": {
+  "id": "2008.01223v2",
+  "title": "The characteristic polynomial of a random matrix",
+  "abstract": "Form an $n \\times n$ matrix by drawing entries independently from $\\{\\pm1\\}$ (or another fixed nontrivial finitely supported distribution in $\\mathbf{Z}$) and let $\u03c6$ be the characteristic polynomial. Conditionally on the extended Riemann hypothesis, with high probability $\u03c6$ is irreducible and $\\mathrm{Gal}(\u03c6) \\geq A_n$.",
+  "published": "2020-08-03",
+  "cats": [
+   "math.NT",
+   "math.PR"
+  ]
+ },
+ "1910.08976": {
+  "id": "1910.08976v1",
+  "title": "The prime number race and zeros of Dirichlet L-functions off the critical line",
+  "abstract": "Let $\u03c0_{q,a}(x)$ denote the number of primes $\\le x$ in the progression $a$ modulo $q$. We study subtle inequities in these functions, with $q$ fixed and variable $a$ (sometimes called 'prime race problems'). It is known unconditionally for many triples $(q,a,b)$ that the difference $\u03c0_{q,a}(x) - \u03c0_{q,b}(x)$ changes sign infinitely often, although there may be a pronounced bias toward one sign (first observed by Chebyshev in 1853). Similar results for the comparison of three or more prime counting functions all require the assumption of ERH (extended Riemann Hypothesis for the Dirichlet L-functions modulo $q$). In this paper we show that the assumption of ERH is, in a sense, necessary. That is, we prove, for any quadruple $(q,a,b,c)$ with $a,b,c$ co-prime to $q$, that the existence of certain hypothetical configurations of zeros of Dirichlet L-functions lying off the critical line imply that one of the six possible orderings of the three functions $\u03c0_{q,a}(x), \u03c0_{q,b}(x), \u03c0_{q,c}(x)$ does not occur at all for large enough $x$.",
+  "published": "2019-10-20",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1908.02394": {
+  "id": "1908.02394v2",
+  "title": "An Unconditional Improvement to the Running Time of the Quadratic Frobenius Test",
+  "abstract": "In a 2006 paper, Damg\u00e5rd and Frandsen designed a faster version of the Quadratic Frobenius Test. This test assumes the Extended Riemann Hypothesis in order to find small nonresidues, which allow construction of quadratic extensions with faster arithmetic. In this paper, I describe a version of the test using small nonresidues, without assuming any unproven hypothesis.",
+  "published": "2019-08-06",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1807.01561": {
+  "id": "1807.01561v1",
+  "title": "Generating subgroups of ray class groups with small prime ideals",
+  "abstract": "Explicit bounds are given on the norms of prime ideals generating arbitrary subgroups of ray class groups of number fields, assuming the Extended Riemann Hypothesis. These are the first explicit bounds for this problem, and are significantly better than previously known asymptotic bounds. Applied to the integers, they express that any subgroup of index $i$ of the multiplicative group of integers modulo $m$ is generated by prime numbers smaller than $16(i\\log m)^2$, subject to the Riemann Hypothesis. Two particular consequences relate to mathematical cryptology. Applied to cyclotomic fields, they provide explicit bounds on generators of the relative class group, needed in some previous work on the shortest vector problem on ideal lattices. Applied to Jacobians of hyperelliptic curves, they allow one to derive bounds on the degrees of isogenies required to make their horizontal isogeny graphs connected. Such isogeny graphs are used to study the discrete logarithm problem on said Jacobians.",
+  "published": "2018-07-04",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1611.00575": {
+  "id": "1611.00575v1",
+  "title": "On the Number of Periodic Points of Quadratic Dynamical Systems Modulo a Prime",
+  "abstract": "In 2004 Vasiga and Shallit studied the number of periodic points of two particular discrete quadratic maps modulo prime numbers. They found the asymptotic behaviour of the sum of the number of periodic points for all primes less than some bound, assuming the Extended Riemann Hypothesis. Later that same year Chou and Shparlinski proved this asymptotic result without assuming any unproven hypotheses. Inspired by this we perform experiments and find a striking pattern in the behaviour of the sum of the number of periodic points for quadratic maps other than the two particular ones studied previously. From simulations it appears that the sum of the number of periodic points of all quadratic maps of this type behave the same. Finally we find that numerically the distribution of the amounts of periodic points seems to be Rayleigh.",
+  "published": "2016-11-02",
+  "cats": [
+   "math.DS"
+  ]
+ },
+ "1610.04712": {
+  "id": "1610.04712v2",
+  "title": "A Near-Linear Pseudopolynomial Time Algorithm for Subset Sum",
+  "abstract": "Given a set $Z$ of $n$ positive integers and a target value $t$, the Subset Sum problem asks whether any subset of $Z$ sums to $t$. A textbook pseudopolynomial time algorithm by Bellman from 1957 solves Subset Sum in time $O(nt)$. This has been improved to $O(n \\max Z)$ by Pisinger [J. Algorithms'99] and recently to $\\tilde O(\\sqrt{n} t)$ by Koiliaris and Xu [SODA'17]. Here we present a simple randomized algorithm running in time $\\tilde O(n+t)$. This improves upon a classic algorithm and is likely to be near-optimal, since it matches conditional lower bounds from Set Cover and k-Clique. We then use our new algorithm and additional tricks to improve the best known polynomial space solution from time $\\tilde O(n^3 t)$ and space $\\tilde O(n^2)$ to time $\\tilde O(nt)$ and space $\\tilde O(n \\log t)$, assuming the Extended Riemann Hypothesis. Unconditionally, we obtain time $\\tilde O(n t^{1+\\varepsilon})$ and space $\\tilde O(n t^\\varepsilon)$ for any constant $\\varepsilon > 0$.",
+  "published": "2016-10-15",
+  "cats": [
+   "cs.DS"
+  ]
+ },
+ "1502.07953": {
+  "id": "1502.07953v1",
+  "title": "Unconditional Class Group Tabulation of Imaginary Quadratic Fields to $|\u0394| < 2^{40}$",
+  "abstract": "We present an improved algorithm for tabulating class groups of imaginary quadratic fields of bounded discriminant. Our method uses classical class number formulas involving theta-series to compute the group orders unconditionally for all $\u0394\\not \\equiv 1 \\pmod{8}.$ The group structure is resolved using the factorization of the group order. The $1 \\bmod 8$ case was handled using the methods of \\cite{jacobson}, including the batch verification method based on the Eichler-Selberg trace formula to remove dependence on the Extended Riemann Hypothesis. Our new method enabled us to extend the previous bound of $|\u0394| < 2 \\cdot 10^{11}$ to $2^{40}$. Statistical data in support of a variety conjectures is presented, along with new examples of class groups with exotic structures.",
+  "published": "2015-02-27",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1409.6827": {
+  "id": "1409.6827v1",
+  "title": "The $T_{4}$ and $G_{4}$ constructions of Costas arrays",
+  "abstract": "We examine two particular constructions of Costas arrays known as the Taylor variant of the Lempel construction, or the $T_{4}$ construction, and the variant of the Golomb construction, or the $G_{4}$ construction. We connect these constructions with the concept of Fibonacci primitive roots, and show that under the Extended Riemann Hypothesis the $T_{4}$ and $G_{4}$ constructions are valid infinitely often.",
+  "published": "2014-09-24",
+  "cats": [
+   "math.NT",
+   "math.CO"
+  ]
+ },
+ "1406.7078": {
+  "id": "1406.7078v1",
+  "title": "Close to Uniform Prime Number Generation With Fewer Random Bits",
+  "abstract": "In this paper, we analyze several variants of a simple method for generating prime numbers with fewer random bits. To generate a prime $p$ less than $x$, the basic idea is to fix a constant $q\\propto x^{1-\\varepsilon}$, pick a uniformly random $a<q$ coprime to $q$, and choose $p$ of the form $a+t\\cdot q$, where only $t$ is updated if the primality test fails. We prove that variants of this approach provide prime generation algorithms requiring few random bits and whose output distribution is close to uniform, under less and less expensive assumptions: first a relatively strong conjecture by H.L. Montgomery, made precise by Friedlander and Granville; then the Extended Riemann Hypothesis; and finally fully unconditionally using the Barban-Davenport-Halberstam theorem. We argue that this approach has a number of desirable properties compared to previous algorithms.",
+  "published": "2014-06-27",
+  "cats": [
+   "cs.CR",
+   "math.NT"
+  ]
+ },
+ "1406.3672": {
+  "id": "1406.3672v3",
+  "title": "Deterministic polynomial factoring under the assumption of the Extended Riemann Hypothesis (ERH)",
+  "abstract": "We consider the problem of deterministically factoring a univariate polynomial over a finite field under the assumption of the Extended Riemann Hypothesis (ERH). This work builds upon the line of approach first explored by Gao in $2001$. The general approach has been to implicitly construct a graph with the roots as vertices and the edges formed by some polynomial time computable relation. The algorithm then fails to factor a polynomial if this associated graph turns out to be \\emph{regular}. In the first part of our work we strengthen the edge relation so that the resulting set of graphs we obtain are subgraphs of Gao's graphs, all of which must be \\emph{regular}. In the second part of our work we strengthen the regularity condition of these graphs. This is accomplished by finding a parallel between their algorithms and the $1$-dimensional Weisfeiler-Leman algorithm for solving the Graph Isomorphism problem. We observe that the general principle behind their algorithms is to separate the roots by computing the $1$-dimensional Weisfeiler-Leman approximation to the orbits of this graph. This leads us to the natural question of whether this approximation may be improved. We then go on to show how to implicitly compute the $2$-dimensional Weisfeiler-Leman approximation of the orbits of these graphs. The polynomials that our algorithm fails to factor form graphs that are \\emph{strongly regular} and their set of adjacency matrices forms a combinatorial structure called an \\emph{Association scheme}.",
+  "published": "2014-06-14",
+  "cats": [
+   "cs.DM"
+  ]
+ },
+ "1304.0188": {
+  "id": "1304.0188v3",
+  "title": "Evasive Properties of Sparse Graphs and Some Linear Equations in Primes",
+  "abstract": "We give an unconditional version of a conditional, on the Extended Riemann Hypothesis, result of L. Babai, A. Banerjee, R. Kulkarni and V. Naik (2010) on the evasiveness of sparse graphs.",
+  "published": "2013-03-31",
+  "cats": [
+   "cs.CC",
+   "math.CO",
+   "math.NT"
+  ]
+ },
+ "1010.5442": {
+  "id": "1010.5442v2",
+  "title": "The number of solutions of lambda(x)=n",
+  "abstract": "We study the question of whether for each n there is another integer m with lambda(m)=lambda(n), where lambda is Carmichael's function. We give a \"near\" proof of the fact that this is the case unconditionally, and a complete conditional proof under the Extended Riemann Hypothesis. The main tool is a count of prime chains from paper arXiv:0906.3380.",
+  "published": "2010-10-26",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "1001.4829": {
+  "id": "1001.4829v2",
+  "title": "Evasiveness and the Distribution of Prime Numbers",
+  "abstract": "We confirm the eventual evasiveness of several classes of monotone graph properties under widely accepted number theoretic hypotheses. In particular we show that Chowla's conjecture on Dirichlet primes implies that (a) for any graph $H$, \"forbidden subgraph $H$\" is eventually evasive and (b) all nontrivial monotone properties of graphs with $\\le n^{3/2-\u03b5}$ edges are eventually evasive. ($n$ is the number of vertices.) While Chowla's conjecture is not known to follow from the Extended Riemann Hypothesis (ERH, the Riemann Hypothesis for Dirichlet's $L$ functions), we show (b) with the bound $O(n^{5/4-\u03b5})$ under ERH. We also prove unconditional results: (a$'$) for any graph $H$, the query complexity of \"forbidden subgraph $H$\" is $\\binom{n}{2} - O(1)$; (b$'$) for some constant $c>0$, all nontrivial monotone properties of graphs with $\\le cn\\log n+O(1)$ edges are eventually evasive. Even these weaker, unconditional results rely on deep results from number theory such as Vinogradov's theorem on the Goldbach conjecture. Our technical contribution consists in connecting the topological framework of Kahn, Saks, and Sturtevant (1984), as further developed by Chakrabarti, Khot, and Shi (2002), with a deeper analysis of the orbital structure of permutation groups and their connection to the distribution of prime numbers. Our unconditional results include stronger versions and generalizations of some result of Chakrabarti et al.",
+  "published": "2010-01-27",
+  "cats": [
+   "cs.CC",
+   "cs.DM"
+  ]
+ },
+ "0908.0093": {
+  "id": "0908.0093v2",
+  "title": "Chebyshev's bias for products of two primes",
+  "abstract": "Under two assumptions, we determine the distribution of the difference between two functions each counting the numbers < x that are in a given arithmetic progression modulo q and the product of two primes. The two assumptions are (i) the Extended Riemann Hypothesis for Dirichlet L-functions modulo q, and (ii) that the imaginary parts of the nontrivial zeros of these L-functions are linearly independent over the rationals. Our results are analogs of similar results proved for primes in arithmetic progressions by Rubinstein and Sarnak. In particular, we show that the bias for products of two primes is always reversed from the bias for primes. For example, while Rubinstein and Sarnak showed, under (i) and (ii), that 99.6% of the time there are more primes up to x which are 3 mod 4 than those which are 1 mod 4, we show that 89.4% of the time, there are more products of two primes which are 1 mod 4 than 3 mod 4.",
+  "published": "2009-08-03",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "0803.0471": {
+  "id": "0803.0471v1",
+  "title": "Using the smoothness of p-1 for computing roots modulo p",
+  "abstract": "We prove, without recourse to the Extended Riemann Hypothesis, that the projection modulo $p$ of any prefixed polynomial with integer coefficients can be completely factored in deterministic polynomial time if $p-1$ has a $(\\ln p)^{O(1)}$-smooth divisor exceeding $(p-1)^{{1/2}+\u03b4}$ for some arbitrary small $\u03b4$. We also address the issue of computing roots modulo $p$ in deterministic time.",
+  "published": "2008-03-04",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "0802.2838": {
+  "id": "0802.2838v1",
+  "title": "Factoring Polynomials over Finite Fields using Balance Test",
+  "abstract": "We study the problem of factoring univariate polynomials over finite fields. Under the assumption of the Extended Riemann Hypothesis (ERH), (Gao, 2001) designed a polynomial time algorithm that fails to factor only if the input polynomial satisfies a strong symmetry property, namely square balance. In this paper, we propose an extension of Gao's algorithm that fails only under an even stronger symmetry property. We also show that our property can be used to improve the time complexity of best deterministic algorithms on most input polynomials. The property also yields a new randomized polynomial time algorithm.",
+  "published": "2008-02-20",
+  "cats": [
+   "cs.DS",
+   "cs.DM"
+  ]
+ },
+ "0709.2704": {
+  "id": "0709.2704v1",
+  "title": "On RSA Moduli with Almost Half of the Bits Prescribed",
+  "abstract": "We show that using character sum estimates due to H. Iwaniec leads to an improvement of recent results about the distribution and finding RSA moduli $M=pl$, where $p$ and $l$ are primes, with prescribed bit patterns. We are now able to specify about $n$ bits instead of about $n/2$ bits as in the previous work. We also show that the same result of H. Iwaniec can be used to obtain an unconditional version of a combinatorial result of W. de Launey and D. Gordon that was originally derived under the Extended Riemann Hypothesis.",
+  "published": "2007-09-17",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "0708.1562": {
+  "id": "0708.1562v1",
+  "title": "Products in Residue Classes",
+  "abstract": "We consider a problem of P. Erdos, A. M. Odlyzko and A. Sarkozy about the representation of residue classes modulo m by products of two not too large primes. While it seems that even the Extended Riemann Hypothesis is not powerful enough to achieve the expected results, here we obtain some unconditional results ``on average'' over moduli m and residue classes modulo m and somewhat stronger results when the average is restricted to prime moduli m = p. We also consider the analogous question wherein the primes are replaced by easier sequences so, quite naturally, we obtain much stronger results.",
+  "published": "2007-08-11",
+  "cats": [
+   "math.NT"
+  ]
+ },
+ "math/0603275v2": {
+  "id": "math/0603275v2",
+  "title": "Quantum Knots and Riemann Hypothesis",
+  "abstract": "In this paper we propose a quantum gauge system from which we construct generalized Wilson loops which will be as quantum knots. From quantum knots we give a classification table of knots where knots are one-to-one assigned with an integer such that prime knots are bijectively assigned with prime numbers and the prime number 2 corresponds to the trefoil knot. Then by considering the quantum knots as periodic orbits of the quantum system and by the identity of knots with integers and an approach which is similar to the quantum chaos approach of Berry and Keating we derive a trace formula which may be called the von Mangoldt-Selberg-Gutzwiller trace formula. From this trace formula we then give a proof of the Riemann Hypothesis. For our proof of the Riemann Hypothesis we show that the Hilbert-Polya conjecture holds that there is a self-adjoint operator for the nontrivial zeros of the Riemann zeta function and this operator is the Virasoro energy operator with central charge $c=\\frac12$. Our approach for proving the Riemann Hypothesis can also be extended to prove the Extended Riemann Hypothesis. We also investigate the relation of our approach for proving the Riemann Hypothesis with the Random Matrix Theory for $L$-functions.",
+  "published": "2006-03-12",
+  "cats": [
+   "math.GM"
+  ]
+ },
+ "math/0511228v5": {
+  "id": "math/0511228v5",
+  "title": "CM newforms with rational coefficients",
+  "abstract": "We classify newforms with rational Fourier coefficients and complex multiplication for fixed weight up to twisting. Under the extended Riemann hypothesis for odd real Dirichlet characters, these newforms are finite in number. We produce tables for weights 3 and 4, where finiteness holds unconditionally.",
+  "published": "2005-11-09",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ]
+ }
+}

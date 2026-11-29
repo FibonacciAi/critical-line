@@ -1,0 +1,15 @@
+squares  h=1 E=h: 9a violated in 8/18 (a,b,y,s); 9c violated for 1 (a,b,y) triples
+squares  h=2 E=h: 9a violated in 12/39 (a,b,y,s); 9c violated for 1 (a,b,y) triples
+squares  h=3 E=h: 9a violated in 30/68 (a,b,y,s); 9c violated for 2 (a,b,y) triples
+squares  h=4 E=h: 9a violated in 240/504 (a,b,y,s); 9c violated for 12 (a,b,y) triples
+   Q_s(t1,t1) on V_0, s=-6..2: [0, 4, -8, 4, 1, -2, 1, 0, 0]
+powers2  h=1 E=h: 9a violated in 6/18 (a,b,y,s); 9c violated for 1 (a,b,y) triples
+powers2  h=2 E=h: 9a violated in 70/208 (a,b,y,s); 9c violated for 6 (a,b,y) triples
+powers2  h=3 E=h: 9a violated in 266/408 (a,b,y,s); 9c violated for 16 (a,b,y) triples
+powers2  h=4 E=h: 9a violated in 2458/3360 (a,b,y,s); 9c violated for 104 (a,b,y) triples
+   Q_s(t1,t1) on V_0, s=-6..2: [0, 4, -8, 6, -3, 0, 1, 0, 0]
+odd      h=1 E=h: 9a violated in 8/18 (a,b,y,s); 9c violated for 1 (a,b,y) triples
+odd      h=2 E=h: 9a violated in 12/39 (a,b,y,s); 9c violated for 1 (a,b,y) triples
+odd      h=3 E=h: 9a violated in 192/340 (a,b,y,s); 9c violated for 12 (a,b,y) triples
+odd      h=4 E=h: 9a violated in 246/588 (a,b,y,s); 9c violated for 12 (a,b,y) triples
+   Q_s(t1,t1) on V_0, s=-6..2: [12, -10, 8, -6, 4, -2, 1, 0, 0]

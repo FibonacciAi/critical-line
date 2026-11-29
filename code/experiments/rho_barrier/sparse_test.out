@@ -1,0 +1,48 @@
+squares   restrict(ii) labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 4), (1, 1, 7), (2, 2, 12)]
+squares   restrict(ii) labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 3), (1, 1, 4), (2, 2, 6)]
+squares   project(i)   labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 4), (1, 1, 7), (2, 2, 12)]
+squares   project(i)   labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 3), (1, 1, 4), (2, 2, 6)]
+powers2   restrict(ii) labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (2, 2, 7), (4, 4, 12)]
+powers2   restrict(ii) labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (2, 2, 6), (4, 4, 10)]
+powers2   project(i)   labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (2, 2, 7), (4, 4, 12)]
+powers2   project(i)   labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (2, 2, 6), (4, 4, 10)]
+odd       restrict(ii) labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 4), (2, 2, 7), (2, 2, 12)]
+odd       restrict(ii) labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 3), (2, 2, 5), (2, 2, 7)]
+odd       project(i)   labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 4), (2, 2, 7), (2, 2, 12)]
+odd       project(i)   labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 3), (2, 2, 5), (2, 2, 7)]
+even      restrict(ii) labels=all first failures: {'9a': 'h=2,E=0,a=(1,),b=(2,),y=()', '9b': 'h=2,E=0,a=(1,),b=(2,),y=()', '9c': 'h=2,E=0,a=(1,),b=(2,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(0, 0, 2), (1, 1, 4), (0, 0, 7), (2, 2, 12)]
+even      restrict(ii) labels=S   first failures: {'9a': 'h=2,E=0,a=(2,),b=(2,),y=()', '9b': 'h=2,E=0,a=(2,),b=(2,),y=()', '9c': 'h=2,E=0,a=(2,),b=(2,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(0, 0, 1), (1, 1, 2), (0, 0, 2), (2, 2, 4)]
+even      project(i)   labels=all first failures: {'9a': 'h=2,E=0,a=(1,),b=(2,),y=()', '9b': 'h=2,E=0,a=(1,),b=(2,),y=()', '9c': 'h=2,E=0,a=(1,),b=(2,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(0, 0, 2), (1, 1, 4), (0, 0, 7), (2, 2, 12)]
+even      project(i)   labels=S   first failures: {'9a': 'h=2,E=0,a=(2,),b=(2,),y=()', '9b': 'h=2,E=0,a=(2,),b=(2,),y=()', '9c': 'h=2,E=0,a=(2,),b=(2,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(0, 0, 1), (1, 1, 2), (0, 0, 2), (2, 2, 4)]
+first3    restrict(ii) labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (3, 3, 7), (4, 4, 12)]
+first3    restrict(ii) labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (3, 3, 7), (4, 4, 11)]
+first3    project(i)   labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (3, 3, 7), (4, 4, 12)]
+first3    project(i)   labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=1,E=0,a=(1,),b=(1,),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (2, 2, 4), (3, 3, 7), (4, 4, 11)]
+all_but_2 restrict(ii) labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=2,E=0,a=(1, 1),b=(1, 1),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 4), (2, 2, 7), (3, 3, 12)]
+all_but_2 restrict(ii) labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=2,E=0,a=(1, 1),b=(1, 1),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 3), (2, 2, 5), (3, 3, 8)]
+all_but_2 project(i)   labels=all first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=2,E=0,a=(1, 1),b=(1, 1),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 4), (2, 2, 7), (3, 3, 12)]
+all_but_2 project(i)   labels=S   first failures: {'9a': 'h=1,E=0,a=(1,),b=(1,),y=()', '9b': 'h=1,E=0,a=(1,),b=(1,),y=()', '9c': 'h=2,E=0,a=(1, 1),b=(1, 1),y=()'}
+          pairing (rank, dim V^S_h, #labels) h=1..4: [(1, 1, 2), (1, 1, 3), (2, 2, 5), (3, 3, 8)]

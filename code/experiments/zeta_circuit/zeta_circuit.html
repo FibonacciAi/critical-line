@@ -1,0 +1,148 @@
+<title>Zeta Circuit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Build sheet for the zeta circuit. Same night-sky look as Space of Tori and Vibration, on purpose. */
+:root{--bg:#06080F;--panel:#0D111C;--ink:#F3EFE6;--mute:#A4A29A;--line:rgba(243,239,230,.13);--gold:#F2C14E;--teal:#4FD1C5;--rose:#F07A8A;
+  --display:"Space Grotesk",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 56px;display:flex;flex-direction:column;gap:22px}
+h1{font:700 clamp(28px,4.6vw,44px)/1.08 var(--display);margin:0;letter-spacing:-.02em}
+h2{font:700 18px/1.2 var(--display);margin:0}
+p{margin:0;max-width:72ch}
+.lede{color:var(--mute)}
+.kick{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card p,.card li{font-size:14px;color:var(--mute)}
+.card ol,.card ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.card b{color:var(--ink);font-weight:500}
+canvas{display:block;width:100%;border-radius:10px;background:#04060B;touch-action:none}
+#board{aspect-ratio:0.62/1}#delay{aspect-ratio:1.5/1}
+@media (max-width:860px){#board{aspect-ratio:0.8/1}}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,a.btn{font:500 13px var(--mono);color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:9px;height:34px;padding:0 12px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button:hover,a.btn:hover{border-color:var(--gold)}
+button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+button:focus-visible,a.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font:12.5px/1.5 var(--mono)}
+td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+.stat{font:12px/1.5 var(--mono);color:var(--ink)}
+.stat b{color:var(--gold);font-weight:500}
+.key{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.note{font-size:13px;color:var(--mute)}
+</style>
+
+<div class="wrap">
+  <div class="kick">Build sheet · prototype design</div>
+  <h1>Zeta Circuit</h1>
+  <p class="lede">A board of ordinary capacitors and coils whose shape is the modular surface from Space of Tori. Feed it a signal through its one port and the reflected signal's delay dips at frequencies set by the zeros of the Riemann zeta function. No number theory goes into the board: only the geometry of the surface, turned into part values. Every curve on this page comes from ngspice, a standard circuit simulator, run on the actual parts list.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>The board</h2>
+      <canvas id="board" aria-label="The circuit drawn on the hyperbolic triangle: capacitor nodes and inductor edges, port at the top"></canvas>
+      <div class="stat" id="bstat"></div>
+      <p>Each dot is a capacitor to ground. Each line is a coil joining two dots. The board outline is half of the gold region from Space of Tori: the strip 0 ≤ x ≤ ½ above the arc |z| = 1, drawn with height on a log scale. All the dots along the top edge are joined by one copper bar, the <b>port</b>: that bar is where the horn would continue upward. The sides and the arc are left open, which is how the mirror symmetry of the surface enters.</p>
+    </div>
+    <div class="card">
+      <h2>What the analyser should see</h2>
+      <canvas id="delay" aria-label="Group delay of the circuit's reflection against frequency, with dips at the predicted zeta-zero frequencies"></canvas>
+      <div class="row"><button type="button" data-v="E24_Q30" aria-pressed="true">5% parts, coil Q 30</button><button type="button" data-v="E24_Q15" aria-pressed="false">coil Q 15</button><button type="button" data-v="E96_1pct" aria-pressed="false">1% parts, lossless</button><button type="button" data-v="ideal" aria-pressed="false">exact values</button></div>
+      <div class="stat"><span class="key" style="background:#F3EFE6"></span>simulated board (ngspice) <span class="key" style="background:#F2C14E;margin-left:12px"></span>where zeta zeros #1 to #4 predict a dip</div>
+      <div class="stat" id="dstat"></div>
+      <p>The curve is the delay of φ, the surface's scattering phase, worked out from the port's measured admittance. Each Riemann zero ½ + iγ gives a dip of depth about 8 at r = γ/2, where the frequency is f = √(¼ + r²)/(2π√(L₀C₀)). The predictions are fixed before anything is built: 1.000, 1.485, 1.766 and 2.148 MHz. The simulated board lands about 0.2–0.9% low because of its finite mesh.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Parts and numbers</h2>
+    <div class="tw"><table id="spec"></table></div>
+    <p class="note">The full netlist (<code>modular_surface.cir</code>, runs as-is in ngspice or LTspice) and the parts list with every connection (<code>bom.csv</code>) are in prime-sonar/experiments/zeta_circuit.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>How to measure it</h2>
+      <ol>
+        <li>Connect a vector network analyser (a NanoVNA, around $60–100, covers this band) between the port bar and the ground plane. Calibrate at the board edge with open, short and 50 Ω load.</li>
+        <li>Sweep S₁₁ from 0.7 to 2.3 MHz, a few thousand points.</li>
+        <li>Turn S₁₁ into the port admittance Y = (1 − S₁₁)/(50 Ω · (1 + S₁₁)).</li>
+        <li>For each frequency set λ = ω²L₀C₀, r = √(λ − ¼), s = ½ + ir and Yₙ = iωL₀·Y, then φ = (½s·3^(s−1) − Yₙ·3^s) / (Yₙ·3^(1−s) − ½(1−s)·3^(−s)). This formula is the exact horn above the port, attached in software.</li>
+        <li>Plot d(arg φ)/dr. Look for dips of depth about 8 at the four predicted frequencies.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h2>Error budget (simulated)</h2>
+      <ul>
+        <li><b>Mesh size</b> (320 nodes): dips land 0.02, 0.05, 0.09 and 0.13 below γ/2 in r, from the finite mesh. This shrinks roughly as 1/(nodes): 1,149 nodes gives 0.002 to 0.03.</li><li><b>Largest coils</b>: up to 430 µH, for the weakest links. Dropping links with weight under 0.05 caps them at about 180 µH and moves the dips by under 0.02.</li>
+        <li><b>Part tolerance</b>: 12 random boards at ±5% shift the dips by at most 0.05, 0.15, 0.18 and 0.27 in r. Every board still shows all four.</li>
+        <li><b>Coil loss</b>: with coil Q 30 the dips stay put and deepen to about −18, and the reflection also weakens at each zero (an absorption line). At Q 15 the loss crosses critical coupling and each dip flips into a bump flanked by two shallow dips, still centred on the zero. Spec: coils with Q ≥ 30 at 1–2 MHz.</li>
+        <li><b>Not modelled</b>: stray capacitance between traces (keep it well under the smallest capacitor, 18 pF), coil self-resonance (choose parts rated well above 2.3 MHz) and mutual coupling between coils (use shielded inductors).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>What a working board would and wouldn't show</h2>
+    <p><b>Would:</b> that a finite piece of hardware, a few hundred capacitors and about 700 coils, carries the Riemann zeros in its response, through the geometry of the modular surface alone. To my knowledge no one has built this. It's a direct physical demonstration of the Faddeev–Pavlov / Lax–Phillips link between the cusp of SL₂(ℤ)∖ℍ and ζ.</p>
+    <p><b>Wouldn't:</b> it's not a Hilbert–Pólya system: the zeros are resonances of an open system, not energy levels. It can't test RH either: the depth-8 dips are the board reproducing the surface, not evidence about zeros nobody has computed. And four zeros is a demonstration, not a measurement of anything new. Going higher needs more nodes, roughly as (zero height)².</p>
+    <p class="note">Scripts: <code>fem.py</code> (mesh and finite elements), <code>tol.py</code> (tolerance study), <code>netlist.py</code> and <code>design.py</code> (SPICE export, parts, ngspice runs) in prime-sonar/experiments/zeta_circuit.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var D=__DESIGN__,dpr=Math.min(2,window.devicePixelRatio||1),VAR="E24_Q30";
+function fit(cv){var w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);}var x=cv.getContext("2d");x.setTransform(dpr,0,0,dpr,0,0);return{x:x,w:w,h:h};}
+var L0=D.L0,C0=D.C0,G=D.G;
+function fOf(r){return Math.sqrt(0.25+r*r)/(2*Math.PI*Math.sqrt(L0*C0))/1e6;}
+/* board */
+var bc=document.getElementById("board");
+function drawBoard(){var f=fit(bc),x=f.x,w=f.w,h=f.h;x.clearRect(0,0,w,h);
+  var pad=26,ly0=Math.log(0.85),ly1=Math.log(3.0),bw=Math.min(w-2*pad,(h-2*pad)*0.55),ox=(w-bw)/2;
+  function px(p){return ox+p[0]/0.5*bw;}function py(p){return h-pad-(Math.log(p[1])-ly0)/(ly1-ly0)*(h-2*pad);}
+  x.strokeStyle="rgba(242,193,78,.5)";x.lineWidth=1;x.beginPath();x.moveTo(px([0,3]),py([0,3]));x.lineTo(px([0,1]),py([0,1]));
+  for(var k=0;k<=40;k++){var a=Math.PI/2-k*(Math.PI/6)/40;x.lineTo(px([Math.cos(a),Math.sin(a)]),py([Math.cos(a),Math.sin(a)]));}x.lineTo(px([0.5,3]),py([0.5,3]));x.stroke();
+  var P=D.pos,bus=D.bus;function at(i){return i===bus?null:P[i];}
+  x.lineWidth=0.7;D.edges.forEach(function(e){var a=at(e[0]),b=at(e[1]);if(!a||!b)return;x.strokeStyle="rgba(79,209,197,"+Math.min(0.85,0.18+0.35*e[2])+")";x.beginPath();x.moveTo(px(a),py(a));x.lineTo(px(b),py(b));x.stroke();});
+  x.strokeStyle="rgba(79,209,197,.5)";D.edges.forEach(function(e){if(e[0]!==bus&&e[1]!==bus)return;var a=at(e[0]===bus?e[1]:e[0]);var X=px(a);x.beginPath();x.moveTo(X,py(a));x.lineTo(X,py([0,3]));x.stroke();});
+  x.strokeStyle="#F2C14E";x.lineWidth=3;x.beginPath();x.moveTo(px([0,3]),py([0,3]));x.lineTo(px([0.5,3]),py([0.5,3]));x.stroke();
+  x.fillStyle="#F3EFE6";for(var i=0;i<P.length;i++){if(i===bus)continue;x.beginPath();x.arc(px(P[i]),py(P[i]),1.5,0,2*Math.PI);x.fill();}
+  x.font="10px JetBrains Mono, monospace";x.fillStyle="#F2C14E";x.textAlign="center";x.fillText("PORT · to analyser (the cusp continues up)",px([0.25,3]),py([0,3])-8);
+  x.fillStyle="rgba(243,239,230,.6)";x.fillText("arc |z| = 1",px([0.3,0.95]),h-8);x.save();x.translate(px([0,1.6])-10,py([0,1.6]));x.rotate(-Math.PI/2);x.fillText("x = 0",0,0);x.restore();
+  x.save();x.translate(px([0.5,1.6])+12,py([0,1.6]));x.rotate(Math.PI/2);x.fillText("x = ½",0,0);x.restore();}
+/* delay chart */
+var dc=document.getElementById("delay");
+function drawDelay(){var f=fit(dc),x=f.x,w=f.w,h=f.h;x.clearRect(0,0,w,h);var S=D.spice[VAR],F=S.f.map(function(v){return v/1e6;}),d=S.d;
+  var lo=Math.min.apply(null,d),hi=Math.max.apply(null,d),f0=F[0],f1=F[F.length-1],ymin=Math.max(-24,Math.min(-10,Math.floor(lo)-1)),ymax=Math.min(8,Math.max(2,Math.ceil(hi)+1)),pl=30,pr=10,pt=14,pb=56;function px(v){return pl+(v-f0)/(f1-f0)*(w-pl-pr);}function py(v){return pt+(ymax-v)/(ymax-ymin)*(h-pt-pb);}
+  x.strokeStyle="rgba(243,239,230,.1)";x.lineWidth=1;var gl=[];for(var gv=4*Math.ceil(ymin/4);gv<=ymax;gv+=4)gl.push(gv);gl.forEach(function(v){x.beginPath();x.moveTo(pl,py(v));x.lineTo(w-pr,py(v));x.stroke();});
+  x.fillStyle="rgba(243,239,230,.6)";x.font="10px JetBrains Mono, monospace";x.textAlign="right";gl.forEach(function(v){x.fillText(String(v),pl-5,py(v)+3);});
+  x.textAlign="center";for(var t=1;t<=2.25;t+=0.25){x.fillText(t.toFixed(2),px(t),h-15);}x.fillText("frequency (MHz)",(pl+w-pr)/2,h-3);
+  for(var k=0;k<4;k++){var fz=fOf(G[k]);x.strokeStyle="rgba(242,193,78,.9)";x.lineWidth=1.5;x.beginPath();x.moveTo(px(fz),h-pb+4);x.lineTo(px(fz),h-pb+13);x.stroke();x.fillStyle="#F2C14E";x.fillText("#"+(k+1),px(fz),h-pb+24);}
+  x.save();x.beginPath();x.rect(pl,pt-4,w-pl-pr,h-pt-pb+4);x.clip();x.strokeStyle="#F3EFE6";x.lineWidth=1.6;x.beginPath();
+  for(var i=0;i<F.length;i++){var Yv=py(Math.max(ymin-2,Math.min(ymax+2,d[i])));if(i)x.lineTo(px(F[i]),Yv);else x.moveTo(px(F[i]),Yv);}x.stroke();x.restore();
+  var dips=[];for(i=1;i<d.length-1;i++)if(d[i]<d[i-1]&&d[i]<d[i+1]&&d[i]<-3)dips.push(F[i]);
+  document.getElementById("dstat").innerHTML="dips at <b>"+dips.map(function(v){return v.toFixed(3);}).join(", ")+"</b> MHz · predicted "+G.slice(0,4).map(function(g){return fOf(g).toFixed(3);}).join(", ");}
+Array.prototype.forEach.call(document.querySelectorAll("[data-v]"),function(b){b.addEventListener("click",function(){VAR=b.getAttribute("data-v");Array.prototype.forEach.call(document.querySelectorAll("[data-v]"),function(o){o.setAttribute("aria-pressed",String(o===b));});drawDelay();});});
+/* spec table */
+function uniq(a){var s={};a.forEach(function(v){s[v.toPrecision(3)]=1;});return Object.keys(s).length;}
+var Cv=D.Cv,Lv=D.Lv,mn=function(a){return Math.min.apply(null,a);},mx=function(a){return Math.max.apply(null,a);};
+var rows=[["Capacitors",Cv.length+" × C0G 5%, to ground",uniq(Cv)+" values, "+(mn(Cv)*1e12).toFixed(0)+" pF – "+(mx(Cv)*1e9).toFixed(2)+" nF"],
+  ["Coils",Lv.length+" × 5%, shielded",uniq(Lv)+" values, "+(mn(Lv)*1e6).toFixed(1)+" – "+(mx(Lv)*1e6).toFixed(0)+" µH"],
+  ["Scale",(L0*1e6).toFixed(2)+" µH · "+(C0*1e9).toFixed(1)+" nF","chosen so the port sits near 50 Ω"],
+  ["Band","0.7 – 2.3 MHz","cutoff (r = 0) at "+fOf(0).toFixed(3)+" MHz"],
+  ["Zeros #1–4",G.slice(0,4).map(function(g){return fOf(g).toFixed(3);}).join(" · ")+" MHz","r = γ/2 = "+G.slice(0,4).map(function(g){return g.toFixed(3);}).join(", ")],
+  ["Mesh","hyperbolic step 0.04","from fem.py; 1,149-node version for higher accuracy"]];
+document.getElementById("spec").innerHTML="<tr><th>Item</th><th>Spec</th><th>Detail</th></tr>"+rows.map(function(r){return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>";}).join("");
+document.getElementById("bstat").innerHTML="<b>"+Cv.length+"</b> capacitors · <b>"+Lv.length+"</b> coils · one port";
+function all(){drawBoard();drawDelay();}window.addEventListener("resize",all);all();
+})();
+</script>

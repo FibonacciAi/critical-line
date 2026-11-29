@@ -1,0 +1,16 @@
+1. Fourier eigenvalues of Hermite functions (computed, expected (-i)^n):
+   n=0  (1-0j)  (1+0j)
+   n=1  (-0-1j)  -1j
+   n=2  (-1+0j)  (-1+0j)
+   n=3  1j  1j
+   n=4  (1+0j)  (1+0j)
+   n=5  -1j  -1j
+2. theta(1/t) - sqrt(t) theta(t): ['-4.39e-21', '-4.25e-18', '-6.21e-17']
+3. xi(s) - xi(1-s) at s = 0.3+7i, 2.2-3i: ['7.55e-32', '1.58e-31']
+4. T, actual N(T), Berry-Keating xp count, difference (this is S(T) plus small terms):
+    (50, 10, 9.42, 0.58)
+    (100, 29, 29.0, -0.0)
+    (500, 269, 269.59, -0.59)
+    (1000, 649, 648.62, 0.38)
+    (2000, 1517, 1516.99, 0.01)
+5. sl2 relations [H,D]=2iE, [D,E]=-2iH, [E,H]=2iD: max errors ['8.2e-13', '1.9e-12', '8.2e-13']

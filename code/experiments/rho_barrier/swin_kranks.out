@@ -1,0 +1,16 @@
+h=4 N=5 [0s] K0:10/10(pred 10) K1:15/15(pred 15) K2:20/20(pred 20) K3:20/20(pred 20) K4:25/25(pred 25) K5:25/25(pred 25) K6:0/0(pred 0) K7:25/25(pred 25)
+   formula rank = N*(N - p(h-1-j)) holds for all j: True;  min over j of rank/N^2 = 0.400
+   random combos (row/col): [(25, 25), (25, 25), (25, 25), (25, 25), (25, 25), (25, 25)];  K0 + a K1, a=-3..3 (row): [15, 15, 15, 10, 15, 15, 15]
+   corrections L^(r)(p), r even, 0<=p<2h-r: min rank 10 = 0.400 N^2 (lowest-rank ones: [(0, 0, 10, 10), (0, 3, 10, 10), (0, 6, 10, 10), (0, 1, 15, 15)])
+h=5 N=7 [0s] K0:14/14(pred 14) K1:28/28(pred 28) K2:35/35(pred 35) K3:42/42(pred 42) K4:42/42(pred 42) K5:49/49(pred 49) K6:49/49(pred 49) K7:49/49(pred 49) K8:0/0(pred 0) K9:49/49(pred 49)
+   formula rank = N*(N - p(h-1-j)) holds for all j: True;  min over j of rank/N^2 = 0.286
+   random combos (row/col): [(49, 49), (49, 49), (49, 49), (49, 49), (49, 49), (49, 49)];  K0 + a K1, a=-3..3 (row): [28, 28, 28, 14, 28, 28, 28]
+   corrections L^(r)(p), r even, 0<=p<2h-r: min rank 14 = 0.286 N^2 (lowest-rank ones: [(0, 0, 14, 14), (0, 8, 14, 14), (0, 1, 28, 28), (0, 4, 28, 28)])
+h=6 N=11 [3s] K0:44/44(pred 44) K1:66/66(pred 66) K2:88/88(pred 88) K3:99/99(pred 99) K4:110/110(pred 110) K5:110/110(pred 110) K6:121/121(pred 121) K7:121/121(pred 121) K8:121/121(pred 121) K9:121/121(pred 121) K10:0/0(pred 0) K11:121/121(pred 121)
+   formula rank = N*(N - p(h-1-j)) holds for all j: True;  min over j of rank/N^2 = 0.364
+   random combos (row/col): [(121, 121), (121, 121), (121, 121), (121, 121), (121, 121), (121, 121)];  K0 + a K1, a=-3..3 (row): [66, 66, 66, 44, 66, 66, 66]
+   corrections L^(r)(p), r even, 0<=p<2h-r: min rank 44 = 0.364 N^2 (lowest-rank ones: [(0, 0, 44, 44), (0, 10, 44, 44), (0, 1, 66, 66), (0, 9, 66, 66)])
+h=7 N=15 [95s] K0:60/60(pred 60) K1:120/120(pred 120) K2:150/150(pred 150) K3:180/180(pred 180) K4:195/195(pred 195) K5:210/210(pred 210) K6:210/210(pred 210) K7:225/225(pred 225) K8:225/225(pred 225) K9:225/225(pred 225) K10:225/225(pred 225) K11:225/225(pred 225) K12:0/0(pred 0) K13:225/225(pred 225)
+   formula rank = N*(N - p(h-1-j)) holds for all j: True;  min over j of rank/N^2 = 0.267
+   random combos (row/col): [(225, 225), (225, 225), (225, 225), (225, 225), (225, 225), (225, 225)];  K0 + a K1, a=-3..3 (row): [120, 120, 120, 60, 120, 120, 120]
+   corrections L^(r)(p), r even, 0<=p<2h-r: min rank 60 = 0.267 N^2 (lowest-rank ones: [(0, 0, 60, 60), (0, 12, 60, 60), (0, 1, 120, 120), (0, 11, 120, 120)])

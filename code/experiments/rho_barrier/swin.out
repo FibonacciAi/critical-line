@@ -1,0 +1,237 @@
+[S] h=2 N=2: A_m - B_m = sum_j C(m,j) K_j for m in [-7,9]: True; A_m=0 (m<=-2): True; B_m=0 (m>=2h): True
+[S]   rank kappa = dim span{K_0..K_3} = 2;  ker kappa basis (coefficient vectors on K_j): [[1, 1, 0, 0], [0, 0, 1, 0]]
+[S]   rank of {A_-1..A_3} u {K_j} = 6  (= 5 + rank kappa: False); relations: 3 (all inside ker kappa: False)
+[S]   U ∩ {Phi(x,v)[y=u]}: dim 5; basis vectors have A-part zero: False; K-supports: [[], [0], [1], [2], [3]]
+[S]   generic structure (U = span A_-1..A_3 (+) span K, targets inside span K): False  -> accidental small-N relations; gamma-model not applicable
+[S]   K_3 = G(x,v)[y=u] with G = Gram matrix of a[-h]b: True; det G = -12 (nonzero: True)
+[S]   K_0 (c_j in V_3) = Phi_0(x,v)[y=u] with Phi_0 invertible: False
+[S]   K_1 (c_j in V_2) = Phi_1(x,v)[y=u] with Phi_1 invertible: False
+[S]   K_3 (c_j in V_0) = Phi_3(x,v)[y=u] with Phi_3 invertible: True
+[S]   true ranks of the correction operators K_j (c_j in V_w, w=2h-1-j); crossing = N^2 = 4
+[S]     K0(w=3):2/2  K1(w=2):2/2  K2(w=1):0/0  K3(w=0):4/4
+[P] h=2: Q_s(A-form) == Q_s(B-form) for all s: True; matches fock.Qs_apply: True; sum_s Q_s = G(x,v)[y=u]: True
+[P]   s: rowrank/colrank (count row,col)  -4:1/4(1,60)  -3:2/4(2,41)  -2:3/4(4,28)  -1:3/4(7,18)  0:4/4(12,12)  1:4/3(18,7)  2:4/3(28,4)  3:4/2(41,2)  4:4/1(60,1)
+[P]   paper pieces, homogeneous labels: 9 pieces, true rho_eff = 1.0000
+[P]   paper pieces, Lemma-10 labels:    9 pieces, true rho_eff = 1.0000
+[R] h=2 r= 0 window= 1: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 35 / merged 4 (p=[4, 5, 6, 7]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -1:4/1 0:2/1 1:2/2 2:2/2 3:4/4 4:4/4 5:4/4 6:4/4 7:4/4
+[R] h=2 r= 1 window= 2: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 30 / merged 3 (p=[4, 5, 6]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -2:4/1 -1:4/2 0:2/2 1:1/2 2:4/4 3:4/4 4:4/4 5:4/4 6:4/4
+[R] h=2 r= 2 window= 3: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 24 / merged 2 (p=[4, 5]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -3:4/1 -2:4/2 -1:4/3 0:2/2 1:4/3 2:4/3 3:4/4 4:4/4 5:4/4
+[R] h=2 r= 3 window= 4: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 17 / merged 1 (p=[4]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -4:4/1 -3:4/2 -2:4/3 -1:4/3 0:4/4 1:4/4 2:4/4 3:4/1 4:4/4
+[R] h=2 r= 4 window= 5: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 9 / merged 9 (p=[-5, -4, -3, -2, -1, 0, 1, 2, 3]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -5:4/1 -4:4/2 -3:4/3 -2:4/3 -1:4/4 0:3/4 1:3/4 2:2/4 3:1/4
+[B] h=2: trivial baseline sum_x0 [x=x0][v=x0][y=u]: N=2 pieces, ranks N/N, rho_eff = 0.5000 (N = p(h) pieces: not a universal construction)
+[T] h=2 done in 0s
+[S] h=3 N=3: A_m - B_m = sum_j C(m,j) K_j for m in [-9,13]: True; A_m=0 (m<=-2): True; B_m=0 (m>=2h): True
+[S]   rank kappa = dim span{K_0..K_5} = 4;  ker kappa basis (coefficient vectors on K_j): [[1, 2, 1, 0, 0, 0], [0, 0, 0, 0, 1, 0]]
+[S]   rank of {A_-1..A_5} u {K_j} = 11  (= 7 + rank kappa: True); relations: 2 (all inside ker kappa: True)
+[S]   U ∩ {Phi(x,v)[y=u]}: dim 5; basis vectors have A-part zero: False; K-supports: [[0, 1], [0, 2], [3], [4], [5]]
+[S]   generic structure (U = span A_-1..A_5 (+) span K, targets inside span K): False  -> accidental small-N relations; gamma-model not applicable
+[S]   K_5 = G(x,v)[y=u] with G = Gram matrix of a[-h]b: True; det G = -1800 (nonzero: True)
+[S]   K_3 (c_j in V_2) = Phi_3(x,v)[y=u] with Phi_3 invertible: True
+[S]   K_5 (c_j in V_0) = Phi_5(x,v)[y=u] with Phi_5 invertible: True
+[S]   true ranks of the correction operators K_j (c_j in V_w, w=2h-1-j); crossing = N^2 = 9
+[S]     K0(w=5):3/3  K1(w=4):6/6  K2(w=3):6/6  K3(w=2):9/9  K4(w=1):0/0  K5(w=0):9/9
+[P] h=3: Q_s(A-form) == Q_s(B-form) for all s: True; matches fock.Qs_apply: True; sum_s Q_s = G(x,v)[y=u]: True
+[P]   s: rowrank/colrank (count row,col)  -6:1/9(1,253)  -5:2/9(2,183)  -4:4/9(4,132)  -3:6/9(7,93)  -2:8/9(12,65)  -1:7/9(19,44)  0:9/9(30,30)  1:9/7(44,19)  2:9/8(65,12)  3:9/6(93,7)  4:9/4(132,4)  5:9/2(183,2)  6:9/1(253,1)
+[P]   paper pieces, homogeneous labels: 13 pieces, true rho_eff = 1.0000
+[P]   paper pieces, Lemma-10 labels:    13 pieces, true rho_eff = 1.0000
+[R] h=3 r= 0 window= 1: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 70 / merged 6 (p=[6, 7, 8, 9, 10, 11]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -1:9/1 0:2/1 1:6/2 2:3/3 3:6/4 4:3/3 5:9/9 6:9/9 7:9/9 8:9/9 9:9/9 10:9/9 11:9/9
+[R] h=3 r= 1 window= 2: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 63 / merged 5 (p=[6, 7, 8, 9, 10]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -2:9/1 -1:9/2 0:6/3 1:6/5 2:6/6 3:6/6 4:9/9 5:9/9 6:9/9 7:9/9 8:9/9 9:9/9 10:9/9
+[R] h=3 r= 2 window= 3: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 55 / merged 4 (p=[6, 7, 8, 9]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -3:9/1 -2:9/2 -1:9/4 0:6/5 1:9/8 2:4/6 3:9/9 4:9/9 5:9/9 6:9/9 7:9/9 8:9/9 9:9/9
+[R] h=3 r= 3 window= 4: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 46 / merged 3 (p=[6, 7, 8]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -4:9/1 -3:9/2 -2:9/4 -1:9/6 0:8/8 1:8/6 2:9/8 3:9/8 4:9/9 5:9/9 6:9/9 7:9/9 8:9/9
+[R] h=3 r= 4 window= 5: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 36 / merged 2 (p=[6, 7]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -5:9/1 -4:9/2 -3:9/4 -2:9/6 -1:9/7 0:6/6 1:9/9 2:9/9 3:9/9 4:9/5 5:9/9 6:9/9 7:9/9
+[R] h=3 r= 5 window= 6: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 25 / merged 1 (p=[6]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -6:9/1 -5:9/2 -4:9/4 -3:9/6 -2:9/8 -1:9/7 0:9/9 1:9/9 2:9/9 3:9/9 4:9/9 5:9/3 6:9/9
+[R] h=3 r= 6 window= 7: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 13 / merged 13 (p=[-7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5]); true rho_eff 1.000 / 1.000; model rho dims nan / nan, sqrt nan / nan
+[R]     ranks row/col by p: -7:9/1 -6:9/2 -5:9/4 -4:9/6 -3:9/8 -2:9/7 -1:9/9 0:7/9 1:8/9 2:6/9 3:4/9 4:2/9 5:1/9
+[B] h=3: trivial baseline sum_x0 [x=x0][v=x0][y=u]: N=3 pieces, ranks N/N, rho_eff = 0.5000 (N = p(h) pieces: not a universal construction)
+[T] h=3 done in 0s
+[S] h=4 N=5: A_m - B_m = sum_j C(m,j) K_j for m in [-11,17]: True; A_m=0 (m<=-2): True; B_m=0 (m>=2h): True
+[S]   rank kappa = dim span{K_0..K_7} = 7;  ker kappa basis (coefficient vectors on K_j): [[0, 0, 0, 0, 0, 0, 1, 0]]
+[S]   rank of {A_-1..A_7} u {K_j} = 16  (= 9 + rank kappa: True); relations: 1 (all inside ker kappa: True)
+[S]   U ∩ {Phi(x,v)[y=u]}: dim 3; basis vectors have A-part zero: True; K-supports: [[5], [6], [7]]
+[S]   generic structure (U = span A_-1..A_7 (+) span K, targets inside span K): True
+[S]   K_7 = G(x,v)[y=u] with G = Gram matrix of a[-h]b: True; det G = 47416320 (nonzero: True)
+[S]   K_5 (c_j in V_2) = Phi_5(x,v)[y=u] with Phi_5 invertible: True
+[S]   K_7 (c_j in V_0) = Phi_7(x,v)[y=u] with Phi_7 invertible: True
+[S]   true ranks of the correction operators K_j (c_j in V_w, w=2h-1-j); crossing = N^2 = 25
+[S]     K0(w=7):10/10  K1(w=6):15/15  K2(w=5):20/20  K3(w=4):20/20  K4(w=3):25/25  K5(w=2):25/25  K6(w=1):0/0  K7(w=0):25/25
+[G] h=4: shortest hull carrying a nonzero exchangeable piece: length 7 at b0 in [0]  (paper window: 9)
+[G]   model=dims: paper rho=1.3063; optimum over all universal decompositions rho*=1.2357; with hull length bound: w<=7:inf w<=8:1.2357 w<=9:1.2357 w<=10:1.2357 w<=11:1.2357
+[G]   model=sqrt: paper rho=0.7071; optimum over all universal decompositions rho*=0.6812; with hull length bound: w<=7:inf w<=8:0.6812 w<=9:0.6812 w<=10:0.6812 w<=11:0.6812
+[P] h=4: Q_s(A-form) == Q_s(B-form) for all s: True; matches fock.Qs_apply: True; sum_s Q_s = G(x,v)[y=u]: True
+[P]   s: rowrank/colrank (count row,col)  -8:1/25(1,870)  -7:2/25(2,654)  -6:4/25(4,489)  -5:7/25(7,361)  -4:11/25(12,265)  -3:16/25(19,191)  -2:23/25(30,137)  -1:22/25(45,96)  0:25/25(67,67)  1:25/22(96,45)  2:25/23(137,30)  3:25/16(191,19)  4:25/11(265,12)  5:25/7(361,7)  6:25/4(489,4)  7:25/2(654,2)  8:25/1(870,1)
+[P]   paper pieces, homogeneous labels: 17 pieces, true rho_eff = 1.0000
+[P]   paper pieces, Lemma-10 labels:    17 pieces, true rho_eff = 1.0000
+[R] h=4 r= 0 window= 1: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 117 / merged 8 (p=[8, 9, 10, 11, 12, 13, 14, 15]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -1:25/1 0:8/1 1:15/2 2:20/3 3:15/5 4:20/7 5:15/11 6:10/10 7:25/21 8:25/25 9:25/25 10:25/25 11:25/25 12:25/25 13:25/25 14:25/25 15:25/25
+[R] h=4 r= 1 window= 2: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 108 / merged 7 (p=[8, 9, 10, 11, 12, 13, 14]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -2:25/1 -1:25/2 0:15/3 1:20/5 2:20/8 3:20/12 4:20/17 5:15/15 6:25/25 7:25/25 8:25/25 9:25/25 10:25/25 11:25/25 12:25/25 13:25/25 14:25/25
+[R] h=4 r= 2 window= 3: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 98 / merged 6 (p=[8, 9, 10, 11, 12, 13]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -3:25/1 -2:25/2 -1:25/4 0:20/6 1:20/10 2:25/15 3:20/19 4:20/20 5:25/25 6:25/25 7:25/25 8:25/25 9:25/25 10:25/25 11:25/25 12:25/25 13:25/25
+[R] h=4 r= 3 window= 4: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 87 / merged 5 (p=[8, 9, 10, 11, 12]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -4:25/1 -3:25/2 -2:25/4 -1:25/7 0:20/10 1:25/15 2:25/22 3:18/17 4:25/25 5:25/25 6:25/25 7:25/25 8:25/25 9:25/25 10:25/25 11:25/25 12:25/25
+[R] h=4 r= 4 window= 5: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 75 / merged 4 (p=[8, 9, 10, 11]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -5:25/1 -4:25/2 -3:25/4 -2:25/7 -1:25/11 0:25/15 1:25/22 2:25/20 3:25/24 4:25/23 5:25/25 6:25/25 7:25/25 8:25/25 9:25/25 10:25/25 11:25/25
+[R] h=4 r= 5 window= 6: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 62 / merged 3 (p=[8, 9, 10]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -6:25/1 -5:25/2 -4:25/4 -3:25/7 -2:25/11 -1:25/16 0:23/22 1:23/21 2:25/23 3:25/25 4:25/25 5:25/22 6:25/25 7:25/25 8:25/25 9:25/25 10:25/25
+[R] h=4 r= 6 window= 7: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 48 / merged 2 (p=[8, 9]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -7:25/1 -6:25/2 -5:25/4 -4:25/7 -3:25/11 -2:25/16 -1:25/21 0:20/20 1:25/25 2:25/25 3:25/25 4:25/25 5:25/25 6:25/17 7:25/25 8:25/25 9:25/25
+[R] h=4 r= 7 window= 8: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 33 / merged 1 (p=[8]); true rho_eff 1.000 / 1.000; model rho dims 2.028 / 2.028, sqrt 0.968 / 0.968
+[R]     ranks row/col by p: -8:25/1 -7:25/2 -6:25/4 -5:25/7 -4:25/11 -3:25/16 -2:25/23 -1:25/22 0:25/25 1:25/25 2:25/25 3:25/25 4:25/25 5:25/25 6:25/25 7:25/10 8:25/25
+[R] h=4 r= 8 window= 9: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 17 / merged 17 (p=[-9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7]); true rho_eff 1.000 / 1.000; model rho dims 1.306 / 1.306, sqrt 0.707 / 0.707
+[R]     ranks row/col by p: -9:25/1 -8:25/2 -7:25/4 -6:25/7 -5:25/11 -4:25/16 -3:25/23 -2:25/22 -1:25/25 0:22/25 1:23/25 2:16/25 3:11/25 4:7/25 5:4/25 6:2/25 7:1/25
+[B] h=4: trivial baseline sum_x0 [x=x0][v=x0][y=u]: N=5 pieces, ranks N/N, rho_eff = 0.5000 (N = p(h) pieces: not a universal construction)
+[T] h=4 done in 5s
+[S] h=5 N=7: A_m - B_m = sum_j C(m,j) K_j for m in [-13,21]: True; A_m=0 (m<=-2): True; B_m=0 (m>=2h): True
+[S]   rank kappa = dim span{K_0..K_9} = 9;  ker kappa basis (coefficient vectors on K_j): [[0, 0, 0, 0, 0, 0, 0, 0, 1, 0]]
+[S]   rank of {A_-1..A_9} u {K_j} = 20  (= 11 + rank kappa: True); relations: 1 (all inside ker kappa: True)
+[S]   U ∩ {Phi(x,v)[y=u]}: dim 3; basis vectors have A-part zero: True; K-supports: [[7], [8], [9]]
+[S]   generic structure (U = span A_-1..A_9 (+) span K, targets inside span K): True
+[S]   K_9 = G(x,v)[y=u] with G = Gram matrix of a[-h]b: True; det G = -255989602713600 (nonzero: True)
+[S]   K_7 (c_j in V_2) = Phi_7(x,v)[y=u] with Phi_7 invertible: True
+[S]   K_9 (c_j in V_0) = Phi_9(x,v)[y=u] with Phi_9 invertible: True
+[S]   true ranks of the correction operators K_j (c_j in V_w, w=2h-1-j); crossing = N^2 = 49
+[S]     K0(w=9):14/14  K1(w=8):28/28  K2(w=7):35/35  K3(w=6):42/42  K4(w=5):42/42  K5(w=4):49/49  K6(w=3):49/49  K7(w=2):49/49  K8(w=1):0/0  K9(w=0):49/49
+[G] h=5: shortest hull carrying a nonzero exchangeable piece: length 9 at b0 in [0]  (paper window: 11)
+[G]   model=dims: paper rho=1.2679; optimum over all universal decompositions rho*=1.2163; with hull length bound: w<=9:inf w<=10:1.2163 w<=11:1.2163 w<=12:1.2163 w<=13:1.2163
+[G]   model=sqrt: paper rho=0.7071; optimum over all universal decompositions rho*=0.6870; with hull length bound: w<=9:inf w<=10:0.6870 w<=11:0.6870 w<=12:0.6870 w<=13:0.6870
+[P] h=5: Q_s(A-form) == Q_s(B-form) for all s: True; matches fock.Qs_apply: True; sum_s Q_s = G(x,v)[y=u]: True
+[P]   s: rowrank/colrank (count row,col)  -10:1/49(1,2617)  -9:2/49(2,2020)  -8:4/49(4,1552)  -7:7/49(7,1182)  -6:12/49(12,896)  -5:18/49(19,672)  -4:27/49(30,501)  -3:38/49(45,369)  -2:47/49(67,270)  -1:46/49(97,194)  0:49/49(139,139)  1:49/46(194,97)  2:49/47(270,67)  3:49/38(369,45)  4:49/27(501,30)  5:49/18(672,19)  6:49/12(896,12)  7:49/7(1182,7)  8:49/4(1552,4)  9:49/2(2020,2)  10:49/1(2617,1)
+[P]   paper pieces, homogeneous labels: 21 pieces, true rho_eff = 1.0000
+[P]   paper pieces, Lemma-10 labels:    21 pieces, true rho_eff = 1.0000
+[R] h=5 r= 0 window= 1: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 176 / merged 10 (p=[10, 11, 12, 13, 14, 15, 16, 17, 18, 19]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -1:49/1 0:12/1 1:28/2 2:35/3 3:42/5 4:35/7 5:42/11 6:35/15 7:28/20 8:14/14 9:49/42 10:49/49 11:49/49 12:49/49 13:49/49 14:49/49 15:49/49 16:49/49 17:49/49 18:49/49 19:49/49
+[R] h=5 r= 1 window= 2: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 165 / merged 9 (p=[10, 11, 12, 13, 14, 15, 16, 17, 18]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -2:49/1 -1:49/2 0:28/3 1:35/5 2:42/8 3:42/12 4:42/18 5:42/25 6:35/33 7:28/28 8:49/47 9:49/49 10:49/49 11:49/49 12:49/49 13:49/49 14:49/49 15:49/49 16:49/49 17:49/49 18:49/49
+[R] h=5 r= 2 window= 3: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 153 / merged 8 (p=[10, 11, 12, 13, 14, 15, 16, 17]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -3:49/1 -2:49/2 -1:49/4 0:35/6 1:42/10 2:42/15 3:49/23 4:42/32 5:42/41 6:35/35 7:49/49 8:49/49 9:49/49 10:49/49 11:49/49 12:49/49 13:49/49 14:49/49 15:49/49 16:49/49 17:49/49
+[R] h=5 r= 3 window= 4: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 140 / merged 7 (p=[10, 11, 12, 13, 14, 15, 16]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -4:49/1 -3:49/2 -2:49/4 -1:49/7 0:42/11 1:42/17 2:49/26 3:49/37 4:42/41 5:42/42 6:49/49 7:49/49 8:49/49 9:49/49 10:49/49 11:49/49 12:49/49 13:49/49 14:49/49 15:49/49 16:49/49
+[R] h=5 r= 4 window= 5: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 126 / merged 6 (p=[10, 11, 12, 13, 14, 15]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -5:49/1 -4:49/2 -3:49/4 -2:49/7 -1:49/12 0:42/17 1:49/27 2:49/37 3:49/46 4:40/39 5:49/49 6:49/49 7:49/49 8:49/49 9:49/49 10:49/49 11:49/49 12:49/49 13:49/49 14:49/49 15:49/49
+[R] h=5 r= 5 window= 6: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 111 / merged 5 (p=[10, 11, 12, 13, 14]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -6:49/1 -5:49/2 -4:49/4 -3:49/7 -2:49/12 -1:49/18 0:49/27 1:49/36 2:49/47 3:49/45 4:49/49 5:49/49 6:49/49 7:49/49 8:49/49 9:49/49 10:49/49 11:49/49 12:49/49 13:49/49 14:49/49
+[R] h=5 r= 6 window= 7: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 95 / merged 4 (p=[10, 11, 12, 13]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -7:49/1 -6:49/2 -5:49/4 -4:49/7 -3:49/12 -2:49/18 -1:49/27 0:49/37 1:49/47 2:49/46 3:49/48 4:49/49 5:49/49 6:49/49 7:49/49 8:49/49 9:49/49 10:49/49 11:49/49 12:49/49 13:49/49
+[R] h=5 r= 7 window= 8: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 78 / merged 3 (p=[10, 11, 12]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -8:49/1 -7:49/2 -6:49/4 -5:49/7 -4:49/12 -3:49/18 -2:49/27 -1:49/38 0:47/46 1:47/45 2:49/49 3:49/49 4:49/49 5:49/49 6:49/49 7:49/46 8:49/49 9:49/49 10:49/49 11:49/49 12:49/49
+[R] h=5 r= 8 window= 9: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 60 / merged 2 (p=[10, 11]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -9:49/1 -8:49/2 -7:49/4 -6:49/7 -5:49/12 -4:49/18 -3:49/27 -2:49/38 -1:49/45 0:42/42 1:49/49 2:49/49 3:49/49 4:49/49 5:49/49 6:49/49 7:49/49 8:49/32 9:49/49 10:49/49 11:49/49
+[R] h=5 r= 9 window=10: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 41 / merged 1 (p=[10]); true rho_eff 1.000 / 1.000; model rho dims 1.964 / 1.964, sqrt 0.975 / 0.975
+[R]     ranks row/col by p: -10:49/1 -9:49/2 -8:49/4 -7:49/7 -6:49/12 -5:49/18 -4:49/27 -3:49/38 -2:49/47 -1:49/46 0:49/49 1:49/49 2:49/49 3:49/49 4:49/49 5:49/49 6:49/49 7:49/49 8:49/49 9:49/21 10:49/49
+[R] h=5 r=10 window=11: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 21 / merged 21 (p=[-11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]); true rho_eff 1.000 / 1.000; model rho dims 1.268 / 1.268, sqrt 0.707 / 0.707
+[R]     ranks row/col by p: -11:49/1 -10:49/2 -9:49/4 -8:49/7 -7:49/12 -6:49/18 -5:49/27 -4:49/38 -3:49/47 -2:49/46 -1:49/49 0:46/49 1:47/49 2:38/49 3:27/49 4:18/49 5:12/49 6:7/49 7:4/49 8:2/49 9:1/49
+[B] h=5: trivial baseline sum_x0 [x=x0][v=x0][y=u]: N=7 pieces, ranks N/N, rho_eff = 0.5000 (N = p(h) pieces: not a universal construction)
+[T] h=5 done in 18s
+[S] h=6 N=11: A_m - B_m = sum_j C(m,j) K_j for m in [-15,25]: True; A_m=0 (m<=-2): True; B_m=0 (m>=2h): True
+[S]   rank kappa = dim span{K_0..K_11} = 11;  ker kappa basis (coefficient vectors on K_j): [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]]
+[S]   rank of {A_-1..A_11} u {K_j} = 24  (= 13 + rank kappa: True); relations: 1 (all inside ker kappa: True)
+[S]   U ∩ {Phi(x,v)[y=u]}: dim 3; basis vectors have A-part zero: True; K-supports: [[9], [10], [11]]
+[S]   generic structure (U = span A_-1..A_11 (+) span K, targets inside span K): True
+[S]   K_11 = G(x,v)[y=u] with G = Gram matrix of a[-h]b: True; det G = -912185263963791949824000000 (nonzero: True)
+[S]   K_9 (c_j in V_2) = Phi_9(x,v)[y=u] with Phi_9 invertible: True
+[S]   K_11 (c_j in V_0) = Phi_11(x,v)[y=u] with Phi_11 invertible: True
+[S]   true ranks of the correction operators K_j (c_j in V_w, w=2h-1-j); crossing = N^2 = 121
+[S]     K0(w=11):44/44  K1(w=10):66/66  K2(w=9):88/88  K3(w=8):99/99  K4(w=7):110/110  K5(w=6):110/110  K6(w=5):121/121  K7(w=4):121/121  K8(w=3):121/121  K9(w=2):121/121  K10(w=1):0/0  K11(w=0):121/121
+[G] h=6: shortest hull carrying a nonzero exchangeable piece: length 11 at b0 in [0]  (paper window: 13)
+[G]   model=dims: paper rho=1.1689; optimum over all universal decompositions rho*=1.1313; with hull length bound: w<=11:inf w<=12:1.1313 w<=13:1.1313 w<=14:1.1313 w<=15:1.1313
+[G]   model=sqrt: paper rho=0.7071; optimum over all universal decompositions rho*=0.6907; with hull length bound: w<=11:inf w<=12:0.6907 w<=13:0.6907 w<=14:0.6907 w<=15:0.6907
+[P] h=6: Q_s(A-form) == Q_s(B-form) for all s: True; matches fock.Qs_apply: True; sum_s Q_s = G(x,v)[y=u]: True
+[P]   s: rowrank/colrank (count row,col)  -12:1/121(1,7143)  -11:2/121(2,5624)  -10:4/121(4,4411)  -9:7/121(7,3439)  -8:12/121(12,2669)  -7:19/121(19,2057)  -6:29/121(30,1578)  -5:42/121(45,1200)  -4:62/121(67,908)  -3:89/121(97,680)  -2:115/121(139,506)  -1:116/121(195,372)  0:121/121(272,272)  1:121/116(372,195)  2:121/115(506,139)  3:121/89(680,97)  4:121/62(908,67)  5:121/42(1200,45)  6:121/29(1578,30)  7:121/19(2057,19)  8:121/12(2669,12)  9:121/7(3439,7)  10:121/4(4411,4)  11:121/2(5624,2)  12:121/1(7143,1)
+[P]   paper pieces, homogeneous labels: 25 pieces, true rho_eff = 1.0000
+[P]   paper pieces, Lemma-10 labels:    25 pieces, true rho_eff = 1.0000
+[R] h=6 r= 0 window= 1: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 247 / merged 12 (p=[12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -1:121/1 0:40/1 1:66/2 2:88/3 3:99/5 4:110/7 5:110/11 6:110/15 7:99/22 8:88/30 9:66/42 10:44/44 11:121/77 12:121/100 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121 18:121/121 19:121/121 20:121/121 21:121/121 22:121/121 23:121/121
+[R] h=6 r= 1 window= 2: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 234 / merged 11 (p=[12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -2:121/1 -1:121/2 0:66/3 1:88/5 2:99/8 3:110/12 4:110/18 5:110/26 6:110/37 7:99/52 8:88/72 9:66/66 10:121/115 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121 18:121/121 19:121/121 20:121/121 21:121/121 22:121/121
+[R] h=6 r= 2 window= 3: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 220 / merged 10 (p=[12, 13, 14, 15, 16, 17, 18, 19, 20, 21]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -3:121/1 -2:121/2 -1:121/4 0:88/6 1:99/10 2:110/15 3:110/23 4:121/33 5:110/48 6:110/67 7:99/93 8:88/88 9:121/119 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121 18:121/121 19:121/121 20:121/121 21:121/121
+[R] h=6 r= 3 window= 4: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 205 / merged 9 (p=[12, 13, 14, 15, 16, 17, 18, 19, 20]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -4:121/1 -3:121/2 -2:121/4 -1:121/7 0:99/11 1:110/17 2:110/26 3:121/38 4:121/55 5:110/78 6:110/105 7:99/99 8:121/121 9:121/121 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121 18:121/121 19:121/121 20:121/121
+[R] h=6 r= 4 window= 5: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 189 / merged 8 (p=[12, 13, 14, 15, 16, 17, 18, 19]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -5:121/1 -4:121/2 -3:121/4 -2:121/7 -1:121/12 0:110/18 1:110/28 2:121/41 3:121/60 4:121/85 5:110/107 6:110/110 7:121/121 8:121/121 9:121/121 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121 18:121/121 19:121/121
+[R] h=6 r= 5 window= 6: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 172 / merged 7 (p=[12, 13, 14, 15, 16, 17, 18]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -6:121/1 -5:121/2 -4:121/4 -3:121/7 -2:121/12 -1:121/19 0:110/28 1:121/42 2:121/62 3:121/89 4:121/114 5:106/98 6:121/121 7:121/121 8:121/121 9:121/121 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121 18:121/121
+[R] h=6 r= 6 window= 7: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 154 / merged 6 (p=[12, 13, 14, 15, 16, 17]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -7:121/1 -6:121/2 -5:121/4 -4:121/7 -3:121/12 -2:121/19 -1:121/29 0:121/42 1:121/62 2:121/88 3:121/116 4:121/114 5:121/121 6:121/121 7:121/121 8:121/121 9:121/121 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121 17:121/121
+[R] h=6 r= 7 window= 8: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 135 / merged 5 (p=[12, 13, 14, 15, 16]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -8:121/1 -7:121/2 -6:121/4 -5:121/7 -4:121/12 -3:121/19 -2:121/29 -1:121/42 0:121/62 1:121/88 2:121/115 3:121/118 4:121/121 5:121/121 6:121/121 7:121/121 8:121/121 9:121/121 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121 16:121/121
+[R] h=6 r= 8 window= 9: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 115 / merged 4 (p=[12, 13, 14, 15]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -9:121/1 -8:121/2 -7:121/4 -6:121/7 -5:121/12 -4:121/19 -3:121/29 -2:121/42 -1:121/62 0:121/89 1:121/116 2:121/118 3:121/119 4:121/121 5:121/121 6:121/121 7:121/121 8:121/121 9:121/121 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121 15:121/121
+[R] h=6 r= 9 window=10: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 94 / merged 3 (p=[12, 13, 14]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -10:121/1 -9:121/2 -8:121/4 -7:121/7 -6:121/12 -5:121/19 -4:121/29 -3:121/42 -2:121/62 -1:121/89 0:117/114 1:117/115 2:121/121 3:121/121 4:121/121 5:121/121 6:121/121 7:121/121 8:121/121 9:121/111 10:121/121 11:121/121 12:121/121 13:121/121 14:121/121
+[R] h=6 r=10 window=11: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 72 / merged 2 (p=[12, 13]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -11:121/1 -10:121/2 -9:121/4 -8:121/7 -7:121/12 -6:121/19 -5:121/29 -4:121/42 -3:121/62 -2:121/89 -1:121/113 0:110/110 1:121/121 2:121/121 3:121/121 4:121/121 5:121/121 6:121/121 7:121/121 8:121/121 9:121/121 10:121/90 11:121/121 12:121/121 13:121/121
+[R] h=6 r=11 window=12: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 49 / merged 1 (p=[12]); true rho_eff 1.000 / 1.000; model rho dims 1.806 / 1.806, sqrt 0.979 / 0.979
+[R]     ranks row/col by p: -12:121/1 -11:121/2 -10:121/4 -9:121/7 -8:121/12 -7:121/19 -6:121/29 -5:121/42 -4:121/62 -3:121/89 -2:121/115 -1:121/116 0:121/121 1:121/121 2:121/121 3:121/121 4:121/121 5:121/121 6:121/121 7:121/121 8:121/121 9:121/121 10:121/121 11:121/55 12:121/121
+[R] h=6 r=12 window=13: Borcherds exact True; sum S_r = G[y=u] True; pieces unmerged 25 / merged 25 (p=[-13, -12, -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]); true rho_eff 1.000 / 1.000; model rho dims 1.169 / 1.169, sqrt 0.707 / 0.707
+[R]     ranks row/col by p: -13:121/1 -12:121/2 -11:121/4 -10:121/7 -9:121/12 -8:121/19 -7:121/29 -6:121/42 -5:121/62 -4:121/89 -3:121/115 -2:121/116 -1:121/121 0:116/121 1:115/121 2:89/121 3:62/121 4:42/121 5:29/121 6:19/121 7:12/121 8:7/121 9:4/121 10:2/121 11:1/121
+[B] h=6: trivial baseline sum_x0 [x=x0][v=x0][y=u]: N=11 pieces, ranks N/N, rho_eff = 0.5000 (N = p(h) pieces: not a universal construction)
+[T] h=6 done in 121s
+
+SUMMARY  (true = exact ranks; model = dimension count of the a-b / b-a forms incl. corrections)
+h=2 N=2: paper true rho 1.000 (Lemma-10 labels 1.000); model dims: paper nan, optimum nan; sqrt-surrogate: paper nan, optimum nan
+   window  #pieces(unmerged/merged)  true rho (unm/mer)  model-dims rho (unm/mer)  model-sqrt rho (unm/mer)
+      1      35/  4              1.000/1.000        nan/nan                nan/nan
+      2      30/  3              1.000/1.000        nan/nan                nan/nan
+      3      24/  2              1.000/1.000        nan/nan                nan/nan
+      4      17/  1              1.000/1.000        nan/nan                nan/nan
+      5       9/  9              1.000/1.000        nan/nan                nan/nan
+h=3 N=3: paper true rho 1.000 (Lemma-10 labels 1.000); model dims: paper nan, optimum nan; sqrt-surrogate: paper nan, optimum nan
+   window  #pieces(unmerged/merged)  true rho (unm/mer)  model-dims rho (unm/mer)  model-sqrt rho (unm/mer)
+      1      70/  6              1.000/1.000        nan/nan                nan/nan
+      2      63/  5              1.000/1.000        nan/nan                nan/nan
+      3      55/  4              1.000/1.000        nan/nan                nan/nan
+      4      46/  3              1.000/1.000        nan/nan                nan/nan
+      5      36/  2              1.000/1.000        nan/nan                nan/nan
+      6      25/  1              1.000/1.000        nan/nan                nan/nan
+      7      13/ 13              1.000/1.000        nan/nan                nan/nan
+h=4 N=5: paper true rho 1.000 (Lemma-10 labels 1.000); model dims: paper 1.306, optimum 1.236; sqrt-surrogate: paper 0.707, optimum 0.681
+   window  #pieces(unmerged/merged)  true rho (unm/mer)  model-dims rho (unm/mer)  model-sqrt rho (unm/mer)
+      1     117/  8              1.000/1.000        2.028/2.028                0.968/0.968
+      2     108/  7              1.000/1.000        2.028/2.028                0.968/0.968
+      3      98/  6              1.000/1.000        2.028/2.028                0.968/0.968
+      4      87/  5              1.000/1.000        2.028/2.028                0.968/0.968
+      5      75/  4              1.000/1.000        2.028/2.028                0.968/0.968
+      6      62/  3              1.000/1.000        2.028/2.028                0.968/0.968
+      7      48/  2              1.000/1.000        2.028/2.028                0.968/0.968
+      8      33/  1              1.000/1.000        2.028/2.028                0.968/0.968
+      9      17/ 17              1.000/1.000        1.306/1.306                0.707/0.707
+h=5 N=7: paper true rho 1.000 (Lemma-10 labels 1.000); model dims: paper 1.268, optimum 1.216; sqrt-surrogate: paper 0.707, optimum 0.687
+   window  #pieces(unmerged/merged)  true rho (unm/mer)  model-dims rho (unm/mer)  model-sqrt rho (unm/mer)
+      1     176/ 10              1.000/1.000        1.964/1.964                0.975/0.975
+      2     165/  9              1.000/1.000        1.964/1.964                0.975/0.975
+      3     153/  8              1.000/1.000        1.964/1.964                0.975/0.975
+      4     140/  7              1.000/1.000        1.964/1.964                0.975/0.975
+      5     126/  6              1.000/1.000        1.964/1.964                0.975/0.975
+      6     111/  5              1.000/1.000        1.964/1.964                0.975/0.975
+      7      95/  4              1.000/1.000        1.964/1.964                0.975/0.975
+      8      78/  3              1.000/1.000        1.964/1.964                0.975/0.975
+      9      60/  2              1.000/1.000        1.964/1.964                0.975/0.975
+     10      41/  1              1.000/1.000        1.964/1.964                0.975/0.975
+     11      21/ 21              1.000/1.000        1.268/1.268                0.707/0.707
+h=6 N=11: paper true rho 1.000 (Lemma-10 labels 1.000); model dims: paper 1.169, optimum 1.131; sqrt-surrogate: paper 0.707, optimum 0.691
+   window  #pieces(unmerged/merged)  true rho (unm/mer)  model-dims rho (unm/mer)  model-sqrt rho (unm/mer)
+      1     247/ 12              1.000/1.000        1.806/1.806                0.979/0.979
+      2     234/ 11              1.000/1.000        1.806/1.806                0.979/0.979
+      3     220/ 10              1.000/1.000        1.806/1.806                0.979/0.979
+      4     205/  9              1.000/1.000        1.806/1.806                0.979/0.979
+      5     189/  8              1.000/1.000        1.806/1.806                0.979/0.979
+      6     172/  7              1.000/1.000        1.806/1.806                0.979/0.979
+      7     154/  6              1.000/1.000        1.806/1.806                0.979/0.979
+      8     135/  5              1.000/1.000        1.806/1.806                0.979/0.979
+      9     115/  4              1.000/1.000        1.806/1.806                0.979/0.979
+     10      94/  3              1.000/1.000        1.806/1.806                0.979/0.979
+     11      72/  2              1.000/1.000        1.806/1.806                0.979/0.979
+     12      49/  1              1.000/1.000        1.806/1.806                0.979/0.979
+     13      25/ 25              1.000/1.000        1.169/1.169                0.707/0.707

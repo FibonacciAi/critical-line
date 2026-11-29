@@ -1,0 +1,131 @@
+<title>Vibration</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Companion to Space of Tori: the zeros as sound. Single dark look on purpose. */
+:root{--bg:#06080F;--panel:#0D111C;--ink:#F3EFE6;--mute:#A4A29A;--line:rgba(243,239,230,.13);--gold:#F2C14E;--teal:#4FD1C5;--rose:#F07A8A;
+  --display:"Space Grotesk",system-ui,sans-serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 56px;display:flex;flex-direction:column;gap:22px}
+h1{font:700 clamp(28px,4.6vw,44px)/1.08 var(--display);margin:0;letter-spacing:-.02em}
+h2{font:700 18px/1.2 var(--display);margin:0}
+p{margin:0;max-width:70ch}
+.lede{color:var(--mute)}
+.kick{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card p{font-size:14px;color:var(--mute)}
+canvas{display:block;width:100%;border-radius:10px;background:#04060B;touch-action:none}
+#wave{aspect-ratio:3/1.1}#ring{aspect-ratio:3/1}
+@media (max-width:600px){#wave{aspect-ratio:1.4/1}#ring{aspect-ratio:1.5/1}}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{font:500 13px var(--mono);color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:9px;height:36px;padding:0 14px;cursor:pointer}
+button:hover{border-color:var(--gold)}
+button.primary{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.stat{font:12px/1.5 var(--mono);color:var(--ink)}
+.stat b{color:var(--gold);font-weight:500}
+#now{font:500 15px var(--mono);min-height:1.5em;color:var(--gold)}
+.note{font-size:13px;color:var(--mute)}
+</style>
+
+<div class="wrap">
+  <div class="kick">The zeros as sound</div>
+  <h1>Vibration</h1>
+  <p class="lede">Each zero of the zeta function, ½ + iγ, becomes one pure tone, with pitch set by γ. Play all 1,517 zeros below height 2,000 at once. Nothing else goes into the sound: no primes, no rhythm. The tones drift in and out of phase, and every time they line up, a pulse comes through. The pulses land at 2, 3, 4, 5, 7, 8, 9, 11, 13 and on through the primes and prime powers, and nowhere else.</p>
+
+  <div class="card">
+    <h2>1 · The chord that beats at the primes</h2>
+    <canvas id="wave" aria-label="The combined signal of all the zero tones against x on a log scale; spikes at primes and prime powers"></canvas>
+    <div class="row"><button id="play" class="primary" type="button">▶ Play the zeros</button>
+      <span class="stat">zeros:</span><button type="button" data-n="30">30</button><button type="button" data-n="150">150</button><button type="button" data-n="600">600</button><button type="button" data-n="1517" aria-pressed="true">1,517</button></div>
+    <div id="now"></div>
+    <p>Time in the sound is log x, so the primes arrive fast at first and then crowd together: 2 at 0.4 s, 11 at 1.5 s, 100 at 2.9 s. Gold spikes are primes and teal ones are prime powers, like 4, 8, 9 and 25. Each spike's height is close to log p, the weight it has in Riemann's explicit formula. The volume rises as the clip goes on, which offsets the 1/√p fading the primes have in that formula. With fewer zeros the rhythm loses detail: from 30 zeros the small primes still come through, but 8 and 16 vanish and the later pulses drift off their marks. Each extra zero sharpens it.</p>
+    <p class="note">How it's made: the tone for zero γ has frequency 180 Hz + γ/4 Hz, so the 1,517 tones run from about 183 Hz to 680 Hz. Shifting every pitch by the same 180 Hz keeps the pattern of alignments the same and moves it into hearing range. The tones are weighted by (1 − γ/2000) to soften the cut-off. This is the same sum as the prime sonar on the Critical Line Deep page, played as sound instead of drawn.</p>
+  </div>
+
+  <div class="card">
+    <h2>2 · Notes and echoes</h2>
+    <canvas id="ring" aria-label="Eleven decaying tones, one per zeta zero, showing how fast each fades"></canvas>
+    <div class="row"><button id="echo" type="button">▶ Echoes: the first 11 zeros</button><button id="off" type="button" aria-pressed="false">move zero #1 off the line</button></div>
+    <p>In the space of tori the zeros are echoes. Each one rings and fades, and how fast it fades is set by how far the zero is from the critical line. If the Riemann hypothesis is true, every zero sits on the line, so every echo fades at exactly the same rate and they die away together. Press the second button to move zero #1 0.3 off the line, to 0.8 + iγ₁: a world where the Riemann hypothesis fails. Its echo splits into a faster part and a slower part, and the slow part rings on after the others have faded.</p>
+    <p class="note">Pitch is 110 Hz × γ / γ₁. Under the Riemann hypothesis each echo's envelope is exp(−t/4) in the units of the Space of Tori page, played here at 1.4× speed. Off the line, a zero at β + iγ fades at rates (1−β)/2 and β/2, mixed half and half. The off-line version is hypothetical. No zero off the line has ever been found among the more than 10¹³ checked.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var G=__ZEROS__,GMAX=2000,F0=180,C=0.25,DUR=3.6,ER=6000;
+var dpr=Math.min(2,window.devicePixelRatio||1),ctx=null;
+function fit(cv){var w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==Math.round(w*dpr)||cv.height!==Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);}var x=cv.getContext("2d");x.setTransform(dpr,0,0,dpr,0,0);return{x:x,w:w,h:h};}
+function audio(){if(!ctx){var A=window.AudioContext||window.webkitAudioContext;ctx=new A();}if(ctx.state==="suspended")ctx.resume();return ctx;}
+/* ---- 1. chord ---- */
+var NZ=1517,env=null,trace=null,playing=null,t0=0;
+function isPrime(n){if(n<2)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+var PP=[];for(var n=2;n<=220;n++){var p=0;for(var q=2;q<=n;q++)if(isPrime(q)){var m=q;while(m<n)m*=q;if(m===n){p=q;break;}}if(p)PP.push({n:n,p:p,prime:p===n,t:Math.log(n)/(2*Math.PI*C)});}
+function build(){ // envelope sum_k w_k exp(i gamma_k u), u = 2 pi C t, sampled at ER
+  var N=Math.round(ER*DUR),er=new Float64Array(N),ei=new Float64Array(N),T=Math.min(GMAX,G[NZ-1]+1e-9);
+  if(NZ<G.length)T=G[NZ-1]*1.0001;
+  var du=2*Math.PI*C/ER;
+  for(var k=0;k<NZ;k++){var g=G[k],w=1-g/T,cr=Math.cos(g*du),ci=Math.sin(g*du),zr=w,zi=0;
+    for(var i=0;i<N;i++){er[i]+=zr;ei[i]+=zi;var t=zr*cr-zi*ci;zi=zr*ci+zi*cr;zr=t;}
+    if((k&63)===63){var nr=Math.hypot(zr,zi);} }
+  var tr=new Float32Array(N);for(var i2=0;i2<N;i2++){var u=2*Math.PI*C*i2/ER;tr[i2]=-er[i2]*Math.exp(u/2)*4*Math.PI/T;}
+  env={r:er,i:ei,N:N,T:T};trace=tr;}
+function bufferFor(ac){var SRa=ac.sampleRate,N=Math.round(SRa*DUR),buf=ac.createBuffer(1,N,SRa),d=buf.getChannelData(0),mx=0;
+  for(var i=0;i<N;i++){var t=i/SRa,f=t*ER,j=Math.min(env.N-2,Math.floor(f)),a=f-j,r=env.r[j]*(1-a)+env.r[j+1]*a,im=env.i[j]*(1-a)+env.i[j+1]*a,u=2*Math.PI*C*t;
+    var ph=2*Math.PI*F0*t,v=(r*Math.cos(ph)-im*Math.sin(ph))*Math.exp(u/2);d[i]=v;if(t>0.25&&Math.abs(v)>mx)mx=Math.abs(v);}
+  var fade=Math.round(0.02*SRa);for(i=0;i<N;i++){var g=0.85/mx;if(i<0.25*SRa)g*=Math.min(1,i/(0.25*SRa));if(i>N-fade)g*=(N-i)/fade;d[i]*=g;if(d[i]>1)d[i]=1;if(d[i]<-1)d[i]=-1;}
+  return buf;}
+var wv=document.getElementById("wave");
+function drawWave(){var f=fit(wv),x=f.x,w=f.w,h=f.h;x.clearRect(0,0,w,h);if(!trace)return;
+  var pad=10,top=26,bot=h-30;function px(t){return pad+t/DUR*(w-2*pad);}var ymax=5.2,ymin=-2;function py(v){return top+(ymax-v)/(ymax-ymin)*(bot-top);}
+  x.strokeStyle="rgba(243,239,230,.12)";x.beginPath();x.moveTo(pad,py(0));x.lineTo(w-pad,py(0));x.stroke();
+  var cur=playing?Math.min(DUR,ctx.currentTime-t0):-1;
+  x.lineWidth=1.2;var step=Math.max(1,Math.floor(env.N/(w*1.5)));
+  x.strokeStyle="rgba(243,239,230,.85)";x.beginPath();var first=true;
+  for(var i=Math.round(0.12*ER);i<env.N;i+=step){var t=i/ER,X=px(t),Y=py(Math.max(ymin,Math.min(ymax,trace[i])));if(first){x.moveTo(X,Y);first=false;}else x.lineTo(X,Y);}x.stroke();
+  x.font="10px JetBrains Mono, monospace";x.textAlign="center";
+  var lastX=-99;PP.forEach(function(o){if(o.t>DUR)return;var X=px(o.t),hit=cur>=o.t;var col=o.prime?"242,193,78":"79,209,197";
+    x.strokeStyle="rgba("+col+","+(hit?0.95:0.35)+")";x.beginPath();x.moveTo(X,bot+4);x.lineTo(X,bot+10);x.stroke();
+    if(X-lastX>(o.n<20?14:22)){x.fillStyle="rgba("+col+","+(hit?1:0.55)+")";x.fillText(String(o.n),X,bot+22);lastX=X;}});
+  if(cur>=0){x.strokeStyle="rgba(243,239,230,.9)";x.setLineDash([3,3]);x.beginPath();x.moveTo(px(cur),top-6);x.lineTo(px(cur),bot);x.stroke();x.setLineDash([]);}
+  x.textAlign="left";x.fillStyle="rgba(243,239,230,.6)";x.fillText(NZ.toLocaleString("en-US")+" zeros · time = log x",pad+2,14);}
+var playB=document.getElementById("play"),nowE=document.getElementById("now");
+function stopChord(){if(playing){try{playing.stop();}catch(e){}playing=null;}playB.textContent="▶ Play the zeros";}
+playB.addEventListener("click",function(){if(playing){stopChord();drawWave();return;}var ac=audio(),src=ac.createBufferSource();src.buffer=bufferFor(ac);src.connect(ac.destination);t0=ac.currentTime+0.05;src.start(t0);playing=src;playB.textContent="■ Stop";
+  src.onended=function(){if(playing===src){playing=null;playB.textContent="▶ Play the zeros";nowE.textContent="";drawWave();}};});
+Array.prototype.forEach.call(document.querySelectorAll("[data-n]"),function(b){b.addEventListener("click",function(){stopChord();NZ=+b.getAttribute("data-n");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-n]"),function(o){o.setAttribute("aria-pressed",String(o===b));});build();drawWave();nowE.textContent="";});});
+/* ---- 2. echoes ---- */
+var rg=document.getElementById("ring"),offB=document.getElementById("off"),echoB=document.getElementById("echo"),OFF=false,eStart=-1,ESP=1.4,EDUR=7;
+function rate(k){return OFF&&k===0?[(1-0.8)/2,0.8/2]:[0.25,0.25];}
+function envE(k,t){var r=rate(k),s=t*ESP;return 0.5*Math.exp(-r[0]*s)+0.5*Math.exp(-r[1]*s);}
+function drawRing(){var f=fit(rg),x=f.x,w=f.w,h=f.h;x.clearRect(0,0,w,h);var pad=12,rowH=(h-30)/11;
+  var cur=eStart>=0?Math.min(EDUR,ctx.currentTime-eStart):-1;
+  x.font="10px JetBrains Mono, monospace";
+  for(var k=0;k<11;k++){var y=18+k*rowH+rowH/2,lab="#"+(k+1);x.fillStyle="rgba(243,239,230,.6)";x.textAlign="left";x.fillText(lab,pad,y+3);
+    var x0=pad+34,x1=w-pad;x.fillStyle=(OFF&&k===0)?"rgba(240,122,138,.75)":"rgba(242,193,78,.55)";x.beginPath();x.moveTo(x0,y);
+    for(var i=0;i<=200;i++){var t=i/200*EDUR;x.lineTo(x0+(x1-x0)*i/200,y-envE(k,t)*rowH*0.45);}
+    for(i=200;i>=0;i--){var t2=i/200*EDUR;x.lineTo(x0+(x1-x0)*i/200,y+envE(k,t2)*rowH*0.45);}x.closePath();x.fill();
+    if(cur>=0){var X=x0+(x1-x0)*cur/EDUR;x.strokeStyle="rgba(243,239,230,.8)";x.beginPath();x.moveTo(X,y-rowH*0.45);x.lineTo(X,y+rowH*0.45);x.stroke();}}
+  x.textAlign="right";x.fillStyle="rgba(243,239,230,.6)";x.fillText(OFF?"zero #1 at 0.8 + iγ₁: it lingers":"all on the line: they fade together",w-pad,12);x.textAlign="left";}
+echoB.addEventListener("click",function(){var ac=audio(),SRa=ac.sampleRate,N=Math.round(SRa*EDUR),buf=ac.createBuffer(1,N,SRa),d=buf.getChannelData(0);
+  for(var k=0;k<11;k++){var f=110*G[k]/G[0],om=2*Math.PI*f/SRa,st=Math.round(k*0.06*SRa);
+    for(var i=st;i<N;i++){var t=(i-st)/SRa,a=envE(k,t);if(a<1e-4)break;d[i]+=0.085*a*Math.sin(om*(i-st))*Math.min(1,(i-st)/(0.01*SRa));}}
+  var fade=Math.round(0.05*SRa);for(var j=N-fade;j<N;j++)d[j]*=(N-j)/fade;
+  var src=ac.createBufferSource();src.buffer=buf;src.connect(ac.destination);eStart=ac.currentTime+0.05;src.start(eStart);src.onended=function(){eStart=-1;drawRing();};});
+offB.addEventListener("click",function(){OFF=!OFF;offB.setAttribute("aria-pressed",String(OFF));offB.textContent=OFF?"put zero #1 back on the line":"move zero #1 off the line";drawRing();});
+/* ---- loop ---- */
+var lastLab="";
+function frame(){if(playing){var cur=ctx.currentTime-t0,lab="";for(var i=PP.length-1;i>=0;i--){if(PP[i].t<=cur&&cur-PP[i].t<0.35){lab=PP[i].prime?PP[i].n+" is prime":PP[i].n+" = "+PP[i].p+"^"+Math.round(Math.log(PP[i].n)/Math.log(PP[i].p));break;}}
+    if(lab!==lastLab){nowE.textContent=lab;lastLab=lab;}drawWave();}
+  if(eStart>=0)drawRing();requestAnimationFrame(frame);}
+window.addEventListener("resize",function(){drawWave();drawRing();});
+build();drawWave();drawRing();requestAnimationFrame(frame);
+window.__vib={peaks:function(){var out=[];for(var i=1;i<trace.length-1;i++){var u=2*Math.PI*C*i/ER,xx=Math.exp(u);if(xx>1.6&&trace[i]>0.35&&trace[i]>trace[i-1]&&trace[i]>trace[i+1])out.push(Math.round(xx*100)/100);}return out;}};
+})();
+</script>

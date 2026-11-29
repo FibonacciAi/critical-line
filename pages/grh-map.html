@@ -1,0 +1,285 @@
+<title>What the Lean Proof Settled</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one reading column; a waffle of every paper as the thesis, then the reasons, the ledger, the method. */
+:root{
+  --bg:#F6F7F9; --surface:#FFFFFF; --ink:#151922; --mute:#5A6272; --line:#DCE0E7; --soft:#EEF1F5;
+  --settled:#0B8466; --partly:#B4740F; --cond:#8B94A5; --unclear:#7B6CC4; --none:#C9CED8;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1116; --surface:#161A21; --ink:#E7EAF0; --mute:#9AA3B3; --line:#2A303A; --soft:#1D222B;
+  --settled:#35C79D; --partly:#E2A64B; --cond:#6F7889; --unclear:#A397E6; --none:#3A414D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1116; --surface:#161A21; --ink:#E7EAF0; --mute:#9AA3B3; --line:#2A303A; --soft:#1D222B;
+  --settled:#35C79D; --partly:#E2A64B; --cond:#6F7889; --unclear:#A397E6; --none:#3A414D; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto;padding-block:48px 80px;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:clamp(30px,5vw,46px);font-weight:700;letter-spacing:-.02em}
+h2{font-size:22px;font-weight:600;letter-spacing:-.01em}
+p{margin:0;max-width:68ch}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+:focus-visible{outline:2px solid var(--settled);outline-offset:2px;border-radius:4px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mono{font-family:var(--mono)}
+.num{font-variant-numeric:tabular-nums}
+header{display:flex;flex-direction:column;gap:18px}
+.lede{font-size:19px;color:var(--ink)}
+.lede strong{color:var(--settled);font-weight:600}
+.sub{color:var(--mute)}
+section{display:flex;flex-direction:column;gap:18px}
+
+/* waffle */
+.waffle-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.waffle{display:grid;grid-template-columns:repeat(auto-fill,minmax(18px,1fr));gap:4px}
+.cell{aspect-ratio:1;border-radius:3px;border:0;padding:0;cursor:pointer;max-width:100%}
+.cell:hover{transform:scale(1.25)}
+@media (prefers-reduced-motion:no-preference){.cell{transition:transform .12s}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.s-settled{background:var(--settled)} .s-partly{background:var(--partly)} .s-cond{background:var(--cond)}
+.s-unclear{background:repeating-linear-gradient(45deg,var(--unclear) 0 3px,transparent 3px 5px);outline:1px solid var(--unclear);outline-offset:-1px}
+.s-none{background:var(--none)}
+#tip{font-size:14px;color:var(--mute);min-height:1.6em}
+
+/* coverage */
+.cover{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){.cover{grid-template-columns:1fr}}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.box h3{font-size:15px;font-weight:600}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.box.yes{border-color:color-mix(in srgb,var(--settled) 45%,var(--line))}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,220px) 1fr 36px;gap:12px;align-items:center;font-size:14px}
+@media (max-width:520px){.bar{grid-template-columns:minmax(0,1fr) 36px}.bar .track{grid-column:1 / -1;grid-row:2}}
+.track{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}
+.fill{height:100%;background:var(--cond);border-radius:0 5px 5px 0}
+.bar .n{text-align:right;font-family:var(--mono)}
+
+/* highlights */
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.hl .box p{font-size:15px}
+.hl .box .mono{font-size:12px;color:var(--mute)}
+
+/* ledger */
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:500 13px var(--sans);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .c{font-family:var(--mono);opacity:.75}
+#q{flex:1 1 220px;min-width:0;font:15px var(--sans);padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+.rows{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+details{border-top:1px solid var(--line)}
+details:first-child{border-top:0}
+summary{list-style:none;cursor:pointer;padding:14px 18px;display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:14px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:var(--soft)}
+@media (max-width:620px){summary{grid-template-columns:1fr}}
+.pill{font:500 12px var(--mono);border-radius:999px;padding:2px 9px;justify-self:start;white-space:nowrap;border:1px solid transparent}
+.p-settled{color:var(--settled);border-color:var(--settled)} .p-partly{color:var(--partly);border-color:var(--partly)}
+.p-conditional{color:var(--mute);border-color:var(--line)} .p-unclear{color:var(--unclear);border-color:var(--unclear);border-style:dashed}
+.p-none{color:var(--mute);border-color:var(--line);border-style:dotted}
+.ttl{font-weight:500;min-width:0;overflow-wrap:anywhere}
+.meta{font-family:var(--mono);font-size:12px;color:var(--mute);white-space:nowrap}
+.body{padding:4px 18px 18px 150px;display:flex;flex-direction:column;gap:12px;font-size:15px}
+@media (max-width:620px){.body{padding-left:18px}}
+.res{display:flex;flex-direction:column;gap:6px;border-left:2px solid var(--line);padding-left:12px}
+.codes{display:flex;flex-wrap:wrap;gap:6px}
+.code{font:12px var(--mono);background:var(--soft);border-radius:6px;padding:1px 7px}
+.code.ok{color:var(--settled)}
+blockquote{margin:0;font-family:var(--mono);font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.note{font-size:14px;background:var(--soft);border-radius:8px;padding:8px 12px}
+.empty{padding:24px 18px;color:var(--mute)}
+
+/* method */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.fact b{font:600 26px var(--mono);font-variant-numeric:tabular-nums}
+.fact span{font-size:14px;color:var(--mute)}
+ol.steps,ul.limits{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:72ch}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">RH for ζ(s) and GRH for Dirichlet L-functions · Lean, November 2026</div>
+    <h1>What did the Lean proof settle?</h1>
+    <p class="lede" id="lede">Of the <span class="num" id="nCond">149</span> arXiv papers in this map that prove something "assuming GRH", the proof settles <strong><span class="num" id="nSet">23</span></strong> outright and <span class="num" id="nPart">9</span> in part. Most of the rest assume GRH for L-functions the proof does not cover.</p>
+    <p class="sub">"Settled" means settled if the proof passes human review, which is ongoing. If review finds a gap, every green square below returns to conditional.</p>
+  </header>
+
+  <section aria-labelledby="w-h">
+    <h2 id="w-h">Every paper, one square each</h2>
+    <div class="waffle-card">
+      <div class="legend" id="legend"></div>
+      <div class="waffle" id="waffle" role="list"></div>
+      <div id="tip" aria-live="polite">Hover or tap a square to see the paper. Select it to open its entry in the ledger.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="c-h">
+    <h2 id="c-h">Why so few</h2>
+    <p>A result is settled only when every hypothesis it uses is one of the three below. "GRH" in a paper often means more.</p>
+    <div class="cover">
+      <div class="box yes">
+        <h3>Covered by the proof</h3>
+        <ul>
+          <li>RH for the Riemann zeta function</li>
+          <li>GRH for Dirichlet L-functions, including the "ERH" behind Miller–Rabin and least non-residues</li>
+          <li>RH for the Dedekind zeta function of an abelian field, which factors into Dirichlet L-functions</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>What the still-conditional papers need</h3>
+        <div class="bars" id="bars"></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-h">
+    <h2 id="h-h">Results that become unconditional</h2>
+    <div class="hl" id="hl"></div>
+  </section>
+
+  <section aria-labelledby="l-h">
+    <h2 id="l-h">The ledger</h2>
+    <div class="controls" id="chips"></div>
+    <div class="controls"><input id="q" type="search" placeholder="Search titles, results or arXiv ids" aria-label="Search the ledger"></div>
+    <div class="rows" id="rows"><div class="empty">Loading the map…</div></div>
+  </section>
+
+  <section aria-labelledby="m-h">
+    <h2 id="m-h">How each entry was checked</h2>
+    <div class="facts">
+      <div class="fact"><b>609 / 609</b><span>quotes found word for word in the paper's text</span></div>
+      <div class="fact"><b>149 / 171</b><span>papers where two independent extractors agreed on the status</span></div>
+      <div class="fact"><b>22</b><span>disagreements, each resolved by reading the source passages</span></div>
+      <div class="fact"><b>8</b><span>wrong or overstated "settled" calls stopped by the agreement rule: 2 misread which GRH, 5 missed a second conjecture, 1 counted background as a result</span></div>
+    </div>
+    <ol class="steps">
+      <li>Corpus: arXiv abstracts containing "assuming GRH", "under GRH", "conditional on GRH" or "extended Riemann hypothesis". 181 papers, of which the 171 in mathematics are mapped.</li>
+      <li>Full text of each paper, and every passage within 350 characters of a mention of GRH, ERH or RH.</li>
+      <li>Two extractors read each paper independently (Claude Haiku and Claude Sonnet) and record each conditional result, the exact hypothesis, and a verbatim quote.</li>
+      <li>An entry is accepted only if both quotes appear in the paper and both extractors reach the same status. Anything else is a dispute, settled by an audit of the source passages.</li>
+      <li>The audit also re-read every accepted "settled" paper and a random sample of 16 others. All statuses held. Two of the 16 credited a cited theorem to the paper itself.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="x-h">
+    <h2 id="x-h">Limits</h2>
+    <ul class="limits">
+      <li>Both extractors are Claude models, and the auditor is a model too. No number theorist has checked this map yet.</li>
+      <li>arXiv only, and only papers that mention GRH in the abstract. Results that use GRH only in the body, and published papers not on arXiv, are missing.</li>
+      <li>"Unclear" papers say "GRH" without naming the L-functions in any passage the extractors saw. Each needs a full read.</li>
+      <li>Some codes are inferred from the method (for example, an Artin-type density implies Kummer fields). Those entries say so in their notes.</li>
+    </ul>
+  </section>
+
+  <footer>Data, code and both extractions: <span class="mono">FibonacciAi/prime-sonar · experiments/grh_map</span>. Built November 2026.</footer>
+</div>
+
+<script>
+(function(){
+  var ST = {settled:{label:"Settled",cls:"s-settled"},partly:{label:"Partly settled",cls:"s-partly"},
+            unclear:{label:"Unclear",cls:"s-unclear"},conditional:{label:"Still conditional",cls:"s-cond"},none:{label:"No conditional result",cls:"s-none"}};
+  var KEY = function(s){return s==="partly settled"?"partly":s;};
+  var CODE = {RH:"RH for ζ(s)",GRH_DIRICHLET:"GRH, Dirichlet",DEDEKIND_ABELIAN:"Dedekind ζ, abelian field",
+    DEDEKIND_GENERAL:"Dedekind ζ, general number field",ARTIN_CHEBOTAREV:"Artin L-functions, Chebotarev",KUMMER:"Kummer fields",
+    AUTOMORPHIC:"Modular, automorphic, Hecke",UNSPECIFIED:"“GRH”, not specified",OTHER:"A further conjecture"};
+  var COVERED = {RH:1,GRH_DIRICHLET:1,DEDEKIND_ABELIAN:1};
+  var HL = ["2404.08380","1304.6937","math/0511228","1010.5442","1807.03607","2508.11125"];
+  var HLN = {"2404.08380":"The least quadratic non-residue mod p is at most 0.7615 log²p for large p, and the least prime in an arithmetic progression gets an explicit bound.",
+    "1304.6937":"Certificates that the RSA challenge numbers RSA-210, 220, 230 and 232 are not squarefull, plus a fast algorithm that proves a number squarefree.",
+    "math/0511228":"Elkies–Schütt: every weight-3 newform with rational coefficients comes from a singular K3 surface. It assumed ERH for odd real Dirichlet characters.",
+    "1010.5442":"Every value of Carmichael’s λ function is taken at least twice. The paper derived this from Dirichlet ERH.",
+    "1807.03607":"A mod p version of André–Oort for products of two modular curves. It assumed GRH for quadratic fields, which the proof covers.",
+    "2508.11125":"Exactly 161 imaginary quadratic fields have Pólya index 2. The count rested on GRH for imaginary quadratic fields."};
+  function clean(t){return t.replace(/\\operatorname\{([^}]*)\}/g,"$1").replace(/\\tfrac12/g,"½").replace(/\\(ell)/g,"ℓ")
+    .replace(/\\(chi)/g,"χ").replace(/\\mathbf\{([^}]*)\}/g,"$1").replace(/\\text\{([^}]*)\}/g,"$1").replace(/[{}$\\]/g,"");}
+  var data=[], filter="all";
+  function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;}
+  function slug(a){return "p-"+a.replace(/[^a-zA-Z0-9]/g,"-");}
+  function base(a){return a.replace(/v\d+$/,"");}
+
+  function render(){
+    var cond=data.filter(function(d){return d.s!=="none";});
+    var cnt=function(s){return data.filter(function(d){return d.s===s;}).length;};
+    document.getElementById("nCond").textContent=cond.length;
+    document.getElementById("nSet").textContent=cnt("settled");
+    document.getElementById("nPart").textContent=cnt("partly settled");
+
+    var lg=document.getElementById("legend");lg.textContent="";
+    ["settled","partly settled","unclear","conditional"].forEach(function(s){
+      var k=KEY(s),sp=el("span");var w=el("i","sw "+ST[k].cls);sp.appendChild(w);
+      sp.appendChild(document.createTextNode(ST[k].label+" "));var n=el("b","num",String(cnt(s)));sp.appendChild(n);lg.appendChild(sp);});
+
+    var wf=document.getElementById("waffle"),tip=document.getElementById("tip");wf.textContent="";
+    var order={"settled":0,"partly settled":1,"unclear":2,"conditional":3};
+    cond.slice().sort(function(a,b){return order[a.s]-order[b.s]||a.y.localeCompare(b.y);}).forEach(function(d){
+      var b=el("button","cell "+ST[KEY(d.s)].cls);b.setAttribute("role","listitem");
+      b.setAttribute("aria-label",ST[KEY(d.s)].label+": "+d.t);
+      var show=function(){tip.textContent=ST[KEY(d.s)].label+" · "+d.t+" ("+base(d.a)+")";};
+      b.addEventListener("mouseenter",show);b.addEventListener("focus",show);
+      b.addEventListener("click",function(){filter="all";q.value="";drawRows();var t=document.getElementById(slug(d.a));if(t){t.open=true;t.scrollIntoView({behavior:"smooth",block:"center"});t.querySelector("summary").focus({preventScroll:true});}});
+      wf.appendChild(b);});
+
+    var tally={};cond.filter(function(d){return d.s==="conditional"||d.s==="unclear";}).forEach(function(d){
+      d.h.forEach(function(h){if(!COVERED[h])tally[h]=(tally[h]||0)+1;});});
+    var keys=Object.keys(tally).sort(function(a,b){return tally[b]-tally[a];});var mx=tally[keys[0]]||1;
+    var bars=document.getElementById("bars");bars.textContent="";
+    keys.forEach(function(k){var r=el("div","bar");r.appendChild(el("span","",CODE[k]||k));
+      var t=el("div","track"),f=el("div","fill");f.style.width=(100*tally[k]/mx)+"%";t.appendChild(f);r.appendChild(t);
+      r.appendChild(el("span","n num",String(tally[k])));bars.appendChild(r);});
+    bars.appendChild(el("p","sub","Papers can need several. Counts are papers still conditional or unclear."));
+
+    var hl=document.getElementById("hl");hl.textContent="";
+    HL.forEach(function(id){var d=data.find(function(x){return base(x.a)===id;});if(!d||!d.r.length)return;
+      var b=el("div","box");b.appendChild(el("div","mono",base(d.a)+" · "+d.y));b.appendChild(el("h3","",d.t));
+      b.appendChild(el("p","",HLN[id]||d.n||d.r[0].x));hl.appendChild(b);});
+
+    var chips=document.getElementById("chips");chips.textContent="";
+    [["all","All papers",data.length],["settled","Settled",cnt("settled")],["partly settled","Partly settled",cnt("partly settled")],
+     ["conditional","Still conditional",cnt("conditional")],["unclear","Unclear",cnt("unclear")],["none","No conditional result",cnt("none")],["disputed","Disputed, then audited",data.filter(function(d){return d.d;}).length]]
+    .forEach(function(c){var b=el("button","chip");b.type="button";b.setAttribute("aria-pressed",String(filter===c[0]));
+      b.appendChild(document.createTextNode(c[1]));b.appendChild(el("span","c num",String(c[2])));
+      b.addEventListener("click",function(){filter=c[0];render();drawRows();});chips.appendChild(b);});
+  }
+
+  var q=document.getElementById("q");q.addEventListener("input",function(){drawRows();});
+  function drawRows(){
+    var rows=document.getElementById("rows");rows.textContent="";
+    var term=q.value.trim().toLowerCase();
+    var order={"settled":0,"partly settled":1,"unclear":2,"conditional":3,"none":4};
+    var list=data.filter(function(d){
+      if(filter==="disputed"){if(!d.d)return false;}else if(filter!=="all"&&d.s!==filter)return false;
+      if(!term)return true;
+      var hay=(d.t+" "+d.a+" "+d.n+" "+d.r.map(function(r){return r.x;}).join(" ")).toLowerCase();return hay.indexOf(term)>=0;})
+      .sort(function(a,b){return order[a.s]-order[b.s]||b.y.localeCompare(a.y);});
+    if(!list.length){rows.appendChild(el("div","empty","No papers match. Clear the search or pick another filter."));return;}
+    list.forEach(function(d){
+      var det=el("details");det.id=slug(d.a);var s=el("summary");
+      var k=d.s==="partly settled"?"partly":d.s;
+      s.appendChild(el("span","pill p-"+k,ST[KEY(d.s)].label));s.appendChild(el("span","ttl",d.t));
+      s.appendChild(el("span","meta",base(d.a)+" · "+d.y+(d.d?" · audited":"")));det.appendChild(s);
+      var body=el("div","body");
+      if(d.n){body.appendChild(el("div","note",d.n));}
+      if(!d.r.length){body.appendChild(el("p","sub","No conditional result of its own. GRH appears only in cited work or background."));}
+      d.r.forEach(function(r){var box=el("div","res");box.appendChild(el("div","",r.x));
+        var cs=el("div","codes");r.c.forEach(function(c){cs.appendChild(el("span","code"+(COVERED[c]?" ok":""),CODE[c]||c));});box.appendChild(cs);
+        if(r.q)box.appendChild(el("blockquote","","“"+r.q+"”"));body.appendChild(box);});
+      var a=el("a","mono","arxiv.org/abs/"+d.a);a.href="https://arxiv.org/abs/"+d.a;a.target="_blank";a.rel="noopener";a.style.fontSize="13px";
+      body.appendChild(a);det.appendChild(body);rows.appendChild(det);});
+  }
+
+  fetch("map_data.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(d){d.forEach(function(x){x.t=clean(x.t);});data=d;render();drawRows();})
+    .catch(function(){document.getElementById("rows").innerHTML='<div class="empty">The map data did not load. Reload the page to try again.</div>';});
+})();
+</script>

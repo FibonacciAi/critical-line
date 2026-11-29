@@ -1,0 +1,1010 @@
+ref,type,value,node_a,node_b
+C0,"capacitor (C0G, 5%)",18 pF,n0,GND
+C1,"capacitor (C0G, 5%)",68 pF,n1,GND
+C2,"capacitor (C0G, 5%)",91 pF,n2,GND
+C3,"capacitor (C0G, 5%)",91 pF,n3,GND
+C4,"capacitor (C0G, 5%)",91 pF,n4,GND
+C5,"capacitor (C0G, 5%)",130 pF,n5,GND
+C6,"capacitor (C0G, 5%)",62 pF,n6,GND
+C7,"capacitor (C0G, 5%)",130 pF,n7,GND
+C8,"capacitor (C0G, 5%)",62 pF,n8,GND
+C9,"capacitor (C0G, 5%)",91 pF,n9,GND
+C10,"capacitor (C0G, 5%)",130 pF,n10,GND
+C11,"capacitor (C0G, 5%)",100 pF,n11,GND
+C12,"capacitor (C0G, 5%)",62 pF,n12,GND
+C13,"capacitor (C0G, 5%)",91 pF,n13,GND
+C14,"capacitor (C0G, 5%)",130 pF,n14,GND
+C15,"capacitor (C0G, 5%)",62 pF,n15,GND
+C16,"capacitor (C0G, 5%)",91 pF,n16,GND
+C17,"capacitor (C0G, 5%)",91 pF,n17,GND
+C18,"capacitor (C0G, 5%)",120 pF,n18,GND
+C19,"capacitor (C0G, 5%)",62 pF,n19,GND
+C20,"capacitor (C0G, 5%)",91 pF,n20,GND
+C21,"capacitor (C0G, 5%)",82 pF,n21,GND
+C22,"capacitor (C0G, 5%)",91 pF,n22,GND
+C23,"capacitor (C0G, 5%)",130 pF,n23,GND
+C24,"capacitor (C0G, 5%)",62 pF,n24,GND
+C25,"capacitor (C0G, 5%)",120 pF,n25,GND
+C26,"capacitor (C0G, 5%)",56 pF,n26,GND
+C27,"capacitor (C0G, 5%)",91 pF,n27,GND
+C28,"capacitor (C0G, 5%)",130 pF,n28,GND
+C29,"capacitor (C0G, 5%)",62 pF,n29,GND
+C30,"capacitor (C0G, 5%)",91 pF,n30,GND
+C31,"capacitor (C0G, 5%)",82 pF,n31,GND
+C32,"capacitor (C0G, 5%)",56 pF,n32,GND
+C33,"capacitor (C0G, 5%)",62 pF,n33,GND
+C34,"capacitor (C0G, 5%)",160 pF,n34,GND
+C35,"capacitor (C0G, 5%)",200 pF,n35,GND
+C36,"capacitor (C0G, 5%)",220 pF,n36,GND
+C37,"capacitor (C0G, 5%)",150 pF,n37,GND
+C38,"capacitor (C0G, 5%)",160 pF,n38,GND
+C39,"capacitor (C0G, 5%)",220 pF,n39,GND
+C40,"capacitor (C0G, 5%)",160 pF,n40,GND
+C41,"capacitor (C0G, 5%)",240 pF,n41,GND
+C42,"capacitor (C0G, 5%)",160 pF,n42,GND
+C43,"capacitor (C0G, 5%)",160 pF,n43,GND
+C44,"capacitor (C0G, 5%)",180 pF,n44,GND
+C45,"capacitor (C0G, 5%)",240 pF,n45,GND
+C46,"capacitor (C0G, 5%)",150 pF,n46,GND
+C47,"capacitor (C0G, 5%)",180 pF,n47,GND
+C48,"capacitor (C0G, 5%)",180 pF,n48,GND
+C49,"capacitor (C0G, 5%)",180 pF,n49,GND
+C50,"capacitor (C0G, 5%)",180 pF,n50,GND
+C51,"capacitor (C0G, 5%)",160 pF,n51,GND
+C52,"capacitor (C0G, 5%)",240 pF,n52,GND
+C53,"capacitor (C0G, 5%)",180 pF,n53,GND
+C54,"capacitor (C0G, 5%)",150 pF,n54,GND
+C55,"capacitor (C0G, 5%)",68 pF,n55,GND
+C56,"capacitor (C0G, 5%)",160 pF,n56,GND
+C57,"capacitor (C0G, 5%)",220 pF,n57,GND
+C58,"capacitor (C0G, 5%)",130 pF,n58,GND
+C59,"capacitor (C0G, 5%)",220 pF,n59,GND
+C60,"capacitor (C0G, 5%)",220 pF,n60,GND
+C61,"capacitor (C0G, 5%)",130 pF,n61,GND
+C62,"capacitor (C0G, 5%)",240 pF,n62,GND
+C63,"capacitor (C0G, 5%)",120 pF,n63,GND
+C64,"capacitor (C0G, 5%)",200 pF,n64,GND
+C65,"capacitor (C0G, 5%)",220 pF,n65,GND
+C66,"capacitor (C0G, 5%)",160 pF,n66,GND
+C67,"capacitor (C0G, 5%)",200 pF,n67,GND
+C68,"capacitor (C0G, 5%)",200 pF,n68,GND
+C69,"capacitor (C0G, 5%)",180 pF,n69,GND
+C70,"capacitor (C0G, 5%)",220 pF,n70,GND
+C71,"capacitor (C0G, 5%)",130 pF,n71,GND
+C72,"capacitor (C0G, 5%)",240 pF,n72,GND
+C73,"capacitor (C0G, 5%)",150 pF,n73,GND
+C74,"capacitor (C0G, 5%)",200 pF,n74,GND
+C75,"capacitor (C0G, 5%)",56 pF,n75,GND
+C76,"capacitor (C0G, 5%)",220 pF,n76,GND
+C77,"capacitor (C0G, 5%)",200 pF,n77,GND
+C78,"capacitor (C0G, 5%)",120 pF,n78,GND
+C79,"capacitor (C0G, 5%)",220 pF,n79,GND
+C80,"capacitor (C0G, 5%)",82 pF,n80,GND
+C81,"capacitor (C0G, 5%)",180 pF,n81,GND
+C82,"capacitor (C0G, 5%)",160 pF,n82,GND
+C83,"capacitor (C0G, 5%)",240 pF,n83,GND
+C84,"capacitor (C0G, 5%)",150 pF,n84,GND
+C85,"capacitor (C0G, 5%)",160 pF,n85,GND
+C86,"capacitor (C0G, 5%)",240 pF,n86,GND
+C87,"capacitor (C0G, 5%)",180 pF,n87,GND
+C88,"capacitor (C0G, 5%)",150 pF,n88,GND
+C89,"capacitor (C0G, 5%)",160 pF,n89,GND
+C90,"capacitor (C0G, 5%)",220 pF,n90,GND
+C91,"capacitor (C0G, 5%)",180 pF,n91,GND
+C92,"capacitor (C0G, 5%)",180 pF,n92,GND
+C93,"capacitor (C0G, 5%)",150 pF,n93,GND
+C94,"capacitor (C0G, 5%)",200 pF,n94,GND
+C95,"capacitor (C0G, 5%)",200 pF,n95,GND
+C96,"capacitor (C0G, 5%)",200 pF,n96,GND
+C97,"capacitor (C0G, 5%)",180 pF,n97,GND
+C98,"capacitor (C0G, 5%)",130 pF,n98,GND
+C99,"capacitor (C0G, 5%)",160 pF,n99,GND
+C100,"capacitor (C0G, 5%)",220 pF,n100,GND
+C101,"capacitor (C0G, 5%)",160 pF,n101,GND
+C102,"capacitor (C0G, 5%)",180 pF,n102,GND
+C103,"capacitor (C0G, 5%)",160 pF,n103,GND
+C104,"capacitor (C0G, 5%)",180 pF,n104,GND
+C105,"capacitor (C0G, 5%)",240 pF,n105,GND
+C106,"capacitor (C0G, 5%)",150 pF,n106,GND
+C107,"capacitor (C0G, 5%)",160 pF,n107,GND
+C108,"capacitor (C0G, 5%)",240 pF,n108,GND
+C109,"capacitor (C0G, 5%)",120 pF,n109,GND
+C110,"capacitor (C0G, 5%)",240 pF,n110,GND
+C111,"capacitor (C0G, 5%)",150 pF,n111,GND
+C112,"capacitor (C0G, 5%)",220 pF,n112,GND
+C113,"capacitor (C0G, 5%)",160 pF,n113,GND
+C114,"capacitor (C0G, 5%)",180 pF,n114,GND
+C115,"capacitor (C0G, 5%)",180 pF,n115,GND
+C116,"capacitor (C0G, 5%)",180 pF,n116,GND
+C117,"capacitor (C0G, 5%)",180 pF,n117,GND
+C118,"capacitor (C0G, 5%)",120 pF,n118,GND
+C119,"capacitor (C0G, 5%)",200 pF,n119,GND
+C120,"capacitor (C0G, 5%)",220 pF,n120,GND
+C121,"capacitor (C0G, 5%)",130 pF,n121,GND
+C122,"capacitor (C0G, 5%)",220 pF,n122,GND
+C123,"capacitor (C0G, 5%)",160 pF,n123,GND
+C124,"capacitor (C0G, 5%)",220 pF,n124,GND
+C125,"capacitor (C0G, 5%)",150 pF,n125,GND
+C126,"capacitor (C0G, 5%)",240 pF,n126,GND
+C127,"capacitor (C0G, 5%)",110 pF,n127,GND
+C128,"capacitor (C0G, 5%)",120 pF,n128,GND
+C129,"capacitor (C0G, 5%)",200 pF,n129,GND
+C130,"capacitor (C0G, 5%)",160 pF,n130,GND
+C131,"capacitor (C0G, 5%)",220 pF,n131,GND
+C132,"capacitor (C0G, 5%)",220 pF,n132,GND
+C133,"capacitor (C0G, 5%)",120 pF,n133,GND
+C134,"capacitor (C0G, 5%)",240 pF,n134,GND
+C135,"capacitor (C0G, 5%)",150 pF,n135,GND
+C136,"capacitor (C0G, 5%)",220 pF,n136,GND
+C137,"capacitor (C0G, 5%)",200 pF,n137,GND
+C138,"capacitor (C0G, 5%)",120 pF,n138,GND
+C139,"capacitor (C0G, 5%)",220 pF,n139,GND
+C140,"capacitor (C0G, 5%)",160 pF,n140,GND
+C141,"capacitor (C0G, 5%)",220 pF,n141,GND
+C142,"capacitor (C0G, 5%)",120 pF,n142,GND
+C143,"capacitor (C0G, 5%)",240 pF,n143,GND
+C144,"capacitor (C0G, 5%)",160 pF,n144,GND
+C145,"capacitor (C0G, 5%)",240 pF,n145,GND
+C146,"capacitor (C0G, 5%)",150 pF,n146,GND
+C147,"capacitor (C0G, 5%)",200 pF,n147,GND
+C148,"capacitor (C0G, 5%)",200 pF,n148,GND
+C149,"capacitor (C0G, 5%)",180 pF,n149,GND
+C150,"capacitor (C0G, 5%)",220 pF,n150,GND
+C151,"capacitor (C0G, 5%)",120 pF,n151,GND
+C152,"capacitor (C0G, 5%)",180 pF,n152,GND
+C153,"capacitor (C0G, 5%)",200 pF,n153,GND
+C154,"capacitor (C0G, 5%)",200 pF,n154,GND
+C155,"capacitor (C0G, 5%)",180 pF,n155,GND
+C156,"capacitor (C0G, 5%)",180 pF,n156,GND
+C157,"capacitor (C0G, 5%)",150 pF,n157,GND
+C158,"capacitor (C0G, 5%)",200 pF,n158,GND
+C159,"capacitor (C0G, 5%)",47 pF,n159,GND
+C160,"capacitor (C0G, 5%)",220 pF,n160,GND
+C161,"capacitor (C0G, 5%)",160 pF,n161,GND
+C162,"capacitor (C0G, 5%)",220 pF,n162,GND
+C163,"capacitor (C0G, 5%)",160 pF,n163,GND
+C164,"capacitor (C0G, 5%)",200 pF,n164,GND
+C165,"capacitor (C0G, 5%)",160 pF,n165,GND
+C166,"capacitor (C0G, 5%)",240 pF,n166,GND
+C167,"capacitor (C0G, 5%)",150 pF,n167,GND
+C168,"capacitor (C0G, 5%)",180 pF,n168,GND
+C169,"capacitor (C0G, 5%)",220 pF,n169,GND
+C170,"capacitor (C0G, 5%)",120 pF,n170,GND
+C171,"capacitor (C0G, 5%)",200 pF,n171,GND
+C172,"capacitor (C0G, 5%)",220 pF,n172,GND
+C173,"capacitor (C0G, 5%)",160 pF,n173,GND
+C174,"capacitor (C0G, 5%)",180 pF,n174,GND
+C175,"capacitor (C0G, 5%)",160 pF,n175,GND
+C176,"capacitor (C0G, 5%)",220 pF,n176,GND
+C177,"capacitor (C0G, 5%)",180 pF,n177,GND
+C178,"capacitor (C0G, 5%)",220 pF,n178,GND
+C179,"capacitor (C0G, 5%)",200 pF,n179,GND
+C180,"capacitor (C0G, 5%)",180 pF,n180,GND
+C181,"capacitor (C0G, 5%)",150 pF,n181,GND
+C182,"capacitor (C0G, 5%)",180 pF,n182,GND
+C183,"capacitor (C0G, 5%)",91 pF,n183,GND
+C184,"capacitor (C0G, 5%)",91 pF,n184,GND
+C185,"capacitor (C0G, 5%)",180 pF,n185,GND
+C186,"capacitor (C0G, 5%)",220 pF,n186,GND
+C187,"capacitor (C0G, 5%)",160 pF,n187,GND
+C188,"capacitor (C0G, 5%)",240 pF,n188,GND
+C189,"capacitor (C0G, 5%)",180 pF,n189,GND
+C190,"capacitor (C0G, 5%)",150 pF,n190,GND
+C191,"capacitor (C0G, 5%)",160 pF,n191,GND
+C192,"capacitor (C0G, 5%)",220 pF,n192,GND
+C193,"capacitor (C0G, 5%)",160 pF,n193,GND
+C194,"capacitor (C0G, 5%)",220 pF,n194,GND
+C195,"capacitor (C0G, 5%)",180 pF,n195,GND
+C196,"capacitor (C0G, 5%)",160 pF,n196,GND
+C197,"capacitor (C0G, 5%)",240 pF,n197,GND
+C198,"capacitor (C0G, 5%)",150 pF,n198,GND
+C199,"capacitor (C0G, 5%)",180 pF,n199,GND
+C200,"capacitor (C0G, 5%)",200 pF,n200,GND
+C201,"capacitor (C0G, 5%)",160 pF,n201,GND
+C202,"capacitor (C0G, 5%)",240 pF,n202,GND
+C203,"capacitor (C0G, 5%)",180 pF,n203,GND
+C204,"capacitor (C0G, 5%)",150 pF,n204,GND
+C205,"capacitor (C0G, 5%)",120 pF,n205,GND
+C206,"capacitor (C0G, 5%)",220 pF,n206,GND
+C207,"capacitor (C0G, 5%)",160 pF,n207,GND
+C208,"capacitor (C0G, 5%)",220 pF,n208,GND
+C209,"capacitor (C0G, 5%)",200 pF,n209,GND
+C210,"capacitor (C0G, 5%)",160 pF,n210,GND
+C211,"capacitor (C0G, 5%)",130 pF,n211,GND
+C212,"capacitor (C0G, 5%)",160 pF,n212,GND
+C213,"capacitor (C0G, 5%)",180 pF,n213,GND
+C214,"capacitor (C0G, 5%)",240 pF,n214,GND
+C215,"capacitor (C0G, 5%)",150 pF,n215,GND
+C216,"capacitor (C0G, 5%)",220 pF,n216,GND
+C217,"capacitor (C0G, 5%)",160 pF,n217,GND
+C218,"capacitor (C0G, 5%)",75 pF,n218,GND
+C219,"capacitor (C0G, 5%)",200 pF,n219,GND
+C220,"capacitor (C0G, 5%)",160 pF,n220,GND
+C221,"capacitor (C0G, 5%)",220 pF,n221,GND
+C222,"capacitor (C0G, 5%)",180 pF,n222,GND
+C223,"capacitor (C0G, 5%)",180 pF,n223,GND
+C224,"capacitor (C0G, 5%)",150 pF,n224,GND
+C225,"capacitor (C0G, 5%)",200 pF,n225,GND
+C226,"capacitor (C0G, 5%)",160 pF,n226,GND
+C227,"capacitor (C0G, 5%)",220 pF,n227,GND
+C228,"capacitor (C0G, 5%)",200 pF,n228,GND
+C229,"capacitor (C0G, 5%)",200 pF,n229,GND
+C230,"capacitor (C0G, 5%)",150 pF,n230,GND
+C231,"capacitor (C0G, 5%)",220 pF,n231,GND
+C232,"capacitor (C0G, 5%)",180 pF,n232,GND
+C233,"capacitor (C0G, 5%)",160 pF,n233,GND
+C234,"capacitor (C0G, 5%)",220 pF,n234,GND
+C235,"capacitor (C0G, 5%)",180 pF,n235,GND
+C236,"capacitor (C0G, 5%)",200 pF,n236,GND
+C237,"capacitor (C0G, 5%)",160 pF,n237,GND
+C238,"capacitor (C0G, 5%)",180 pF,n238,GND
+C239,"capacitor (C0G, 5%)",180 pF,n239,GND
+C240,"capacitor (C0G, 5%)",220 pF,n240,GND
+C241,"capacitor (C0G, 5%)",56 pF,n241,GND
+C242,"capacitor (C0G, 5%)",120 pF,n242,GND
+C243,"capacitor (C0G, 5%)",160 pF,n243,GND
+C244,"capacitor (C0G, 5%)",220 pF,n244,GND
+C245,"capacitor (C0G, 5%)",220 pF,n245,GND
+C246,"capacitor (C0G, 5%)",160 pF,n246,GND
+C247,"capacitor (C0G, 5%)",180 pF,n247,GND
+C248,"capacitor (C0G, 5%)",220 pF,n248,GND
+C249,"capacitor (C0G, 5%)",160 pF,n249,GND
+C250,"capacitor (C0G, 5%)",180 pF,n250,GND
+C251,"capacitor (C0G, 5%)",180 pF,n251,GND
+C252,"capacitor (C0G, 5%)",180 pF,n252,GND
+C253,"capacitor (C0G, 5%)",200 pF,n253,GND
+C254,"capacitor (C0G, 5%)",180 pF,n254,GND
+C255,"capacitor (C0G, 5%)",240 pF,n255,GND
+C256,"capacitor (C0G, 5%)",220 pF,n256,GND
+C257,"capacitor (C0G, 5%)",160 pF,n257,GND
+C258,"capacitor (C0G, 5%)",180 pF,n258,GND
+C259,"capacitor (C0G, 5%)",180 pF,n259,GND
+C260,"capacitor (C0G, 5%)",220 pF,n260,GND
+C261,"capacitor (C0G, 5%)",160 pF,n261,GND
+C262,"capacitor (C0G, 5%)",180 pF,n262,GND
+C263,"capacitor (C0G, 5%)",180 pF,n263,GND
+C264,"capacitor (C0G, 5%)",130 pF,n264,GND
+C265,"capacitor (C0G, 5%)",220 pF,n265,GND
+C266,"capacitor (C0G, 5%)",130 pF,n266,GND
+C267,"capacitor (C0G, 5%)",240 pF,n267,GND
+C268,"capacitor (C0G, 5%)",150 pF,n268,GND
+C269,"capacitor (C0G, 5%)",220 pF,n269,GND
+C270,"capacitor (C0G, 5%)",130 pF,n270,GND
+C271,"capacitor (C0G, 5%)",220 pF,n271,GND
+C272,"capacitor (C0G, 5%)",180 pF,n272,GND
+C273,"capacitor (C0G, 5%)",180 pF,n273,GND
+C274,"capacitor (C0G, 5%)",160 pF,n274,GND
+C275,"capacitor (C0G, 5%)",240 pF,n275,GND
+C276,"capacitor (C0G, 5%)",150 pF,n276,GND
+C277,"capacitor (C0G, 5%)",220 pF,n277,GND
+C278,"capacitor (C0G, 5%)",160 pF,n278,GND
+C279,"capacitor (C0G, 5%)",240 pF,n279,GND
+C280,"capacitor (C0G, 5%)",160 pF,n280,GND
+C281,"capacitor (C0G, 5%)",91 pF,n281,GND
+C282,"capacitor (C0G, 5%)",24 pF,n282,GND
+C283,"capacitor (C0G, 5%)",91 pF,n283,GND
+C284,"capacitor (C0G, 5%)",62 pF,n284,GND
+C285,"capacitor (C0G, 5%)",91 pF,n285,GND
+C286,"capacitor (C0G, 5%)",91 pF,n286,GND
+C287,"capacitor (C0G, 5%)",91 pF,n287,GND
+C288,"capacitor (C0G, 5%)",130 pF,n288,GND
+C289,"capacitor (C0G, 5%)",62 pF,n289,GND
+C290,"capacitor (C0G, 5%)",91 pF,n290,GND
+C291,"capacitor (C0G, 5%)",130 pF,n291,GND
+C292,"capacitor (C0G, 5%)",62 pF,n292,GND
+C293,"capacitor (C0G, 5%)",91 pF,n293,GND
+C294,"capacitor (C0G, 5%)",130 pF,n294,GND
+C295,"capacitor (C0G, 5%)",62 pF,n295,GND
+C296,"capacitor (C0G, 5%)",91 pF,n296,GND
+C297,"capacitor (C0G, 5%)",130 pF,n297,GND
+C298,"capacitor (C0G, 5%)",62 pF,n298,GND
+C299,"capacitor (C0G, 5%)",91 pF,n299,GND
+C300,"capacitor (C0G, 5%)",91 pF,n300,GND
+C301,"capacitor (C0G, 5%)",91 pF,n301,GND
+C302,"capacitor (C0G, 5%)",120 pF,n302,GND
+C303,"capacitor (C0G, 5%)",56 pF,n303,GND
+C304,"capacitor (C0G, 5%)",91 pF,n304,GND
+C305,"capacitor (C0G, 5%)",120 pF,n305,GND
+C306,"capacitor (C0G, 5%)",62 pF,n306,GND
+C307,"capacitor (C0G, 5%)",82 pF,n307,GND
+C308,"capacitor (C0G, 5%)",91 pF,n308,GND
+C309,"capacitor (C0G, 5%)",130 pF,n309,GND
+C310,"capacitor (C0G, 5%)",62 pF,n310,GND
+C311,"capacitor (C0G, 5%)",91 pF,n311,GND
+C312,"capacitor (C0G, 5%)",82 pF,n312,GND
+C313,"capacitor (C0G, 5%)",91 pF,n313,GND
+C314,"capacitor (C0G, 5%)",130 pF,n314,GND
+C315,"capacitor (C0G, 5%)",91 pF,n315,GND
+C316,"capacitor (C0G, 5%)",91 pF,n316,GND
+C317,"capacitor (C0G, 5%)",56 pF,n317,GND
+C318,"capacitor (C0G, 5%)",56 pF,n318,GND
+C319,"capacitor (C0G, 5%)",27 pF,bus,GND
+L0,inductor (5%),13 uH,n168,n190
+L1,inductor (5%),24 uH,n190,n212
+L2,inductor (5%),12 uH,n168,n212
+L3,inductor (5%),18 uH,n299,n300
+L4,inductor (5%),150 uH,n268,n300
+L5,inductor (5%),9.1 uH,n268,n299
+L6,inductor (5%),130 uH,n18,n50
+L7,inductor (5%),10 uH,n50,n51
+L8,inductor (5%),11 uH,n18,n51
+L9,inductor (5%),9.1 uH,n17,n50
+L10,inductor (5%),18 uH,n17,n18
+L11,inductor (5%),10 uH,n236,n252
+L12,inductor (5%),91 uH,n252,n313
+L13,inductor (5%),11 uH,n236,n313
+L14,inductor (5%),22 uH,n177,n196
+L15,inductor (5%),12 uH,n164,n196
+L16,inductor (5%),13 uH,n164,n177
+L17,inductor (5%),22 uH,n186,n193
+L18,inductor (5%),11 uH,n186,n207
+L19,inductor (5%),12 uH,n193,n207
+L20,inductor (5%),15 uH,n142,n143
+L21,inductor (5%),220 uH,n118,n143
+L22,inductor (5%),16 uH,n118,n142
+L23,inductor (5%),200 uH,n278,n288
+L24,inductor (5%),11 uH,n274,n288
+L25,inductor (5%),9.1 uH,n274,n278
+L26,inductor (5%),10 uH,n226,n232
+L27,inductor (5%),43 uH,n232,n253
+L28,inductor (5%),11 uH,n226,n253
+L29,inductor (5%),10 uH,n254,n278
+L30,inductor (5%),68 uH,n254,n274
+L31,inductor (5%),16 uH,n211,n232
+L32,inductor (5%),12 uH,n211,n218
+L33,inductor (5%),12 uH,n218,n232
+L34,inductor (5%),30 uH,n211,n226
+L35,inductor (5%),10 uH,n273,n292
+L36,inductor (5%),16 uH,n292,n293
+L37,inductor (5%),160 uH,n273,n293
+L38,inductor (5%),9.1 uH,n271,n295
+L39,inductor (5%),16 uH,n295,n296
+L40,inductor (5%),150 uH,n271,n296
+L41,inductor (5%),9.1 uH,n265,n271
+L42,inductor (5%),11 uH,n265,n296
+L43,inductor (5%),10 uH,n256,n263
+L44,inductor (5%),130 uH,n263,n304
+L45,inductor (5%),11 uH,n256,n304
+L46,inductor (5%),10 uH,n153,n190
+L47,inductor (5%),18 uH,n153,n168
+L48,inductor (5%),9.1 uH,n26,n64
+L49,inductor (5%),91 uH,n27,n64
+L50,inductor (5%),18 uH,n26,n27
+L51,inductor (5%),10 uH,n64,n70
+L52,inductor (5%),11 uH,n27,n70
+L53,inductor (5%),11 uH,n260,n300
+L54,inductor (5%),9.1 uH,n260,n268
+L55,inductor (5%),51 uH,n43,n69
+L56,inductor (5%),9.1 uH,n42,n43
+L57,inductor (5%),10 uH,n42,n69
+L58,inductor (5%),11 uH,n40,n67
+L59,inductor (5%),56 uH,n40,n66
+L60,inductor (5%),10 uH,n66,n67
+L61,inductor (5%),11 uH,n79,n85
+L62,inductor (5%),11 uH,n47,n85
+L63,inductor (5%),47 uH,n47,n79
+L64,inductor (5%),9.1 uH,n252,n312
+L65,inductor (5%),18 uH,n312,n313
+L66,inductor (5%),9.1 uH,n204,n252
+L67,inductor (5%),30 uH,n204,n236
+L68,inductor (5%),6.2 uH,n33,n34
+L69,inductor (5%),43 uH,n33,n55
+L70,inductor (5%),43 uH,n34,n55
+L71,inductor (5%),9.1 uH,n39,n40
+L72,inductor (5%),10 uH,n39,n66
+L73,inductor (5%),11 uH,n2,n35
+L74,inductor (5%),200 uH,n2,n34
+L75,inductor (5%),9.1 uH,n34,n35
+L76,inductor (5%),180 uH,n5,n37
+L77,inductor (5%),9.1 uH,n37,n38
+L78,inductor (5%),10 uH,n5,n38
+L79,inductor (5%),10 uH,n37,n59
+L80,inductor (5%),62 uH,n38,n59
+L81,inductor (5%),12 uH,n196,n210
+L82,inductor (5%),30 uH,n210,n228
+L83,inductor (5%),12 uH,n196,n228
+L84,inductor (5%),11 uH,n177,n210
+L85,inductor (5%),11 uH,n149,n177
+L86,inductor (5%),16 uH,n149,n164
+L87,inductor (5%),13 uH,n175,n192
+L88,inductor (5%),18 uH,n163,n175
+L89,inductor (5%),11 uH,n163,n192
+L90,inductor (5%),12 uH,n147,n175
+L91,inductor (5%),15 uH,n147,n163
+L92,inductor (5%),13 uH,n172,n186
+L93,inductor (5%),12 uH,n172,n193
+L94,inductor (5%),200 uH,n81,n98
+L95,inductor (5%),6.8 uH,n80,n81
+L96,inductor (5%),24 uH,n80,n98
+L97,inductor (5%),8.2 uH,n98,n99
+L98,inductor (5%),12 uH,n81,n99
+L99,inductor (5%),18 uH,n129,n143
+L100,inductor (5%),15 uH,n143,n144
+L101,inductor (5%),12 uH,n129,n144
+L102,inductor (5%),11 uH,n143,n161
+L103,inductor (5%),15 uH,n144,n161
+L104,inductor (5%),18 uH,n161,n172
+L105,inductor (5%),12 uH,n144,n172
+L106,inductor (5%),11 uH,n161,n186
+L107,inductor (5%),16 uH,n283,n284
+L108,inductor (5%),10 uH,n279,n284
+L109,inductor (5%),180 uH,n279,n283
+L110,inductor (5%),10 uH,n280,n285
+L111,inductor (5%),16 uH,n285,n286
+L112,inductor (5%),220 uH,n280,n286
+L113,inductor (5%),9.1 uH,n277,n280
+L114,inductor (5%),10 uH,n277,n286
+L115,inductor (5%),10 uH,n278,n287
+L116,inductor (5%),16 uH,n287,n288
+L117,inductor (5%),20 uH,n232,n242
+L118,inductor (5%),27 uH,n218,n242
+L119,inductor (5%),5.6 uH,n205,n211
+L120,inductor (5%),360 uH,n205,n218
+L121,inductor (5%),430 uH,n185,n205
+L122,inductor (5%),8.2 uH,n184,n185
+L123,inductor (5%),16 uH,n184,n205
+L124,inductor (5%),10 uH,n206,n211
+L125,inductor (5%),12 uH,n206,n226
+L126,inductor (5%),47 uH,n205,n206
+L127,inductor (5%),9.1 uH,n185,n206
+L128,inductor (5%),9.1 uH,n269,n273
+L129,inductor (5%),11 uH,n269,n293
+L130,inductor (5%),9.1 uH,n263,n303
+L131,inductor (5%),18 uH,n303,n304
+L132,inductor (5%),10 uH,n190,n225
+L133,inductor (5%),11 uH,n212,n225
+L134,inductor (5%),43 uH,n225,n256
+L135,inductor (5%),11 uH,n212,n256
+L136,inductor (5%),10 uH,n225,n263
+L137,inductor (5%),9.1 uH,n259,n307
+L138,inductor (5%),18 uH,n307,n308
+L139,inductor (5%),110 uH,n259,n308
+L140,inductor (5%),12 uH,n91,n132
+L141,inductor (5%),24 uH,n91,n117
+L142,inductor (5%),13 uH,n117,n132
+L143,inductor (5%),18 uH,n132,n153
+L144,inductor (5%),10 uH,n117,n153
+L145,inductor (5%),12 uH,n132,n168
+L146,inductor (5%),11 uH,n88,n91
+L147,inductor (5%),11 uH,n51,n91
+L148,inductor (5%),43 uH,n51,n88
+L149,inductor (5%),10 uH,n50,n88
+L150,inductor (5%),10 uH,n88,n117
+L151,inductor (5%),9.1 uH,n21,n54
+L152,inductor (5%),110 uH,n22,n54
+L153,inductor (5%),18 uH,n21,n22
+L154,inductor (5%),10 uH,n54,n60
+L155,inductor (5%),11 uH,n22,n60
+L156,inductor (5%),10 uH,n94,n135
+L157,inductor (5%),22 uH,n107,n135
+L158,inductor (5%),12 uH,n94,n107
+L159,inductor (5%),36 uH,n60,n94
+L160,inductor (5%),12 uH,n60,n107
+L161,inductor (5%),10 uH,n54,n94
+L162,inductor (5%),13 uH,n111,n123
+L163,inductor (5%),10 uH,n111,n158
+L164,inductor (5%),18 uH,n123,n158
+L165,inductor (5%),30 uH,n70,n111
+L166,inductor (5%),9.1 uH,n64,n111
+L167,inductor (5%),12 uH,n70,n123
+L168,inductor (5%),15 uH,n135,n154
+L169,inductor (5%),12 uH,n107,n154
+L170,inductor (5%),10 uH,n135,n171
+L171,inductor (5%),15 uH,n154,n171
+L172,inductor (5%),16 uH,n9,n10
+L173,inductor (5%),9.1 uH,n9,n42
+L174,inductor (5%),150 uH,n10,n42
+L175,inductor (5%),11 uH,n10,n43
+L176,inductor (5%),11 uH,n43,n76
+L177,inductor (5%),10 uH,n69,n76
+L178,inductor (5%),12 uH,n76,n103
+L179,inductor (5%),30 uH,n76,n97
+L180,inductor (5%),12 uH,n97,n103
+L181,inductor (5%),11 uH,n69,n97
+L182,inductor (5%),160 uH,n7,n39
+L183,inductor (5%),16 uH,n6,n7
+L184,inductor (5%),10 uH,n6,n39
+L185,inductor (5%),11 uH,n7,n40
+L186,inductor (5%),11 uH,n106,n139
+L187,inductor (5%),20 uH,n114,n139
+L188,inductor (5%),13 uH,n106,n114
+L189,inductor (5%),27 uH,n85,n106
+L190,inductor (5%),12 uH,n85,n114
+L191,inductor (5%),10 uH,n79,n106
+L192,inductor (5%),16 uH,n139,n150
+L193,inductor (5%),11 uH,n139,n167
+L194,inductor (5%),16 uH,n150,n167
+L195,inductor (5%),12 uH,n114,n150
+L196,inductor (5%),16 uH,n1,n2
+L197,inductor (5%),13 uH,n1,n34
+L198,inductor (5%),68 uH,n1,n33
+L199,inductor (5%),12 uH,n0,n1
+L200,inductor (5%),24 uH,n0,n33
+L201,inductor (5%),13 uH,n34,n56
+L202,inductor (5%),6.2 uH,n55,n56
+L203,inductor (5%),68 uH,n35,n56
+L204,inductor (5%),33 uH,n55,n80
+L205,inductor (5%),75 uH,n56,n80
+L206,inductor (5%),13 uH,n56,n81
+L207,inductor (5%),9.1 uH,n4,n37
+L208,inductor (5%),18 uH,n4,n5
+L209,inductor (5%),10 uH,n59,n65
+L210,inductor (5%),11 uH,n38,n65
+L211,inductor (5%),11 uH,n84,n89
+L212,inductor (5%),11 uH,n84,n102
+L213,inductor (5%),27 uH,n89,n102
+L214,inductor (5%),39 uH,n65,n84
+L215,inductor (5%),10 uH,n59,n84
+L216,inductor (5%),11 uH,n65,n89
+L217,inductor (5%),11 uH,n210,n235
+L218,inductor (5%),10 uH,n228,n235
+L219,inductor (5%),51 uH,n235,n265
+L220,inductor (5%),11 uH,n228,n265
+L221,inductor (5%),10 uH,n235,n271
+L222,inductor (5%),33 uH,n67,n90
+L223,inductor (5%),11 uH,n66,n90
+L224,inductor (5%),12 uH,n89,n112
+L225,inductor (5%),13 uH,n102,n112
+L226,inductor (5%),12 uH,n140,n162
+L227,inductor (5%),18 uH,n140,n146
+L228,inductor (5%),18 uH,n146,n162
+L229,inductor (5%),15 uH,n162,n174
+L230,inductor (5%),11 uH,n146,n174
+L231,inductor (5%),12 uH,n162,n191
+L232,inductor (5%),20 uH,n174,n191
+L233,inductor (5%),15 uH,n141,n147
+L234,inductor (5%),11 uH,n141,n163
+L235,inductor (5%),30 uH,n82,n99
+L236,inductor (5%),12 uH,n99,n100
+L237,inductor (5%),12 uH,n82,n100
+L238,inductor (5%),11 uH,n81,n82
+L239,inductor (5%),13 uH,n119,n129
+L240,inductor (5%),12 uH,n100,n129
+L241,inductor (5%),22 uH,n100,n119
+L242,inductor (5%),11 uH,n99,n119
+L243,inductor (5%),10 uH,n119,n143
+L244,inductor (5%),9.1 uH,n118,n119
+L245,inductor (5%),18 uH,n98,n118
+L246,inductor (5%),10 uH,n281,n283
+L247,inductor (5%),75 uH,n281,n282
+L248,inductor (5%),16 uH,n282,n283
+L249,inductor (5%),27 uH,n264,n281
+L250,inductor (5%),16 uH,n279,n281
+L251,inductor (5%),9.1 uH,n264,n279
+L252,inductor (5%),9.1 uH,n272,n276
+L253,inductor (5%),62 uH,n247,n272
+L254,inductor (5%),10 uH,n247,n276
+L255,inductor (5%),180 uH,n276,n291
+L256,inductor (5%),9.1 uH,n276,n290
+L257,inductor (5%),18 uH,n290,n291
+L258,inductor (5%),10 uH,n272,n291
+L259,inductor (5%),11 uH,n243,n272
+L260,inductor (5%),10 uH,n243,n247
+L261,inductor (5%),91 uH,n255,n264
+L262,inductor (5%),30 uH,n255,n279
+L263,inductor (5%),18 uH,n242,n255
+L264,inductor (5%),15 uH,n242,n264
+L265,inductor (5%),10 uH,n255,n280
+L266,inductor (5%),8.2 uH,n279,n280
+L267,inductor (5%),10 uH,n232,n255
+L268,inductor (5%),9.1 uH,n253,n255
+L269,inductor (5%),75 uH,n255,n277
+L270,inductor (5%),11 uH,n253,n277
+L271,inductor (5%),270 uH,n160,n184
+L272,inductor (5%),5.6 uH,n159,n160
+L273,inductor (5%),24 uH,n159,n184
+L274,inductor (5%),11 uH,n160,n185
+L275,inductor (5%),20 uH,n142,n160
+L276,inductor (5%),33 uH,n142,n159
+L277,inductor (5%),43 uH,n143,n160
+L278,inductor (5%),8.2 uH,n160,n161
+L279,inductor (5%),12 uH,n200,n215
+L280,inductor (5%),22 uH,n171,n200
+L281,inductor (5%),10 uH,n171,n215
+L282,inductor (5%),12 uH,n154,n200
+L283,inductor (5%),16 uH,n136,n149
+L284,inductor (5%),12 uH,n136,n164
+L285,inductor (5%),10 uH,n46,n79
+L286,inductor (5%),9.1 uH,n46,n47
+L287,inductor (5%),9.1 uH,n13,n46
+L288,inductor (5%),150 uH,n14,n46
+L289,inductor (5%),18 uH,n13,n14
+L290,inductor (5%),11 uH,n14,n47
+L291,inductor (5%),20 uH,n112,n131
+L292,inductor (5%),15 uH,n131,n140
+L293,inductor (5%),12 uH,n112,n140
+L294,inductor (5%),11 uH,n102,n131
+L295,inductor (5%),11 uH,n131,n146
+L296,inductor (5%),13 uH,n191,n195
+L297,inductor (5%),11 uH,n174,n195
+L298,inductor (5%),11 uH,n90,n95
+L299,inductor (5%),12 uH,n67,n95
+L300,inductor (5%),11 uH,n90,n113
+L301,inductor (5%),24 uH,n95,n113
+L302,inductor (5%),9.1 uH,n56,n57
+L303,inductor (5%),11 uH,n35,n57
+L304,inductor (5%),39 uH,n57,n81
+L305,inductor (5%),11 uH,n57,n82
+L306,inductor (5%),27 uH,n195,n216
+L307,inductor (5%),12 uH,n191,n216
+L308,inductor (5%),10 uH,n233,n244
+L309,inductor (5%),56 uH,n244,n269
+L310,inductor (5%),11 uH,n233,n269
+L311,inductor (5%),10 uH,n244,n273
+L312,inductor (5%),33 uH,n217,n233
+L313,inductor (5%),11 uH,n217,n244
+L314,inductor (5%),13 uH,n178,n204
+L315,inductor (5%),12 uH,n178,n236
+L316,inductor (5%),12 uH,n123,n178
+L317,inductor (5%),18 uH,n158,n178
+L318,inductor (5%),10 uH,n158,n204
+L319,inductor (5%),10 uH,n199,n231
+L320,inductor (5%),11 uH,n222,n231
+L321,inductor (5%),27 uH,n199,n222
+L322,inductor (5%),47 uH,n231,n260
+L323,inductor (5%),11 uH,n222,n260
+L324,inductor (5%),10 uH,n231,n268
+L325,inductor (5%),13 uH,n187,n199
+L326,inductor (5%),20 uH,n167,n187
+L327,inductor (5%),11 uH,n167,n199
+L328,inductor (5%),12 uH,n150,n187
+L329,inductor (5%),12 uH,n187,n222
+L330,inductor (5%),18 uH,n120,n141
+L331,inductor (5%),13 uH,n113,n120
+L332,inductor (5%),11 uH,n113,n141
+L333,inductor (5%),12 uH,n120,n147
+L334,inductor (5%),12 uH,n95,n120
+L335,inductor (5%),13 uH,n122,n136
+L336,inductor (5%),11 uH,n122,n149
+L337,inductor (5%),12 uH,n103,n136
+L338,inductor (5%),22 uH,n103,n122
+L339,inductor (5%),11 uH,n97,n122
+L340,inductor (5%),11 uH,n219,n227
+L341,inductor (5%),30 uH,n207,n219
+L342,inductor (5%),11 uH,n207,n227
+L343,inductor (5%),12 uH,n193,n219
+L344,inductor (5%),9.1 uH,n245,n254
+L345,inductor (5%),11 uH,n245,n274
+L346,inductor (5%),39 uH,n227,n245
+L347,inductor (5%),11 uH,n227,n254
+L348,inductor (5%),11 uH,n219,n245
+L349,inductor (5%),11 uH,n216,n221
+L350,inductor (5%),39 uH,n221,n243
+L351,inductor (5%),11 uH,n216,n243
+L352,inductor (5%),10 uH,n221,n247
+L353,inductor (5%),11 uH,n195,n221
+L354,inductor (5%),10 uH,n248,n259
+L355,inductor (5%),11 uH,n248,n308
+L356,inductor (5%),36 uH,n215,n248
+L357,inductor (5%),10 uH,n215,n259
+L358,inductor (5%),12 uH,n200,n248
+L359,inductor (5%),24 uH,n192,n208
+L360,inductor (5%),11 uH,n192,n217
+L361,inductor (5%),11 uH,n208,n217
+L362,inductor (5%),12 uH,n175,n208
+L363,inductor (5%),12 uH,n208,n233
+L364,inductor (5%),18 uH,n30,n31
+L365,inductor (5%),9.1 uH,n30,n73
+L366,inductor (5%),9.1 uH,n31,n74
+L367,inductor (5%),9.1 uH,n73,n74
+L368,inductor (5%),16 uH,n313,n314
+L369,inductor (5%),10 uH,n237,n314
+L370,inductor (5%),8.2 uH,n236,n237
+L371,inductor (5%),16 uH,n314,n315
+L372,inductor (5%),9.1 uH,n238,n315
+L373,inductor (5%),8.2 uH,n237,n238
+L374,inductor (5%),16 uH,n305,n306
+L375,inductor (5%),9.1 uH,n258,n306
+L376,inductor (5%),10 uH,n257,n305
+L377,inductor (5%),8.2 uH,n257,n258
+L378,inductor (5%),16 uH,n304,n305
+L379,inductor (5%),8.2 uH,n256,n257
+L380,inductor (5%),8.2 uH,n116,n117
+L381,inductor (5%),9.1 uH,n116,n152
+L382,inductor (5%),8.2 uH,n152,n153
+L383,inductor (5%),9.1 uH,n152,n189
+L384,inductor (5%),8.2 uH,n189,n190
+L385,inductor (5%),8.2 uH,n91,n92
+L386,inductor (5%),10 uH,n52,n92
+L387,inductor (5%),8.2 uH,n51,n52
+L388,inductor (5%),8.2 uH,n52,n53
+L389,inductor (5%),9.1 uH,n53,n93
+L390,inductor (5%),8.2 uH,n92,n93
+L391,inductor (5%),10 uH,n19,n52
+L392,inductor (5%),16 uH,n18,n19
+L393,inductor (5%),16 uH,n19,n20
+L394,inductor (5%),9.1 uH,n20,n53
+L395,inductor (5%),9.1 uH,n93,n134
+L396,inductor (5%),10 uH,n92,n133
+L397,inductor (5%),8.2 uH,n133,n134
+L398,inductor (5%),8.2 uH,n169,n170
+L399,inductor (5%),9.1 uH,n134,n170
+L400,inductor (5%),10 uH,n133,n169
+L401,inductor (5%),9.1 uH,n170,n171
+L402,inductor (5%),9.1 uH,n134,n135
+L403,inductor (5%),16 uH,n300,n301
+L404,inductor (5%),8.2 uH,n260,n261
+L405,inductor (5%),10 uH,n261,n301
+L406,inductor (5%),16 uH,n296,n297
+L407,inductor (5%),10 uH,n266,n297
+L408,inductor (5%),8.2 uH,n265,n266
+L409,inductor (5%),9.1 uH,n267,n298
+L410,inductor (5%),16 uH,n298,n299
+L411,inductor (5%),8.2 uH,n267,n268
+L412,inductor (5%),16 uH,n297,n298
+L413,inductor (5%),8.2 uH,n266,n267
+L414,inductor (5%),10 uH,n229,n266
+L415,inductor (5%),8.2 uH,n228,n229
+L416,inductor (5%),9.1 uH,n230,n267
+L417,inductor (5%),8.2 uH,n229,n230
+L418,inductor (5%),18 uH,n16,n17
+L419,inductor (5%),9.1 uH,n16,n49
+L420,inductor (5%),8.2 uH,n49,n50
+L421,inductor (5%),10 uH,n165,n197
+L422,inductor (5%),8.2 uH,n164,n165
+L423,inductor (5%),8.2 uH,n196,n197
+L424,inductor (5%),10 uH,n197,n229
+L425,inductor (5%),9.1 uH,n198,n230
+L426,inductor (5%),8.2 uH,n197,n198
+L427,inductor (5%),8.2 uH,n165,n166
+L428,inductor (5%),9.1 uH,n166,n198
+L429,inductor (5%),8.2 uH,n166,n167
+L430,inductor (5%),8.2 uH,n138,n139
+L431,inductor (5%),9.1 uH,n138,n166
+L432,inductor (5%),0.62 uH,n128,bus
+L433,inductor (5%),16 uH,n128,n183
+L434,inductor (5%),0.62 uH,n183,bus
+L435,inductor (5%),9.1 uH,n182,n183
+L436,inductor (5%),9.1 uH,n127,n128
+L437,inductor (5%),9.1 uH,n127,n182
+L438,inductor (5%),9.1 uH,n74,n127
+L439,inductor (5%),16 uH,n75,n128
+L440,inductor (5%),9.1 uH,n74,n75
+L441,inductor (5%),0.62 uH,n75,bus
+L442,inductor (5%),1.3 uH,n32,bus
+L443,inductor (5%),16 uH,n32,n75
+L444,inductor (5%),18 uH,n31,n32
+L445,inductor (5%),8.2 uH,n72,n73
+L446,inductor (5%),9.1 uH,n29,n72
+L447,inductor (5%),16 uH,n29,n30
+L448,inductor (5%),9.1 uH,n73,n126
+L449,inductor (5%),9.1 uH,n126,n127
+L450,inductor (5%),9.1 uH,n72,n125
+L451,inductor (5%),8.2 uH,n125,n126
+L452,inductor (5%),9.1 uH,n126,n181
+L453,inductor (5%),9.1 uH,n181,n182
+L454,inductor (5%),16 uH,n27,n28
+L455,inductor (5%),8.2 uH,n70,n71
+L456,inductor (5%),10 uH,n28,n71
+L457,inductor (5%),16 uH,n28,n29
+L458,inductor (5%),8.2 uH,n71,n72
+L459,inductor (5%),9.1 uH,n125,n180
+L460,inductor (5%),8.2 uH,n180,n181
+L461,inductor (5%),16 uH,n5,n6
+L462,inductor (5%),8.2 uH,n38,n39
+L463,inductor (5%),16 uH,n2,n3
+L464,inductor (5%),8.2 uH,n35,n36
+L465,inductor (5%),10 uH,n3,n36
+L466,inductor (5%),8.2 uH,n58,n59
+L467,inductor (5%),10 uH,n36,n58
+L468,inductor (5%),8.2 uH,n36,n37
+L469,inductor (5%),16 uH,n284,n285
+L470,inductor (5%),8.2 uH,n277,n278
+L471,inductor (5%),8.2 uH,n253,n254
+L472,inductor (5%),16 uH,n286,n287
+L473,inductor (5%),8.2 uH,n226,n227
+L474,inductor (5%),8.2 uH,n206,n207
+L475,inductor (5%),8.2 uH,n185,n186
+L476,inductor (5%),16 uH,n293,n294
+L477,inductor (5%),10 uH,n270,n294
+L478,inductor (5%),8.2 uH,n269,n270
+L479,inductor (5%),16 uH,n294,n295
+L480,inductor (5%),8.2 uH,n270,n271
+L481,inductor (5%),9.1 uH,n189,n224
+L482,inductor (5%),8.2 uH,n224,n225
+L483,inductor (5%),18 uH,n306,n307
+L484,inductor (5%),9.1 uH,n258,n259
+L485,inductor (5%),8.2 uH,n132,n133
+L486,inductor (5%),8.2 uH,n168,n169
+L487,inductor (5%),18 uH,n20,n21
+L488,inductor (5%),9.1 uH,n53,n54
+L489,inductor (5%),16 uH,n22,n23
+L490,inductor (5%),8.2 uH,n60,n61
+L491,inductor (5%),10 uH,n23,n61
+L492,inductor (5%),9.1 uH,n93,n94
+L493,inductor (5%),8.2 uH,n124,n125
+L494,inductor (5%),10 uH,n71,n124
+L495,inductor (5%),8.2 uH,n123,n124
+L496,inductor (5%),10 uH,n213,n257
+L497,inductor (5%),8.2 uH,n212,n213
+L498,inductor (5%),10 uH,n169,n213
+L499,inductor (5%),10 uH,n137,n165
+L500,inductor (5%),8.2 uH,n137,n138
+L501,inductor (5%),10 uH,n11,n44
+L502,inductor (5%),16 uH,n10,n11
+L503,inductor (5%),8.2 uH,n43,n44
+L504,inductor (5%),8.2 uH,n76,n77
+L505,inductor (5%),10 uH,n44,n77
+L506,inductor (5%),10 uH,n77,n104
+L507,inductor (5%),8.2 uH,n103,n104
+L508,inductor (5%),10 uH,n68,n96
+L509,inductor (5%),8.2 uH,n96,n97
+L510,inductor (5%),8.2 uH,n68,n69
+L511,inductor (5%),8.2 uH,n115,n116
+L512,inductor (5%),10 uH,n115,n151
+L513,inductor (5%),8.2 uH,n151,n152
+L514,inductor (5%),8.2 uH,n150,n151
+L515,inductor (5%),8.2 uH,n114,n115
+L516,inductor (5%),10 uH,n15,n48
+L517,inductor (5%),16 uH,n14,n15
+L518,inductor (5%),8.2 uH,n47,n48
+L519,inductor (5%),16 uH,n15,n16
+L520,inductor (5%),8.2 uH,n48,n49
+L521,inductor (5%),9.1 uH,n181,n239
+L522,inductor (5%),9.1 uH,n180,n238
+L523,inductor (5%),8.2 uH,n238,n239
+L524,inductor (5%),16 uH,n315,n316
+L525,inductor (5%),9.1 uH,n239,n316
+L526,inductor (5%),1.3 uH,n318,bus
+L527,inductor (5%),0.62 uH,n241,bus
+L528,inductor (5%),16 uH,n241,n318
+L529,inductor (5%),16 uH,n183,n241
+L530,inductor (5%),9.1 uH,n240,n317
+L531,inductor (5%),18 uH,n317,n318
+L532,inductor (5%),9.1 uH,n240,n241
+L533,inductor (5%),9.1 uH,n182,n240
+L534,inductor (5%),18 uH,n316,n317
+L535,inductor (5%),9.1 uH,n239,n240
+L536,inductor (5%),8.2 uH,n129,n130
+L537,inductor (5%),10 uH,n101,n130
+L538,inductor (5%),8.2 uH,n100,n101
+L539,inductor (5%),16 uH,n3,n4
+L540,inductor (5%),8.2 uH,n65,n66
+L541,inductor (5%),8.2 uH,n193,n194
+L542,inductor (5%),10 uH,n173,n194
+L543,inductor (5%),8.2 uH,n172,n173
+L544,inductor (5%),8.2 uH,n148,n149
+L545,inductor (5%),10 uH,n148,n176
+L546,inductor (5%),8.2 uH,n176,n177
+L547,inductor (5%),8.2 uH,n147,n148
+L548,inductor (5%),8.2 uH,n175,n176
+L549,inductor (5%),8.2 uH,n89,n90
+L550,inductor (5%),8.2 uH,n112,n113
+L551,inductor (5%),8.2 uH,n191,n192
+L552,inductor (5%),8.2 uH,n162,n163
+L553,inductor (5%),8.2 uH,n140,n141
+L554,inductor (5%),16 uH,n291,n292
+L555,inductor (5%),8.2 uH,n272,n273
+L556,inductor (5%),9.1 uH,n224,n262
+L557,inductor (5%),8.2 uH,n262,n263
+L558,inductor (5%),9.1 uH,n87,n116
+L559,inductor (5%),8.2 uH,n87,n88
+L560,inductor (5%),9.1 uH,n49,n87
+L561,inductor (5%),9.1 uH,n24,n62
+L562,inductor (5%),16 uH,n23,n24
+L563,inductor (5%),8.2 uH,n61,n62
+L564,inductor (5%),18 uH,n24,n25
+L565,inductor (5%),8.2 uH,n62,n63
+L566,inductor (5%),9.1 uH,n25,n63
+L567,inductor (5%),18 uH,n25,n26
+L568,inductor (5%),9.1 uH,n63,n64
+L569,inductor (5%),10 uH,n179,n237
+L570,inductor (5%),8.2 uH,n179,n180
+L571,inductor (5%),10 uH,n124,n179
+L572,inductor (5%),8.2 uH,n200,n201
+L573,inductor (5%),10 uH,n155,n201
+L574,inductor (5%),8.2 uH,n154,n155
+L575,inductor (5%),10 uH,n61,n108
+L576,inductor (5%),8.2 uH,n107,n108
+L577,inductor (5%),8.2 uH,n108,n109
+L578,inductor (5%),9.1 uH,n62,n109
+L579,inductor (5%),10 uH,n108,n155
+L580,inductor (5%),8.2 uH,n155,n156
+L581,inductor (5%),9.1 uH,n109,n156
+L582,inductor (5%),9.1 uH,n110,n111
+L583,inductor (5%),9.1 uH,n110,n157
+L584,inductor (5%),9.1 uH,n157,n158
+L585,inductor (5%),8.2 uH,n109,n110
+L586,inductor (5%),8.2 uH,n156,n157
+L587,inductor (5%),9.1 uH,n63,n110
+L588,inductor (5%),9.1 uH,n251,n311
+L589,inductor (5%),18 uH,n311,n312
+L590,inductor (5%),9.1 uH,n251,n252
+L591,inductor (5%),9.1 uH,n214,n258
+L592,inductor (5%),9.1 uH,n214,n215
+L593,inductor (5%),8.2 uH,n213,n214
+L594,inductor (5%),9.1 uH,n170,n214
+L595,inductor (5%),8.2 uH,n198,n199
+L596,inductor (5%),8.2 uH,n223,n224
+L597,inductor (5%),10 uH,n223,n261
+L598,inductor (5%),8.2 uH,n261,n262
+L599,inductor (5%),8.2 uH,n222,n223
+L600,inductor (5%),8.2 uH,n136,n137
+L601,inductor (5%),10 uH,n104,n137
+L602,inductor (5%),10 uH,n41,n68
+L603,inductor (5%),8.2 uH,n41,n42
+L604,inductor (5%),8.2 uH,n40,n41
+L605,inductor (5%),8.2 uH,n67,n68
+L606,inductor (5%),10 uH,n8,n41
+L607,inductor (5%),16 uH,n8,n9
+L608,inductor (5%),16 uH,n7,n8
+L609,inductor (5%),8.2 uH,n104,n105
+L610,inductor (5%),9.1 uH,n78,n105
+L611,inductor (5%),8.2 uH,n77,n78
+L612,inductor (5%),8.2 uH,n78,n79
+L613,inductor (5%),8.2 uH,n105,n106
+L614,inductor (5%),9.1 uH,n105,n138
+L615,inductor (5%),8.2 uH,n130,n131
+L616,inductor (5%),8.2 uH,n101,n102
+L617,inductor (5%),10 uH,n130,n145
+L618,inductor (5%),8.2 uH,n144,n145
+L619,inductor (5%),8.2 uH,n145,n146
+L620,inductor (5%),10 uH,n145,n173
+L621,inductor (5%),8.2 uH,n173,n174
+L622,inductor (5%),8.2 uH,n194,n195
+L623,inductor (5%),8.2 uH,n95,n96
+L624,inductor (5%),8.2 uH,n57,n58
+L625,inductor (5%),10 uH,n58,n83
+L626,inductor (5%),8.2 uH,n83,n84
+L627,inductor (5%),8.2 uH,n82,n83
+L628,inductor (5%),10 uH,n83,n101
+L629,inductor (5%),8.2 uH,n216,n217
+L630,inductor (5%),10 uH,n234,n270
+L631,inductor (5%),8.2 uH,n234,n235
+L632,inductor (5%),8.2 uH,n233,n234
+L633,inductor (5%),8.2 uH,n243,n244
+L634,inductor (5%),16 uH,n301,n302
+L635,inductor (5%),9.1 uH,n262,n302
+L636,inductor (5%),18 uH,n302,n303
+L637,inductor (5%),10 uH,n48,n86
+L638,inductor (5%),8.2 uH,n85,n86
+L639,inductor (5%),8.2 uH,n86,n87
+L640,inductor (5%),10 uH,n86,n115
+L641,inductor (5%),8.2 uH,n178,n179
+L642,inductor (5%),9.1 uH,n157,n203
+L643,inductor (5%),9.1 uH,n203,n204
+L644,inductor (5%),9.1 uH,n203,n251
+L645,inductor (5%),8.2 uH,n230,n231
+L646,inductor (5%),8.2 uH,n44,n45
+L647,inductor (5%),9.1 uH,n45,n78
+L648,inductor (5%),8.2 uH,n45,n46
+L649,inductor (5%),9.1 uH,n12,n45
+L650,inductor (5%),16 uH,n11,n12
+L651,inductor (5%),16 uH,n12,n13
+L652,inductor (5%),8.2 uH,n120,n121
+L653,inductor (5%),10 uH,n121,n148
+L654,inductor (5%),10 uH,n96,n121
+L655,inductor (5%),8.2 uH,n121,n122
+L656,inductor (5%),8.2 uH,n219,n220
+L657,inductor (5%),10 uH,n194,n220
+L658,inductor (5%),10 uH,n246,n275
+L659,inductor (5%),8.2 uH,n246,n247
+L660,inductor (5%),8.2 uH,n275,n276
+L661,inductor (5%),10 uH,n275,n289
+L662,inductor (5%),16 uH,n288,n289
+L663,inductor (5%),8.2 uH,n274,n275
+L664,inductor (5%),16 uH,n289,n290
+L665,inductor (5%),8.2 uH,n245,n246
+L666,inductor (5%),10 uH,n220,n246
+L667,inductor (5%),8.2 uH,n220,n221
+L668,inductor (5%),10 uH,n176,n209
+L669,inductor (5%),8.2 uH,n209,n210
+L670,inductor (5%),10 uH,n209,n234
+L671,inductor (5%),16 uH,n308,n309
+L672,inductor (5%),8.2 uH,n248,n249
+L673,inductor (5%),10 uH,n249,n309
+L674,inductor (5%),10 uH,n201,n249
+L675,inductor (5%),9.1 uH,n250,n310
+L676,inductor (5%),18 uH,n310,n311
+L677,inductor (5%),8.2 uH,n250,n251
+L678,inductor (5%),16 uH,n309,n310
+L679,inductor (5%),8.2 uH,n249,n250
+L680,inductor (5%),8.2 uH,n188,n189
+L681,inductor (5%),10 uH,n151,n188
+L682,inductor (5%),8.2 uH,n187,n188
+L683,inductor (5%),10 uH,n188,n223
+L684,inductor (5%),8.2 uH,n208,n209
+L685,inductor (5%),8.2 uH,n201,n202
+L686,inductor (5%),9.1 uH,n202,n250
+L687,inductor (5%),8.2 uH,n202,n203
+L688,inductor (5%),9.1 uH,n156,n202

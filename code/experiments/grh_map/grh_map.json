@@ -1,0 +1,4462 @@
+[
+ {
+  "arxiv": "2005.06862v3",
+  "title": "Average analytic rank of elliptic curves with prescribed torsion",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: average analytic rank over elliptic curves with prescribed torsion G is bounded (explicit bound 21+5d(G) for |G|>=5), under GRH for elliptic curve L-functions.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Under GRH for elliptic curve L-functions, the average analytic rank over EG is bounded."
+   },
+   {
+    "result": "Theorems 2 and 3 (4.7, 4.6): tail probability bounds and n-th moment bounds for analytic ranks of curves with torsion Z/2Z or Z/2Z x Z/2Z, assuming GRH for elliptic curve L-functions.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 2 (Theorem 4.7). Assume GRH for elliptic curve L-functions."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2020-05-14"
+ },
+ {
+  "arxiv": "2512.20066v2",
+  "title": "One-level density of zeros of $\u0393_1(q)$ $L$-functions",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: Katz-Sarnak one-level density for the Gamma_1(q) family of GL2 holomorphic newform L-functions with supp of Fourier transform in (-8/3,8/3); GRH assumed throughout (and Corollary 1.2: at least 62.5% non-vanishing).",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Under GRH, the nontrivial zeros of L(s, f ) all lie on the critical line"
+   },
+   {
+    "result": "Lemma 2.4: bound on prime sums twisted by Dirichlet characters, used to control error terms in the proof of Theorem 1.1, assuming GRH for L(s,chi) mod q.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume the Generalized Riemann Hypothesis (GRH) for L(s, \u03c7) with \u03c7 mod q."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2025-12-23"
+ },
+ {
+  "arxiv": "2611.02280v1",
+  "title": "Deterministic Polynomial-Time Primality Testing with a Single Binomial Congruence",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Corollary 6.1: deterministic primality test with complexity L^{6+o(1)} under GRH for the Dedekind zeta functions of the relevant cyclotomic and Kummer fields (main unconditional L^{32+o(1)} result uses Cureton-Thorner zero-free region instead).",
+    "codes": [
+     "KUMMER",
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "The RH hypothesis here concerns the Dedekind zeta functions of the varying cyclotomic and Kummer fields."
+   },
+   {
+    "result": "Corollary 6.1: for a fixed zero-free boundary Re s > theta for these Dedekind zeta functions, complexity L^{max{6,1/(1-theta)}+o(1)}; theta=5/6 or GRH gives L^6.",
+    "codes": [
+     "KUMMER",
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Under GRH for the stated fields, the auxiliary-prime search and local Jacobi-sum computations cost L2+o(1) , and the total cost is L6+o(1) ."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-11-01"
+ },
+ {
+  "arxiv": "1710.06834v1",
+  "title": "Low-lying zeros of quadratic Dirichlet $L$-functions: A transition in the Ratios Conjecture",
+  "status": "partly settled",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Thm 1.1 needs only GRH for quadratic Dirichlet L-functions (settled); Thms 1.3-1.4 also assume the Ratios Conjecture (still conditional).",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: asymptotic with lower-order terms for the 1-level density of the family of quadratic Dirichlet L-functions L(s,chi_8d), support of phi-hat in (-2,2), assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.1. Fix \u03b5 > 0. Assume GRH and suppose that \u03c3 = sup(supp \u03c6)"
+   },
+   {
+    "result": "Theorems 1.3 and 1.4: 1-level density for quadratic Dirichlet L-functions for general test functions, assuming GRH and the Ratios Conjecture (Conjecture 3.1).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Assume GRH and Conjecture 3.1 (the Ratios Conjecture for F \u2217 (X))."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2017-10-18"
+ },
+ {
+  "arxiv": "2608.02494v1",
+  "title": "Isogeny graphs of elliptic curves in characteristic zero",
+  "status": "unclear",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 11.1: classification of isogeny graphs of elliptic curves over the quadratic fields Q(sqrt d), d in D, conditional on GRH (inherited from Banwait-Najman-Padurariu's determination of IsogDeg).",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "The following theorem determines, conditional on GRH, all isogeny graphs over Q( d) for d \u2208 D."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-08-03"
+ },
+ {
+  "arxiv": "2511.13659v1",
+  "title": "Average hardness of SIVP for module lattices of fixed rank",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: worst-case to average-case reduction for gamma-SIVP on module lattices of fixed rank over number field K, assuming ERH for the L-function of every Hecke character of K of trivial modulus.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "AUTOMORPHIC"
+    ],
+    "quote": "Assume ERH for the L-function of every Hecke character of K of trivial modulus."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2025-11-17"
+ },
+ {
+  "arxiv": "1503.06634v2",
+  "title": "Bounded gaps between prime polynomials with a given primitive root",
+  "status": "none",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Main theorem is unconditional over function fields; GRH appears only in cited work (Hooley, Pollack).",
+  "hypotheses": [
+   "KUMMER"
+  ],
+  "results": [],
+  "batch": "pilot",
+  "published": "2015-03-23"
+ },
+ {
+  "arxiv": "2604.21601v2",
+  "title": "The Smallest Invariant Factor of Elliptic Curves, and Coincidences",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": "conditional result is Cojocaru's cited theorem, not this paper's own",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Cojocaru's Theorem 1.1 (background, used for the paper's results): under GRH the density of primes p with smallest invariant factor of E(F_p) equal to j is C_{E,j}; positivity of C_{E,j} is sufficient for infinitely many such p on GRH.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Under the generalised Riemann hypothesis (GRH) for the Dedekind zeta functions of the division fields Q(E[n]) of E,"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-04-23"
+ },
+ {
+  "arxiv": "2211.15614v1",
+  "title": "Unified treatment of Artin-type problems II",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 8 and following results: conditionally under GRH, preimages of the index map (indices of finitely generated subgroups mod p) admit a density, with limit formulas and Artin-type constant.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Our results are again conditional under GRH, and we work in the same generality, namely we consider groups W1 , . . . , Wn"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2022-11-28"
+ },
+ {
+  "arxiv": "2605.09251v1",
+  "title": "On the coefficients of the Taylor expansion of $L$-functions of elliptic curves",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: for any elliptic curve E/Q, Taylor coefficients c_m^{(d)} of L(E^(d),s) at the central point are nonzero for r_d<=m<=h when |d| is large, assuming RH for L(E^(d),s).",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Assuming the Riemann Hypothesis for L(E (d) , s), for any positive integer h,"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-05-10"
+ },
+ {
+  "arxiv": "2006.05417v2",
+  "title": "On the distribution of the order and index for the reductions of algebraic numbers",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: asymptotic count of primes p of K with ord_p(alpha_i) = a_i mod d_i and Frobenius in C for finite Galois F/K.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "by which we mean the extended Riemann hypothesis for the Dedekind zeta function of a number field, which allows us to use the effective Chebotarev density theorem"
+   },
+   {
+    "result": "Theorems 3 and 4: asymptotics for primes of K with prescribed index ind_p(alpha_i) = t_i (or in sets S_i) and Frobenius in C (multidimensional Artin primitive root over number fields).",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Assuming (GRH), and supposing that x \u2a7e t3i for all i, we have"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2020-06-09"
+ },
+ {
+  "arxiv": "2504.18732v1",
+  "title": "Almost Prime Orders of Elliptic Curves Over Prime Power Fields",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.7: for non-CM E/Q (c_E != 0), many primes p have |E(F_{p^l})|/|E(F_p)| with boundedly many prime factors, via linear sieve.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH for all division fields Q(E[n])."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2025-04-25"
+ },
+ {
+  "arxiv": "2608.23500v4",
+  "title": "Logarithmic Chowla Correlations Across All Shift Scales",
+  "status": "settled",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.3: under GRH, uniform bound for log-weighted Chowla two-point correlation of Liouville function for all shifts h with no exceptional set.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.3 (GRH scale profile). Assume GRH for all primitive Dirichlet L-functions."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-08-24"
+ },
+ {
+  "arxiv": "1905.10362v2",
+  "title": "Lower Order Terms for the One-Level Density of a Symplectic Family of Hecke L-Functions",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Corollary 1.3: under GRH at least 3/4 of L-functions in the symplectic Hecke-character family F(K) do not vanish at s=1/2.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "as a corollary, we deduce that, under GRH, at least 75% of these L-functions do not vanish at the central point."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2019-05-23"
+ },
+ {
+  "arxiv": "1304.6937v2",
+  "title": "Detecting squarefree numbers",
+  "status": "settled",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Proposition 2.3: algorithm that outputs a nontrivial square factor of N or proves N squarefree, in time exp((log N)^(theta*+o(1))).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume GRH for quadratic Dirichlet L-functions."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2013-04-25"
+ },
+ {
+  "arxiv": "2610.24958v1",
+  "title": "Large values of derivatives of quadratic Dirichlet $L$-functions",
+  "status": "settled",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1-6: lower bounds for large values of derivatives of L(s, chi_d) for quadratic characters over fundamental discriminants, on 1/2<=sigma<=1.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assuming GRH, we prove lower bounds in terms of GCD sums and finite Euler products."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-10-18"
+ },
+ {
+  "arxiv": "0708.1562v1",
+  "title": "Products in Residue Classes",
+  "status": "none",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "batch": "pilot",
+  "published": "2007-08-11"
+ },
+ {
+  "arxiv": "1508.05182v1",
+  "title": "Resolving Grosswald's conjecture on GRH",
+  "status": "unclear",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: under GRH, g(p) < sqrt(p)-2 for all primes p>409, and least prime primitive root < sqrt(p)-2 for p>2791 (Grosswald's conjecture).",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "contingent on the Generalized Riemann Hypothesis (GRH) we prove (1) for the remaining values of p."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2015-08-21"
+ },
+ {
+  "arxiv": "2505.05601v2",
+  "title": "Counting primes with a given primitive root, uniformly",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: Pi(x;g) ~ A(g)pi(x) uniformly whenever log x / log log 2|g| -> infinity (uniform Artin-Hooley).",
+    "codes": [
+     "KUMMER",
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Here and below, GRH means the Riemann Hypothesis for all Dedekind zeta functions of number fields."
+   },
+   {
+    "result": "Under GRH the least prime p_g with g as primitive root satisfies p_g = O(log^19(2|g|)) uniformly for non-square g != -1.",
+    "codes": [
+     "KUMMER",
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Under GRH, we also show that the least prime pg possessing g as a primitive root satisfies the upper bound pg = O(log19 (2|g|)) uniformly for all non-square g = \u0338 \u22121."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2025-05-08"
+ },
+ {
+  "arxiv": "1206.5929v1",
+  "title": "The average exponent of elliptic curves modulo $p$",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1(a): under GRH, average exponent of E mod p equals (1/2)C_E x + O(x^(5/6)(log x)^(4/3)); part (b) for CM curves is unconditional.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assuming GRH for the Dedekind zeta function \u03b6Lk for all positive integers k, we have"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2012-06-26"
+ },
+ {
+  "arxiv": "2001.03077v1",
+  "title": "Pointwise Bound for $\\ell$-torsion in Class Groups: Elementary Abelian Extensions",
+  "status": "none",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "batch": "pilot",
+  "published": "2020-01-09"
+ },
+ {
+  "arxiv": "2407.05534v2",
+  "title": "Enumerating places of $\\mathbf P^1$ up to automorphisms of $\\mathbf P^1$ in quasilinear time",
+  "status": "unclear",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Deterministic (rather than probabilistic) quasilinear-time enumeration of degree-n places of P^1 up to PGL2 is conditional on ERH (Corollary 1.2).",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Under the extended Riemann hypothesis, we can deterministically factor polynomials in Fq [x] of bounded degree in time polynomial in log q"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2024-07-08"
+ },
+ {
+  "arxiv": "1606.06103v2",
+  "title": "On $\\ell$-torsion in class groups of number fields",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": "conditional result is Ellenberg-Venkatesh's cited theorem, not this paper's own",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Cited Theorem B (Ellenberg-Venkatesh): under GRH, |Cl_K[l]| << D_K^{1/2 - 1/(2l(d-1)) + eps}; paper's own results are unconditional.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Upon assuming GRH, an application of the effective Chebotarev theorem of Lagarias and Odlyzko [LO75]"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2016-06-20"
+ },
+ {
+  "arxiv": "1208.4069v2",
+  "title": "Moments of L'(1/2) in the Family of Quadratic Twists",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1-3 and Corollaries: asymptotics for moments of L'(1/2, f x chi_8d) over quadratic twists of GL(2) forms, assuming GRH.",
+    "codes": [
+     "RH",
+     "AUTOMORPHIC"
+    ],
+    "quote": "we assume the generalized Riemann hypothesis (GRH) for the zeta function, the family of quadratic twists of f and g and the symmetric square of f and g."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2012-08-20"
+ },
+ {
+  "arxiv": "2510.27573v1",
+  "title": "S\u00e1rk\u00f6zy's theorem in $\\mathbf{F}_2[x]$",
+  "status": "none",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "batch": "pilot",
+  "published": "2025-10-31"
+ },
+ {
+  "arxiv": "1812.06884v1",
+  "title": "On the distribution of $\\text{Cl}(K)[l^\\infty]$ for degree $l$ cyclic fields",
+  "status": "conditional",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH is used for Chebotarev in Kummer fields Q(zeta_l, p^(1/l)), which are non-abelian. Extractor A wrongly marked it settled.",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_ABELIAN",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1.1, 1.2: distribution of (1-zeta_l)-class group part of cyclic degree-l fields (Gerth conjecture) assuming GRH.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "The Chebotarev density theorem yields conditional on GRH [14]"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2018-12-17"
+ },
+ {
+  "arxiv": "2106.09813v1",
+  "title": "Orders of algebraic numbers in finite fields",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorems 3.1-3.7: orders of reductions of algebraic numbers in finite fields are almost maximal, assuming GRH (Hooley-style Artin primitive root arguments).",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "The GRH-conditional Chebotarev density theorem states that for any Galois extension K/Q and conjugacy class C \u2282 Gal(K/Q) one has"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2021-06-17"
+ },
+ {
+  "arxiv": "2104.10055v2",
+  "title": "Divisors of Fourier coefficients of two newforms",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1, Cor 1.2, 1.4, Thm 1.5: primes p with few prime divisors of a1(p)-a2(p) for two non-CM newforms, under GRH.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "By GRH, we mean the Generalized Riemann Hypothesis; i.e., Riemann Hypothesis for all Artin L-functions."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2021-04-20"
+ },
+ {
+  "arxiv": "2610.10177v1",
+  "title": "Improved average and almost-all bounds for $G(n)$",
+  "status": "none",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "batch": "pilot",
+  "published": "2026-10-07"
+ },
+ {
+  "arxiv": "2406.01533v1",
+  "title": "Coprime-Universal Quadratic Forms",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.9: GRH implies coprime-universality of ternary forms Q5a, Q5b, Q23, Q29, Q31 (Conjecture 1.2).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "AUTOMORPHIC"
+    ],
+    "quote": "we need GRH for specific quadratic Dirichlet L-functions and modular L-functions of weight two."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2024-06-03"
+ },
+ {
+  "arxiv": "1709.10137v1",
+  "title": "Bounds for the $\\ell$-torsion in class groups",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.7: assuming GRH and a lower bound on counts of degree-d fields containing F, for 100% of such fields the l-torsion of the class group is bounded by D_K^(1/2-m/(l(m+d))+eps).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH, and additionally that there are \u226bF,d X number fields K of degree d with DK \u2264 X, and containing F ."
+   },
+   {
+    "result": "Conditional on GRH and a weak conjecture on distribution of number fields, the unconditional class-group l-torsion bounds extend to arbitrary degree d.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Conditional on GRH and on a weak conjecture on the distribution of number fields our bounds also hold for arbitrary degrees d."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2017-09-28"
+ },
+ {
+  "arxiv": "1805.10709v2",
+  "title": "Ranks, $2$-Selmer groups, and Tamagawa numbers of elliptic curves with $\\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/8\\mathbb{Z}$-torsion",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Ranks of 186,719 of the 202,461 curves in the Z/2 x Z/8 torsion family computed conditional on GRH and BSD (analytic rank bounds via L-function error term).",
+    "codes": [
+     "AUTOMORPHIC",
+     "OTHER"
+    ],
+    "quote": "GRH provides the conjecturally best bound for the error term of the L-function attached to an elliptic curve, which improves the efficiency of the analytic rank computation."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2018-05-27"
+ },
+ {
+  "arxiv": "2306.15973v3",
+  "title": "Artin's Primitive Root Conjecture in Number Fields and For Matrices",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.4: under GRH, for primes p in a conjugacy-class set P_C(X) of a Galois extension K/Q (possibly non-abelian), alpha has almost maximal order mod p.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Then GRH implies the following: If NQ/K (\u03b1) 6= 1 then almost all primes p \u2208 PC (X) are such that \u03b1 is of almost maximal order in (OK /pOK )\u00d7 ."
+   },
+   {
+    "result": "Corollary 1.6: for multiquadratic K and alpha with norm not +-1, under GRH alpha has almost maximal order mod p for almost all p.",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Then assuming GRH, for almost all primes p \u2264 X, ordp (\u03b1) is of almost maximal order in (OK /pOK )\u00d7 ."
+   },
+   {
+    "result": "Theorem 4.1: analogue of Theorem 1.4 for matrices A in GL_n(Q), order of A mod p, conditional on GRH.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Theorem 2.1 (GRH conditional Chebotarev\u2019s density theorem). Let L/K be a Galois extension with Gal (L/K) = G, and let C \u2282 G be some conjugacy"
+   }
+  ],
+  "batch": "pilot",
+  "published": "2023-06-28"
+ },
+ {
+  "arxiv": "1301.3158v2",
+  "title": "Notes on Low discriminants and the generalized Newman conjecture",
+  "status": "partly settled",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Lambda <= 0 needs only GRH for quadratic Dirichlet L-functions (settled); the GRH+ results also assume L(1/2,chi) != 0 (still conditional).",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "On GRH+ (GRH for quadratic Dirichlet L-functions plus L(1/2,chi) nonzero), for D large Z(0,chi) is a positive local maximum; under GRH the generalized de Bruijn-Newman constant is <= 0.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "We will assume the Generalized Riemann Hypothesis that the nontrivial zeros of L(s, \u03c7) are on the critical line."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2013-01-14"
+ },
+ {
+  "arxiv": "2502.11987v2",
+  "title": "On the average least negative Hecke eigenvalue",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: assuming GRH for every symmetric power L(s, Sym^m f), the average of the least negative prime Hecke eigenvalue p_f over newforms equals sum p_i/2^i.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "The GRH condition is on each symmetric power L-function, L(s, Symm f )."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2025-02-17"
+ },
+ {
+  "arxiv": "2601.21901v2",
+  "title": "A generalisation of the Euclid-Mullin sequences",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "GRH_DIRICHLET",
+   "KUMMER",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.4: for m in {1,2}, under ERH (or f not of a special form) GEM2(f;1,m) omits infinitely many primes.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "KUMMER"
+    ],
+    "quote": "Recall that the Extended Riemann Hypothesis (ERH) is the statement that for any number field L, the Dedekind zeta function \u03b6L (s) does not vanish for \u211c(s) > 21 ."
+   },
+   {
+    "result": "Theorem 1.6: assuming ERH, GEM2(Phi_m(cx);1,m) omits infinitely many primes p = 1 mod m.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Then, assuming ERH, GEM2 (\u03a6m (cx); 1, m) omits infinitely many primes p \u2261 1 (mod m)."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2026-01-29"
+ },
+ {
+  "arxiv": "2509.01602v1",
+  "title": "Joint equidistribution of newforms",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: under GRH, joint equidistribution of newforms on Hecke correspondence for prime levels q, rate (log q)^(-1/4+eps).",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "We prove this conjecture with an effective rate of equidistribution, assuming GRH."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2025-09-01"
+ },
+ {
+  "arxiv": "2304.12075v3",
+  "title": "Chebotar\u00ebv's nonvanishing minors for eigenvectors of random matrices and graphs",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Corollaries 3 and 4: under ERH, with high probability all minors of eigenvector matrix of a random integer matrix are nonzero (and no eigenvector of an Erdos-Renyi graph has a zero entry).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Corollary 3. Assume the extended Riemann hypothesis. For a random matrix M, with mi,j \u223c \u00b5, with high probability all minors of the eigenvector matrix U of M are nonzero."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2023-04-24"
+ },
+ {
+  "arxiv": "2008.01223v2",
+  "title": "The characteristic polynomial of a random matrix",
+  "status": "conditional",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.3: assuming ERH, the characteristic polynomial of a random matrix is irreducible with Galois group >= A_n with high probability.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "The extended Riemann hypothesis asserts that the Riemann hypothesis holds for all number fields K."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2020-08-03"
+ },
+ {
+  "arxiv": "2404.08380v2",
+  "title": "Fourier optimization, the least quadratic non-residue, and the least prime in an arithmetic progression",
+  "status": "partly settled",
+  "decision": "accepted (both extractors agree, quotes verified); status revised after cross-model check (out_crossmodel/RESULTS.md)",
+  "audit_note": "Cross-model check 2026-11-27: Thms 1-3 and 6 need only Dirichlet GRH (settled); appendix Corollary 15 also assumes Conjecture 14, an S(t,chi) bound (still conditional).",
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1-3 and 6: under GRH for Dirichlet L-functions, asymptotic bounds on the least quadratic non-residue and least prime in an arithmetic progression, via Fourier optimization.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "We are interested in establishing the strongest possible asymptotic bounds under the assumption of the Generalized Riemann Hypothesis (GRH) for Dirichlet L-functions."
+   }
+  ],
+  "batch": "pilot",
+  "published": "2024-04-12"
+ },
+ {
+  "arxiv": "0709.2704v1",
+  "title": "On RSA Moduli with Almost Half of the Bits Prescribed",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2007-09-17"
+ },
+ {
+  "arxiv": "0803.0471v1",
+  "title": "Using the smoothness of p-1 for computing roots modulo p",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2008-03-04"
+ },
+ {
+  "arxiv": "0904.1608v1",
+  "title": "CM liftings of Supersingular Elliptic Curves",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1.1-1.4: effectively computable good bound D_p for CM liftings to supersingular curves, and explicit sets E_p for p=11,17,19, hold assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "AUTOMORPHIC"
+    ],
+    "quote": "conditional upon the Generalized Riemann Hypothesis for Dirichlet L-functions and also the Generalized Riemann Hypothesis for the L-series of weight 2 primitive newforms"
+   }
+  ],
+  "published": "2009-04-09"
+ },
+ {
+  "arxiv": "0908.0093v2",
+  "title": "Chebyshev's bias for products of two primes",
+  "status": "partly settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH part (ERH_q for Dirichlet L-functions) is covered; the bias still assumes the Grand Simplicity Hypothesis, and Thm 2 assumes simple zeros and L(1/2,chi)!=0.",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1 and 2: distribution/bias of pi_2(x;q,a) - pi_2(x;q,b) for products of two primes, assuming ERH_q and the Grand Simplicity Hypothesis (Hudson's conjecture).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Assuming ERHq and GSHq , \u03b42 (q; a, b) exists."
+   }
+  ],
+  "published": "2009-08-03"
+ },
+ {
+  "arxiv": "1005.2998v1",
+  "title": "Remarks on the Fourier coefficients of modular forms",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.3.1/2.2.2: infinitely many primes p with omega(N_p(f)) <= [5k+1+sqrt(log k)] (and Omega bound) for non-CM newform f; Cor for Ramanujan tau; Thm 2.3.1 upper bound.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH and Artin\u2019s Holomorphy Conjecture for Artin Lfunctions and suppose that f is a newform satisfying hypothesis 2.1."
+   },
+   {
+    "result": "Thm 6.1.1: weaker bound on omega(N_p(f)) assuming GRH for Artin L-functions only (no Artin holomorphy).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 6.1.1. Assume GRH for Artin L-functions and suppose that f is a newform satisfying hypothesis 2.1."
+   },
+   {
+    "result": "Thm 7.1.1: Erdos-Kac type normal order log log p for omega(N_p(f)) under GRH.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Let f be a newform satisfying hypothesis of 2.1. Assume GRH."
+   }
+  ],
+  "published": "2010-05-17"
+ },
+ {
+  "arxiv": "1010.5442v2",
+  "title": "The number of solutions of lambda(x)=n",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": "Carmichael lambda: every value is taken at least twice (Conjecture 1 of the paper) follows from Dirichlet ERH.",
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 2: ERH implies Conjecture 2 (and hence Conjecture 1: every n has m != n with lambda(m)=lambda(n)); uses ERH to get least prime in progressions with L=2+eps.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "we prove that Conjecture 1 follows from the Extended Riemann Hypothesis (ERH) for Dirichlet L-functions"
+   }
+  ],
+  "published": "2010-10-26"
+ },
+ {
+  "arxiv": "1102.4557v1",
+  "title": "Arithmetic of Division Fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Uses Odlyzko-type GRH discriminant bounds for general number fields.",
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Thm 6.3 and Prop 6.2, 7.3: classification of irreducible semistable mod 2 representations / maximal controlled extensions for N <= 79, 97 under GRH (via Odlyzko discriminant bounds).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 6.3 (GRH). Let V be semistable and irreducible over F2 ."
+   }
+  ],
+  "published": "2011-02-22"
+ },
+ {
+  "arxiv": "1103.2207v4",
+  "title": "On GCD(\u03a6_N(a^n),\u03a6_N(b^n))",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 2.1/2.2: log gcd(Phi_N(a^n),Phi_N(b^n)) > exp(c log n / loglog n) for infinitely many n, contingent on GRH.",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "By the effective Chebotarev density theorem cited above, under GRH for the Dedekind zeta function of Fd"
+   }
+  ],
+  "published": "2011-03-11"
+ },
+ {
+  "arxiv": "1204.1823v1",
+  "title": "On monotonicity of certain weighted summatory functions associated with L-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET",
+   "OTHER",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Thm 2.1: nonnegativity of weighted summatory function h_omega for large x is equivalent to RH for zeta (RH implies sign condition).",
+    "codes": [
+     "RH"
+    ],
+    "quote": "Assume that the RH is valid for \u03b6(s). Then there exists x\u03c9 \u2a7e 1 for every 0 < \u03c9 < 1/2 such that h\u03c9 is nonnegative on (x\u03c9 , \u221e)."
+   },
+   {
+    "result": "Thm 2.2: sign condition on h_{chi,omega} follows from, and is equivalent to, GRH for a Dirichlet L-function L(s,chi).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume that the GRH is valid for L(s, \u03c7). Then there exists x\u03c9 \u2a7e 1 for every 0 < \u03c9 < 1/2 such that h\u03c7,\u03c9 does not change sign on (x\u03c9 , \u221e)."
+   },
+   {
+    "result": "Thm 2.3/2.4 and Lemmas 5.2-5.3: sign/monotonicity results for weighted summatory functions of general (Selberg-class) L-functions L(f,s), assuming GRH (and Ramanujan-Petersson conjecture in case 2-b).",
+    "codes": [
+     "AUTOMORPHIC",
+     "OTHER"
+    ],
+    "quote": "Let L(f, s) be a self-dual L-function. Assume that the GRH is valid for L(f, s). Then the function"
+   }
+  ],
+  "published": "2012-04-09"
+ },
+ {
+  "arxiv": "1205.5653v1",
+  "title": "Deterministic Polynomial Factoring and Association Schemes",
+  "status": "partly settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified); status revised after cross-model check (out_crossmodel/RESULTS.md)",
+  "audit_note": "Cross-model check 2026-11-27: the poly(log q, n^{log log n}) results need only GRH (settled); the polynomial-time half of Cor 1.2 also assumes Linnik's constant L = 2 (still conditional).",
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1/Cor 1.2/Thm 3.4: deterministic factoring of prime-degree polynomials over F_q in poly(log q, n^{r+log l}) time, assuming GRH; infinite family of degrees n^{loglog n}.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "The generalized Riemann hypothesis asserts that, for every Dirichlet character \u03c7, the zeros of L(\u03c7, s) in the critical strip 0 < Re s < 1 all lie on the critical line"
+   }
+  ],
+  "published": "2012-05-25"
+ },
+ {
+  "arxiv": "1208.5962v4",
+  "title": "Low-lying zeros of quadratic Dirichlet L-functions, hyper-elliptic curves and Random Matrix Theory",
+  "status": "settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH only for quadratic Dirichlet L-functions; the function-field input is Weil's RH for curves, a theorem.",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1: for n-level density of zeros of quadratic Dirichlet L-functions, with test function Fourier support in sum|u_j|<2, density equals the USp random matrix factor.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Theorem 1.1. Assume GRH. For test functions whose Fourier transform"
+   }
+  ],
+  "published": "2012-08-29"
+ },
+ {
+  "arxiv": "1301.5663v2",
+  "title": "The distribution of the variance of primes in arithmetic progressions",
+  "status": "partly settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified); status revised after cross-model check (out_crossmodel/RESULTS.md)",
+  "audit_note": "Cross-model check 2026-11-27: Thms 1.2 and 1.4 need only Dirichlet GRH (settled); Prop 1.8 also assumes LI (still conditional).",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.2 and 1.4: mean/variance and large deviations of random variable H_q modelling Hooley's variance V(x;q), assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.2. Assuming GRH, the random variable Hq defined in (13) satisfies"
+   },
+   {
+    "result": "Prop 1.8: limiting logarithmic distribution of phi(q)V(x;q)/x equals that of H_q assuming GRH and linear independence of zeros of Dirichlet L-functions.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Proposition 1.8. Assume GRH and LI. Then as x \u2192 \u221e, the limiting logarithmic distribution of \u03c6(q)V (x; q)/x coincides with that of the random variable Hq ."
+   }
+  ],
+  "published": "2013-01-23"
+ },
+ {
+  "arxiv": "1302.1477v1",
+  "title": "Arithmetic of abelian varieties with constrained torsion",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm 5.1: finiteness of the set A(K,g) of abelian varieties with constrained l-power torsion for any number field K and dimension g, under GRH for Dedekind zeta of fields L*K~ (L in Q(mu_l), K~ Galois closure of K).",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "assume the Generalized Riemann Hypothesis holds for the Dedekind zeta functions of number fields of the form"
+   },
+   {
+    "result": "Thm 5.2/5.3: uniform finiteness (Conjecture 2) for odd degree n, under GRH for all Dedekind zeta functions of number fields.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "assume the Generalized Riemann Hypothesis for all Dedekind zeta functions of number fields"
+   }
+  ],
+  "published": "2013-02-06"
+ },
+ {
+  "arxiv": "1304.0188v3",
+  "title": "Evasive Properties of Sparse Graphs and Some Linear Equations in Primes",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2013-03-31"
+ },
+ {
+  "arxiv": "1305.0035v1",
+  "title": "Computing the residue of the Dedekind zeta function",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm 1: explicit bound on |log kappa_K - f_K(X)| for the residue of the Dedekind zeta function of a number field K, assuming GRH for zeta_K and zeta_Q.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Assume GRH, i.e. that \u03b6K (s) 6= 0 and \u03b6Q (s) 6= 0 whenever Re(s) > 12 ."
+   }
+  ],
+  "published": "2013-04-30"
+ },
+ {
+  "arxiv": "1309.4030v2",
+  "title": "Perfect powers expressible as sums of two fifth or seventh powers",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 3: assuming GRH, x^5+y^5=z^l (l=11,13) and x^7+y^7=z^11 have no non-trivial primitive integer solutions.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 3. Assume GRH. If l \u2208 {11, 13}, then (1.2) has no non-trivial primitive integer solutions. If l = 11, then (1.3) has no non-trivial primitive integer solutions."
+   },
+   {
+    "result": "Conditional rank bounds (2-Selmer) for Jacobians of Chabauty curves over number fields, via class/unit group computations under GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Many of our computations depend on class group and unit group computations, which become significantly faster under assumption of the generalized Riemann hypothesis for Dedekind zeta functions"
+   }
+  ],
+  "published": "2013-09-16"
+ },
+ {
+  "arxiv": "1312.4463v4",
+  "title": "Explicit versions of the prime ideal theorem for Dedekind zeta functions under GRH",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1 / Corollaries 1.2-1.4: explicit bound for |psi_K(x)-x| in terms of degree and discriminant, for any number field K, under GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Under the Generalized Riemann Hypothesis we prove an explicit upper bound for |\u03c8K (x)\u2212x| in terms of the degree and the discriminant of K."
+   }
+  ],
+  "published": "2013-12-16"
+ },
+ {
+  "arxiv": "1312.4465v5",
+  "title": "Explicit smoothed prime ideals theorems under GRH",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: explicit bounds for smoothed Chebyshev functions psi^(1)_K, psi^(2)_K for general number field K, with consequences for residue of zeta_K and small-norm degree-one primes.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 1.1. (GRH) For every x \u2265 3, when K 6= Q we have"
+   },
+   {
+    "result": "Corollaries 2.1-2.3: explicit bound on the least degree-one prime ideals, and on primes congruent to 1 mod q (via cyclotomic field).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Corollary 2.3. (GRH) For every q \u2265 5 there are at least two primes which are congruent to 1 modulo q and \u2264 1.2(\u03d5(q) log q)2 ."
+   }
+  ],
+  "published": "2013-12-16"
+ },
+ {
+  "arxiv": "1404.1813v3",
+  "title": "l-Class groups of cyclic extensions of prime degree l",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2014-04-07"
+ },
+ {
+  "arxiv": "1406.7078v1",
+  "title": "Close to Uniform Prime Number Generation With Fewer Random Bits",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorems 3.3.x/3.4.x: under ERH, prime generation algorithms (a + t*q) have output statistically close to uniform with few random bits.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Extended Riemann Hypothesis (i.e. the Riemann Hypothesis for L-functions of Dirichlet characters)"
+   },
+   {
+    "result": "Theorem 3.4.1/3.4.2: under ERH, Algorithm 2 terminates almost surely with close-to-uniform output.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 3.4.1. Assume ERH holds. Then the output distribution of Algorithm 2 is statistically close to uniform"
+   }
+  ],
+  "published": "2014-06-27"
+ },
+ {
+  "arxiv": "1407.1375v3",
+  "title": "Zeros of Dedekind zeta functions under GRH",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1, Corollary 1.2: explicit upper bound for number of zeros of zeta_K in windows [T-a,T+a] and multiplicity of zeros, under GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Assuming GRH, we prove an explicit upper bound for the number of zeros of a Dedekind zeta function having imaginary part in [T \u2212a, T +a]."
+   }
+  ],
+  "published": "2014-07-05"
+ },
+ {
+  "arxiv": "1407.7186v1",
+  "title": "Bounded gaps between primes with a given primitive root, II",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: assuming GRH, for elliptic curve E/Q with irrational 2-torsion point, bounded-length strings of m consecutive primes with E(F_p) cyclic (proof via effective Chebotarev for division fields Q(E[l]), GL2 Galois groups).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Proposition 4.2 (Effective Chebotarev theorem, on GRH). Let K be a finite Galois extension of Q, and let C be a conjugacy class of Gal(K/Q)."
+   }
+  ],
+  "published": "2014-07-27"
+ },
+ {
+  "arxiv": "1409.6827v1",
+  "title": "The $T_{4}$ and $G_{4}$ constructions of Costas arrays",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Paper says only ERH; the density result is Artin-type, which needs GRH for Kummer fields (inferred).",
+  "hypotheses": [
+   "KUMMER",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1 and 2: under ERH, T4 and G4 Costas array constructions occur for a positive density of primes (Fibonacci primitive roots, Artin-type density via Lenstra).",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "We show, in Theorems 1 and 2, that under the Extended Riemann Hypothesis (ERH) there are infinitely many primes such that T4 and G4 can apply."
+   }
+  ],
+  "published": "2014-09-24"
+ },
+ {
+  "arxiv": "1412.2990v1",
+  "title": "Uniform distribution of zeroes of $L$-functions of modular forms",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Under GRH, zeros of L-functions of modular forms of level N, weight k become uniformly distributed on the critical line as N+k to infinity.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "The Generalized Riemann Hypothesis (GRH) for L-function of modular forms states that all the non-trivial zeroes of these L-functions lie on the critical line Re s = 21 ."
+   }
+  ],
+  "published": "2014-12-09"
+ },
+ {
+  "arxiv": "1412.7373v1",
+  "title": "On primitive elements in finite fields of low characteristic",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2014-12-20"
+ },
+ {
+  "arxiv": "1502.07953v1",
+  "title": "Unconditional Class Group Tabulation of Imaginary Quadratic Fields to $|\u0394| < 2^{40}$",
+  "status": "none",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Main results unconditional; ERH appears only for comparison implementations and background.",
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [],
+  "published": "2015-02-27"
+ },
+ {
+  "arxiv": "1508.07682v1",
+  "title": "Bounds for the Lang-Trotter conjectures",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: assuming GRH, Lang-Trotter upper bounds P_{E,a}(x) << x^{4/5}/(log x)^{3/5} and P_{E,0}(x) << x^{3/4}/(log x)^{1/2} for non-CM E/Q.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.2. Let E be a non-CM elliptic curve defined over Q and let a be an integer. Assuming GRH, we have"
+   },
+   {
+    "result": "Theorem 1.3(i): assuming GRH, bound for P_{E,k}(x) with Frobenius field a fixed imaginary quadratic field k.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "(i) Assume GRH. Then PE,k (x) \u226aE x4/5 + x1/2 (log x)3 ,"
+   },
+   {
+    "result": "Theorems 2.1(i), 2.2, 2.3: smoothed/effective Chebotarev for Galois L/K assuming Artin holomorphy conjecture and GRH for L.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume that AHC holds for the extension L/K and that GRH holds for L."
+   }
+  ],
+  "published": "2015-08-31"
+ },
+ {
+  "arxiv": "1602.03515v3",
+  "title": "Explicit versions of the prime ideal theorem for Dedekind zeta functions under GRH, II",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: explicit bound for |psi_K(x)-x| with optimal asymptotic behaviour for x large, under GRH, any number field K.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 1.1. Assume GRH. Let x \u2265 3,"
+   }
+  ],
+  "published": "2016-02-10"
+ },
+ {
+  "arxiv": "1606.04119v1",
+  "title": "Quantum Unique Ergodicity for half-integral weight forms",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: assuming GRH, QUE for holomorphic half-integral weight Hecke cusp forms in Kohnen plus space; consequence: equidistribution of zeros.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Our first main result establishes QUE for holomorphic half-integral weight Hecke cusp forms lying in Kohnen\u2019s plus space, assuming GRH."
+   },
+   {
+    "result": "Theorem 2: assuming GRH, QUE for half-integral weight Hecke-Maass cusp forms in Kohnen plus space, no escape of mass.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "In our next theorem we establish, conditionally on GRH, QUE for half-integral weight Hecke"
+   }
+  ],
+  "published": "2016-06-13"
+ },
+ {
+  "arxiv": "1609.06563v1",
+  "title": "Quadratic forms representing all integers coprime to 3",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2016-09-21"
+ },
+ {
+  "arxiv": "1610.00226v2",
+  "title": "The Distribution of p-Torsion in Degree p Cyclic Fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.5 / Thm 1.6: moments and distribution of p-torsion in the first Gerth filtration step for degree p cyclic fields, unconditional for p=3, under GRH for p>3.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.5. Assume GRH for Artin L-functions. The density of degree p cyclic fields with rkp (\u03d5 (ker \u03d52 )) = s is"
+   }
+  ],
+  "published": "2016-10-02"
+ },
+ {
+  "arxiv": "1611.00575v1",
+  "title": "On the Number of Periodic Points of Quadratic Dynamical Systems Modulo a Prime",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2016-11-02"
+ },
+ {
+  "arxiv": "1703.05058v3",
+  "title": "The generalized Fermat equation with exponents 2, 3, n",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.4 / Thm 7.1: the only primitive solutions of x^2+y^3=z^11 are the trivial and Catalan ones, assuming GRH (used only to certify class group computations of five degree 36 fields).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 7.1. Assume the Generalized Riemann Hypothesis. Then the only primitive integral solutions of the equation x2 + y 3 = z 11 are the trivial solutions"
+   }
+  ],
+  "published": "2017-03-15"
+ },
+ {
+  "arxiv": "1705.10401v1",
+  "title": "Pursuing polynomial bounds on torsion",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.6: #E(F)[tors] <= C d^(5/2+eps) for E over degree d field F with j(E) in F0 (F0 not containing Hilbert class field of an imaginary quadratic field), assuming GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Throughout, we use GRH to mean the Riemann Hypothesis for all Dedekind zeta functions."
+   }
+  ],
+  "published": "2017-05-29"
+ },
+ {
+  "arxiv": "1709.09637v2",
+  "title": "An effective Chebotarev density theorem for families of number fields, with an application to $\\ell$-torsion in class groups",
+  "status": "none",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH appears only in a cited Lagarias-Odlyzko theorem; own results unconditional (they assume strong Artin, not a Riemann-type hypothesis).",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Theorem A (cited Lagarias-Odlyzko/Serre): effective Chebotarev for Galois L/k assuming GRH for the Dedekind zeta function of L; the paper's own main theorems avoid GRH and are conditional only on the strong Artin conjecture.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "if GRH holds for the Dedekind zeta function \u03b6L and G := Gal(L/k), then for any fixed conjugacy class C \u2286 G and every x \u2265 2,"
+   }
+  ],
+  "published": "2017-09-27"
+ },
+ {
+  "arxiv": "1710.08914v1",
+  "title": "Primes represented by positive definite binary quadratic forms",
+  "status": "settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Thm 1.1 assumes GRH only for the quadratic Dirichlet L-function L(s,chi_-D); the ring-class-field statement (1.3) is cited background.",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1 / Cor: upper bound pi_f(x) < (4/(1-theta)) delta_f x/(h(-D) log x) for reduced forms for x >= (D/a)^(1+eps), assuming GRH for L(s,chi_{-D}).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Note we only assume GRH for the quadratic Dirichlet L-function L(s, \u03c7\u2212D ) whereas (1.3) assumes GRH for the collection of Hecke L-functions associated to the corresponding ring class field."
+   }
+  ],
+  "published": "2017-10-24"
+ },
+ {
+  "arxiv": "1802.06193v3",
+  "title": "The least prime ideal in a given ideal class",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1 / Cor 1.4: every class of binary quadratic forms of discriminant D represents a prime <= h(D)^2 log^2|D|, and all but o(h(D)) represent one <= h(D) log^(2+eps)|D|, assuming GRH for L(s,chi) with chi in class group characters of Q(sqrt D); improved by one log factor under Conjecture 1.2.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH holds for L(s, \u03c7) where \u03c7 \u2208 H\u0302D then h(D)2 log(|D|)2 . R(D, X) \u226a X"
+   },
+   {
+    "result": "Thm 1.8 / Cor 1.9: for any bounded-degree number field K, every ideal class contains a prime ideal of norm << h_K^2 log^2 D_K, and almost all have one of norm << h_K log^(2+eps) D_K, assuming GRH for class group Hecke L-functions.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH holds for L(s, \u03c7) where \u03c7 \u2208 H\u0302K then for every A \u2208 HK we have |pA | \u226a h2K"
+   },
+   {
+    "result": "Improved bounds removing a log factor for imaginary quadratic fields (Cor 1.4), assuming GRH plus a weak pair correlation conjecture for Hilbert class characters.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Assume GRH holds for L(s, \u03c7) where \u03c7 \u2208 H\u0302(D) and T > D\u03b1 for some \u03b1 > 0, then"
+   }
+  ],
+  "published": "2018-02-17"
+ },
+ {
+  "arxiv": "1804.09850v1",
+  "title": "Explicit Bounds for $L$-Functions on the Edge of the Critical Strip",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 2.1 / 2.2: explicit upper and lower bounds for |L(1,f)| for degree d L-functions (including automorphic cuspidal on GL(n)), assuming GRH and Ramanujan-Petersson.",
+    "codes": [
+     "AUTOMORPHIC",
+     "OTHER"
+    ],
+    "quote": "Suppose that GRH and Ramanujan-Petersson hold for L(s, f ). Then for C(f ) chosen such that log C(f ) \u2265 23d we have"
+   },
+   {
+    "result": "Cor 1.2: explicit bounds for |L(1,f)| for L-functions of holomorphic modular forms under GRH (Ramanujan-Petersson holds by Deligne).",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Under the assumption of GRH, if log C(f ) \u2265 46, we have"
+   }
+  ],
+  "published": "2018-04-26"
+ },
+ {
+  "arxiv": "1807.01561v1",
+  "title": "Generating subgroups of ray class groups with small prime ideals",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1 / Thm 1.2: explicit bounds on smallest prime ideal in a subgroup of a ray class group and on prime ideals generating any subgroup of a ray class group of any number field, assuming ERH.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.2 (ERH). Let K be any number field, and \u2206 the absolute value of the discriminant of K. Let m be a modulus of K, with finite part m0 and infinite part m\u221e ."
+   },
+   {
+    "result": "Thm 1.3: any nontrivial subgroup H of (Z/mZ)^* is generated by primes p <= 16([G:H] log m)^2, assuming ERH (Dirichlet case of Thm 1.1).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.3 (ERH). Let m be a positive integer, and H a non-trivial subgroup of G = (Z/mZ)\u00d7 ."
+   }
+  ],
+  "published": "2018-07-04"
+ },
+ {
+  "arxiv": "1807.03607v1",
+  "title": "A mod p variant of the Andr\u00e9-Oort conjecture",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.2: variant of the Andre-Oort conjecture for products of two modular curves in positive characteristic, assuming GRH for quadratic fields.",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Theorem Assume the generalised Riemann hypothesis for quadratic fields. Let p be a prime number."
+   }
+  ],
+  "published": "2018-07-10"
+ },
+ {
+  "arxiv": "1812.01048v1",
+  "title": "Complete Generalized Fibonacci Sequences Modulo Primes",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Thm 2(ii): for Q != +-1, the generalized Fibonacci sequence [P,Q] is complete modulo infinitely many primes, conditional on GRH via Moree's result on primitive roots in arithmetic progressions (Artin's conjecture).",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Moree\u2019s result [6, Theorem 4] on primitive roots modulo primes in an arithmetic progression is a conditional result, and so our proof of part (ii) of Theorem 2 is conditional to GRH."
+   }
+  ],
+  "published": "2018-12-03"
+ },
+ {
+  "arxiv": "1907.12185v1",
+  "title": "Endomorphism rings of supersingular elliptic curves over $\\mathbb{F}_p$",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.2: under GRH, there are supersingular j with q_j > C sqrt p, bounds q_j < 10000 p log^4 p (generic) and p log^6 p (all), and counting of curves with q_j < c sqrt p, via explicit Chebotarev for Gal(M/N) with M built from ring class fields and K(zeta_8).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Let p > 3 be a prime. Assume GRH (Generalized Riemann Hypothesis) holds."
+   }
+  ],
+  "published": "2019-07-29"
+ },
+ {
+  "arxiv": "1908.02394v2",
+  "title": "An Unconditional Improvement to the Running Time of the Quadratic Frobenius Test",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2019-08-06"
+ },
+ {
+  "arxiv": "1910.06388v2",
+  "title": "Comparing the density of D_4 and S_4 quartic extensions of number fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.3: for a degree d number field F, lim N4F(X;D4)/N4F(X;S4) >> (#Cl_F[2]-1)/(log log|D_F|)^d, assuming GRH (used for lower bound on residue of Dedekind zeta functions of quartic-extension fields).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "The assumption of GRH is used for a lower bound on the residue of Dedekind zeta functions."
+   },
+   {
+    "result": "Cor 2.3: for quadratic F the D4/S4 ratio is >> 2^omega(D_F)/(log log|D_F|)^2 assuming GRH; Theorem 1.1 removes GRH for 100% of quadratic fields.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Corollary 2.3. Assume GRH and let F be any quadratic number field."
+   }
+  ],
+  "published": "2019-10-14"
+ },
+ {
+  "arxiv": "1910.08976v1",
+  "title": "The prime number race and zeros of Dirichlet L-functions off the critical line",
+  "status": "none",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Theorem 1 is unconditional; ERH_q appears in discussion of prior work.",
+  "hypotheses": [
+   "OTHER"
+  ],
+  "results": [],
+  "published": "2019-10-20"
+ },
+ {
+  "arxiv": "2001.05428v2",
+  "title": "Distribution of Frobenius elements in families of Galois extensions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1: limiting distribution, mean and variance of the normalized Chebotarev error term for the Hilbert class field K_d of Q(sqrt d), assuming RH for zeta_{K_d}.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assuming the Riemann Hypothesis for \u03b6Kd (s) ( i.e. ERH for Kd ), the limiting distribution of"
+   },
+   {
+    "result": "Thm 2.3: Murty's conjecture on the least unramified prime ideal in a Frobenius set, for any Galois L/K.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Let L/K be a Galois extension of number fields and assume that the Riemann Hypothesis and Artin"
+   },
+   {
+    "result": "Thm 2.6: improved bound on the error term in the Chebotarev density theorem, for L/K with L/Q Galois.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Let L/K be a Galois extension of number fields for which L/Q is Galois, and assume AC and GRH."
+   },
+   {
+    "result": "Thm 2.17: dihedral extensions K_l/Q (l>=7) with extreme Chebyshev bias; means >> l, variances << l log l.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "such that, conditionally on GRH and BM for K\u2113 /Q and for the choice"
+   }
+  ],
+  "published": "2020-01-15"
+ },
+ {
+  "arxiv": "2002.12332v4",
+  "title": "Norm relations and computational problems in number fields",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Class groups of large number fields (e.g. degree-120 C2xA5 field has class number 1; cyclotomic Q(zeta_6552)) computed assuming GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Using the first implementation we show that assuming the generalized Riemann hypothesis (GRH) the class number is 1."
+   },
+   {
+    "result": "Thm E / Thm 4.18: polynomial time reduction of S-unit group computation to subfields in the presence of a norm relation.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem E. Assume GRH holds. Let G be a finite group and H a set of subgroups of G."
+   },
+   {
+    "result": "Thm 4.11: effective Grunwald-Wang theorem, small prime ideals of K with residue degree 1, N(p) = 1 mod p, constrained by d-th power conditions.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Assume GRH. Let d = pr with p prime and r \u2265 1. Let K be a number"
+   },
+   {
+    "result": "Cor 4.13: deterministic polynomial time algorithm computing d-th power saturation of a subgroup V of K^x.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Assume GRH. There exists a deterministic polynomial time algorithm, that given m generators of a subgroup V"
+   }
+  ],
+  "published": "2020-02-27"
+ },
+ {
+  "arxiv": "2003.01253v1",
+  "title": "The absolute discriminant of the endomorphism ring of most reductions of a non-CM elliptic curve is close to maximal",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Thm 1: for non-CM E/Q and any f -> infinity, density-1 set of primes p has |Delta_p| >= (4p - a_p^2)/f(p).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume that GRH holds for the division fields of E. Then, for any function"
+   }
+  ],
+  "published": "2020-03-02"
+ },
+ {
+  "arxiv": "2003.09102v2",
+  "title": "On the distribution of analytic ranks of elliptic curves",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1: explicit upper bound on proportion of elliptic curves with analytic rank >= (1+C)9n.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.1. Assume GRH for elliptic L-functions. Let C be a positive constant, let n a positive integer."
+   },
+   {
+    "result": "Thm 1.3: explicit upper bound on the n-th moment of analytic ranks of elliptic curves.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.3. Assume GRH for elliptic L-functions. Let rE be the analytic rank of an elliptic"
+   }
+  ],
+  "published": "2020-03-20"
+ },
+ {
+  "arxiv": "2004.12528v1",
+  "title": "The fourth moment of central values of quadratic Hecke $L$-functions in the Gaussian field",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH for quadratic Hecke L-functions over Q(i) with Gaussian-integer d: the fields K(sqrt d) are generally non-abelian over Q. Both extractors wrongly treated them as abelian.",
+  "hypotheses": [
+   "DEDEKIND_ABELIAN",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.5: asymptotic formula for the fourth moment of central values of the quadratic Hecke family chi_{(1+i)^5 d} over Q(i).",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Assume GRH for \u03b6K (s) and L(s, \u03c7(1+i)5 d ) for all odd, square-free d. Then for any"
+   },
+   {
+    "result": "Thm 1.2: upper bounds for shifted moments of the family.",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Assume GRH for \u03b6K (s) and L(s, \u03c7(1+i)5 d ) for all odd, square-free d. Let X be large and let"
+   },
+   {
+    "result": "Cor 1.3: upper bounds for all real moments k of central values of the family.",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Assume GRH for \u03b6K (s) and L(s, \u03c7(1+i)5 d ) for all odd, square-free d. For any positive real number k and any"
+   }
+  ],
+  "published": "2020-04-27"
+ },
+ {
+  "arxiv": "2005.04811v2",
+  "title": "One level density of low-lying zeros of quadratic Hecke $L$-functions to prime moduli",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1: one-level density of the family of quadratic Hecke L-functions to prime moduli over Q(i), test function support in (-1,1).",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Assume the truth of GRH for all the L-functions in F. Let w(t) be a not identically zero and non-negative Schwartz function."
+   },
+   {
+    "result": "Thm 1.2: lower-order terms of the one-level density.",
+    "codes": [
+     "DEDEKIND_ABELIAN",
+     "OTHER"
+    ],
+    "quote": "Assume the truth of GRH and Conjecture 4.B. (the ratios conjecture) for F. Let w(t) and \u03c6(x) be as in Theorem 1.1."
+   },
+   {
+    "result": "Cor 1.3: at least 75% of the family does not vanish at the central point.",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Corollary 1.3. Assume GRH and that 1/2 is a zero of L s, \u03c7(1+i)5 \u031f of order"
+   }
+  ],
+  "published": "2020-05-10"
+ },
+ {
+  "arxiv": "2005.10354v4",
+  "title": "Variants of Lehmer's speculation for newforms",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "OTHER",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.2(2): tau(n) avoids certain values +-l (41<=l<=97, (l/5)=-1) and -11,-29,...,-89.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Some of the results in Theorem 1.3 rely on the GRH. These cases pertain to situations where GRH was required to reduce the running time of certain computational number theoretic algorithms."
+   },
+   {
+    "result": "Thm 1.3: further excluded coefficient values of integral newforms with trivial mod 2 representation.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "It also gives further results conditional on the Generalized Riemann Hypothesis (GRH)."
+   },
+   {
+    "result": "Lemma 4.1(2): integer solutions of Thue equations F_{d-1}(X,Y)=+-l for 41<=l<=97 (Table 5).",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Conditional on GRH, Table 5 in the Appendix lists all of the integer solutions to Fd\u22121 (X, Y ) = \u00b1\u2113"
+   },
+   {
+    "result": "Lemma 4.5(3): the only integer points on H7,89 are (|X|,|Y|)=(1,19), using Mordell-Weil rank 2 of a genus 3 Jacobian.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Using Magma, we find that the rank of the Jacobian of this genus 3 curve is 2, under the assumption of GRH10."
+   }
+  ],
+  "published": "2020-05-20"
+ },
+ {
+  "arxiv": "2006.01257v1",
+  "title": "Steinberg homology, modular forms, and real quadratic fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Main results (Sec. 12, Thm 12.7 and abstract): the image of psi_{Gamma,E} is the full cuspidal part, and E-toral cycles generate homology of the modular curve.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "generalized Riemann hypothesis for those number fields needed in Lenstra [Len77, Theorem 3.1]"
+   },
+   {
+    "result": "Thm 7.3: infinitely many primes p = c mod m splitting in real quadratic E with W generating (O_E/pi)^x (Lenstra-type Artin result).",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Assume GRH. Then there are infinitely many primes p in the arithmetic progression c + km such that"
+   },
+   {
+    "result": "Thm 8.4: K(Gamma,E)=Gamma and psi_Gamma surjective onto cuspidal Steinberg homology for Gamma = Gamma_1(N)^pm or Gamma_1(N).",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Theorem 8.4. Let R be any coefficient ring and N \u2265 1. Assume GRH."
+   },
+   {
+    "result": "Thm 9.3: for Gamma containing Gamma(M), cuspidal Steinberg homology modulo image of psi is a finitely generated torsion R-module.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Let \u0393 be a subgroup of GL2 (Q) that contains \u0393(M) with finite index for some M. Assume GRH."
+   }
+  ],
+  "published": "2020-06-01"
+ },
+ {
+  "arxiv": "2006.14907v4",
+  "title": "Explicit uniform bounds for Brauer groups of singular K3 surfaces",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Thm 7.4: uniform bound on #Br X/Br_1 X for Kummer surfaces with rank NS = 20 depending only on [L:Q].",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 7.4. Suppose that the Generalised Riemann Hypothesis holds. Let X \u2208 Kk be such that rank NS X = 20."
+   },
+   {
+    "result": "Thm 7.5: uniform bound on the Brauer group quotient for singular K3 surfaces over k depending only on [k:Q].",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Suppose that the Generalised Riemann Hypothesis holds. Let X/k be a singular K3 surface, i.e. a K3 surface with rank NS X = 20."
+   },
+   {
+    "result": "Thm 7.8: Brauer-Manin set X(A_k)^Br is effectively computable for a wider class of K3 surfaces.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 7.8. Suppose that the Generalised Riemann Hypothesis holds. Let X/k be a singular K3 surface or a surface that is geometrically isomorphic"
+   },
+   {
+    "result": "Thm 6.6: uniform bound on Br(E1xE2)/Br_1 for geometrically non-isogenous CM elliptic curves, via Faltings height bound.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Under the assumption of the Generalised Riemann Hypothesis, [Win18, Corollary 2.18] gives hF (Ei ) \u2264"
+   }
+  ],
+  "published": "2020-06-26"
+ },
+ {
+  "arxiv": "2007.08683v3",
+  "title": "Fourier Coefficients of Level 1 Hecke Eigenforms",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1(2): tau(n) is never -l for odd l<99 and avoids 9,15,21,25,...,91.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "(2) Furthermore, assuming GRH, we have \u03c4 (n) 6\u2208 {\u2212\u2113 : 1 \u2264 \u2113 < 99, \u2113 is odd}"
+   },
+   {
+    "result": "Thm 1.2: GRH-conditional excluded odd values of tau_{2k}(n) for 2k=16,18,20,22,26.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Assuming GRH, we have \u03c416 (n) \u2208 / {\u00b1\u2113 : 1 \u2264 \u2113 \u2264 99, \u2113 is odd, \u2113 6= 33, 55, 67, 91}"
+   },
+   {
+    "result": "Thm 1.3(2): tau_22(n) != +-593.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Furthermore, we can expand this list to include \u00b1593 for \u03c422 (n) by using GRH, which proves Theorem 1.3."
+   }
+  ],
+  "published": "2020-07-16"
+ },
+ {
+  "arxiv": "2010.01789v2",
+  "title": "Composite values of shifted exponentials",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "KUMMER",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.3: a^n - b is composite for natural-density-1 set of n (a>1), e.g. 2^n+5.",
+    "codes": [
+     "KUMMER",
+     "OTHER"
+    ],
+    "quote": "GRH: For any Artin L-function2 associated with a Kummer-type extension, its zeros in the critical strip"
+   },
+   {
+    "result": "Thm 1.6: omega(a^n - b) >= c log log n for density-1 set of n.",
+    "codes": [
+     "KUMMER",
+     "OTHER"
+    ],
+    "quote": "Theorem 1.6. Assume GRH and Hypothesis 1.2. Let a > 1 and b \u0338= 0 be coprime integers."
+   },
+   {
+    "result": "Thm 1.7: a^p - b is composite for relative-density-1 set of primes p, (a,b) != (2,1).",
+    "codes": [
+     "KUMMER",
+     "OTHER"
+    ],
+    "quote": "Theorem 1.7. Assume GRH and Hypothesis 1.2. Let a > 1 and b be integers with (a, b) \u0338= (2, 1)."
+   },
+   {
+    "result": "Cor 1.10: Lenstra-type density of primes p dividing a^n - b for some n with ord_p(a)=(p-1)/2k, under GRH only.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Corollary 1.10. Assume GRH. Let a > 1 be an integer that is not a perfect power, and let b \u0338= 0."
+   }
+  ],
+  "published": "2020-10-05"
+ },
+ {
+  "arxiv": "2010.05944v2",
+  "title": "Moments of moments of primes in arithmetic progressions",
+  "status": "partly settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Thm 1.3 and Cor 1.4 need only GRH for Dirichlet L-functions; the moment asymptotics of Thm 1.7 also assume LI (linear independence of zeros).",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.3: lower bounds for higher moments of moments V_{s,n} of primes in arithmetic progressions mod q.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.3. Assume GRH, and let \u03b4 > 0, \u03b7 \u2208 S\u03b4 , \u03a6 \u2208 U, q \u2a7e 3, T \u2a7e 1, n \u2a7e 2, k, r \u2a7e 1."
+   },
+   {
+    "result": "Thm 1.7: limiting distribution of M_n(e^t,q;eta) and asymptotics of all moments of it (asymptotics need LI).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "under GRH and LI we prove an asymptotic for all moments of the associated limiting distribution"
+   },
+   {
+    "result": "Cor 1.4: Omega-result for psi(x;q,a)-type error for each large q and some a (mod q).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Corollary 1.4. Assume GRH, and fix g : R\u2a7e1 \u2192 R\u2a7e3 an increasing function tending to infinity for which"
+   },
+   {
+    "result": "Cor 1.5: Omega-result for the progression 1 (mod q).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Corollary 1.5. Assume GRH, and fix \u03b5 > 0 small enough and M > 1 + \u03b5."
+   }
+  ],
+  "published": "2020-10-12"
+ },
+ {
+  "arxiv": "2011.12089v1",
+  "title": "Normal CM-fields with class number one",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm A: no normal CM-field of degree 64 or 96 has relative class number one.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "If we assume the Generalized Riemann Hypothesis, then for a normal CM-field L of degree 64 or 96"
+   },
+   {
+    "result": "Cor B: exactly 227 normal CM-fields with class number one.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Corollary B. If we assume the Generalized Riemann Hypothesis, there are 227 normal CM-fields with class number one."
+   },
+   {
+    "result": "Cor C / Thm 6.15: exactly 368 normal CM-fields with relative class number one.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Corollary C. If we assume the Generalized Riemann Hypothesis, then there are 368 normal CM-fields with relative class number one."
+   }
+  ],
+  "published": "2020-11-24"
+ },
+ {
+  "arxiv": "2101.11853v5",
+  "title": "Explicit estimates for Artin $L$-functions: Duke's short-sum theorem and Dedekind Zeta Residues",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1: explicit Duke short-sum bound |log L(1,chi) - sum_{p<=(log N)^2} chi(p)/p| <= 13.53 d for entire Artin L-functions.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Theorem 1. Let L(s, \u03c7) be an entire Artin L-function that satisfies GRH, in which \u03c7 has degree d and conductor N"
+   },
+   {
+    "result": "Cor 2: explicit bounds 1/(e^17.81 loglog|Delta|)^(n-1) <= kappa_K <= (e^17.81 loglog|Delta|)^(n-1) for Dedekind zeta residues.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Corollary 2. Assume GRH and that \u03b6K /\u03b6 is entire. If K is a number field of degree nK \u2265 2"
+   }
+  ],
+  "published": "2021-01-28"
+ },
+ {
+  "arxiv": "2102.02469v1",
+  "title": "One-level density and non-vanishing for cubic $L$-functions over the Eisenstein field",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.2: one-level density of cubic Dirichlet characters n=1 mod 9 squarefree over Q(omega) with Fourier support in (-13/11,13/11), unitary symmetry.",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "satisfies the Katz-Sarnak conjecture for all test functions whose Fourier transforms are supported in (\u221213/11, 13/11), under GRH."
+   },
+   {
+    "result": "Cor 1.3: L(1/2,chi) != 0 for at least 2/13 of the characters in F3'.",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "If GRH holds for the corresponding L-functions, then L( 12 , \u03c7) 6= 0 for at least 2/13 of the characters in F3\u2032 ."
+   },
+   {
+    "result": "Thm 1.4: one-level density for full cubic family F3 with support in (-1,1).",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Let \u03c6 be an even Schwartz function with \u03c6b supported in (\u22121, 1). Assume GRH for L(s, \u03c7) for each \u03c7 \u2208 F3 ."
+   }
+  ],
+  "published": "2021-02-04"
+ },
+ {
+  "arxiv": "2104.11175v1",
+  "title": "The size of arboreal images, I: exponential lower bounds for PCF and unicritical polynomials",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: for post-critically finite polynomials f of degree >=2 over a number field and non-exceptional alpha, #G_N(f,alpha) >= exp(c(f,alpha) N); proof uses GRH via effective Chebotarev (Lagarias-Odlyzko) for the arboreal fields K_N(f,alpha).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "First, assuming GRH for number fields, we establish for all PCF polynomials f of degree at least 2 and all \u03b1 outside of the critical orbits of f"
+   }
+  ],
+  "published": "2021-04-22"
+ },
+ {
+  "arxiv": "2106.04049v1",
+  "title": "Random symmetric matrices: rank distribution and irreducibility of the characteristic polynomial",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: under ERH, the characteristic polynomial of an n x n random symmetric Rademacher matrix is irreducible with probability at least 1-2exp(-c n^{1/4}).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Assume the extended Riemann Hypothesis (ERH) (i.e., the Riemann Hypothesis for Dedekind zeta functions for all number fields)."
+   }
+  ],
+  "published": "2021-06-08"
+ },
+ {
+  "arxiv": "2109.06829v2",
+  "title": "Weighted central limit theorems for central values of $L$-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Proposition 1.3 / Theorem 1.4: under GRH, moment bound for the mollified product of central values of twists of two Hecke eigenforms and a weighted joint central limit theorem for log|L(1/2,f x chi)|, log|L(1/2,g x chi)|.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Here we assume that GRH holds for L(s, f \u2297\u03c7), L(s, g \u2297\u03c7), L(s, Sym2 f \u2297\u03c7), L(s, Sym2 g \u2297 \u03c7) and L(s, \u03c7) for all characters \u03c7 modulo q."
+   },
+   {
+    "result": "Corollaries 1.5-1.7: under GRH, positive proportion of characters chi mod q with L(1/2,f x chi) and L(1/2,g x chi) simultaneously large or small, and linear combinations nonvanishing.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Corollary 1.5. Assume GRH. Let c > 0 be fixed."
+   }
+  ],
+  "published": "2021-09-14"
+ },
+ {
+  "arxiv": "2111.12662v4",
+  "title": "Sums of two squares are strongly biased towards quadratic residues",
+  "status": "partly settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Thm 1.1 and 2.1 need only Dirichlet GRH (chi and chi*chi_-4 are Dirichlet characters); Cor 1.3 also assumes non-vanishing at 1/2.",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: under GRH for L(s,chi) and L(s,chi chi_{-4}) for all chi mod q, sums of two squares are biased: S(n;q,a) > S(n;q,b) for a density-1 set of n when the constant C_{q,a,b}>0.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume that the Generalized Riemann hypothesis (GRH) holds for the Dirichlet L-functions L(s, \u03c7) and L(s, \u03c7\u03c7\u22124 ) for all Dirichlet character \u03c7 modulo q."
+   },
+   {
+    "result": "Corollary 1.3: under GRH for chi and chi chi_{-4}, plus a Chowla-type nonvanishing L(1/2,chi)L(1/2,chi chi_{-4}) != 0 for some chi with chi(b)=-1, the bias S(n;q,a)>S(n;q,b) holds for a density-1 set of integers.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Suppose that GRH holds for \u03c7 and \u03c7\u03c7\u22124 as \u03c7 varies over all Dirichlet characters modulo q."
+   },
+   {
+    "result": "Theorem 2.1: under GRH for Dirichlet L(s,chi) mod q, a natural-density version of Meng's result toward Martin's conjecture on sums of omega(m), Omega(m) over progressions.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume that GRH holds for the Dirichlet L-functions L(s, \u03c7) for all Dirichlet character \u03c7 modulo q."
+   }
+  ],
+  "published": "2021-11-24"
+ },
+ {
+  "arxiv": "2201.01885v2",
+  "title": "Moments and One level density of sextic Hecke $L$-functions of $\\mathbb{Q}(\u03c9)$",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.3: assuming GRH for the sextic Hecke L-functions L(s,chi_(72c)) of Q(omega), one-level density of low-lying zeros for test functions with Fourier support in (-45/43,45/43).",
+    "codes": [
+     "AUTOMORPHIC",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.3. Suppose that GRH is true for the Hecke L-functions L(x, \u03c7(72c) ) discussed above."
+   },
+   {
+    "result": "Corollary 1.4: under GRH for these sextic Hecke L-functions, at least 2/45 of the family do not vanish at s=1/2.",
+    "codes": [
+     "AUTOMORPHIC",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Corollary 1.4. Suppose that GRH is true for the Hecke L-functions L(x, \u03c7(72c) ) and that 1/2 is a zero of L s, \u03c7(72c) of order nc \u2265 0."
+   }
+  ],
+  "published": "2022-01-06"
+ },
+ {
+  "arxiv": "2202.11329v2",
+  "title": "Unified treatment of Artin-type problems",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Main Theorem / Theorem 4.1: assuming GRH, for the Index Map Problem over a number field K (Kummer-type fields K(zeta_q, W^{1/q}) and a Galois extension F/K), preimages of subsets of Z^n_{>0} are finite or have positive natural density.",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 4.1. Assume GRH. Fix hI \u2208 Zn>0 , and let S be the set of primes p in the domain of \u03a8"
+   },
+   {
+    "result": "Theorem 5.1 and Theorem 5.4: assuming GRH, membership of a tuple in the image of the index map is checkable in O(omega) steps and the image is computable by an explicit finite procedure.",
+    "codes": [
+     "KUMMER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 5.4. Assume GRH. The image of the index map is computable with an explicit finite procedure."
+   },
+   {
+    "result": "Theorem 6.2 and Proposition 7.1: under GRH, separated Kummer extensions are equivalent to the image containing a full tensor set, and for K != Q there are algebraic integers whose index map is surjective onto Z^r_{>0}.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Assuming GRH, for any distinct i1 , . . . , ir the index map p \u2192 (Indp (\u03b1i1 ), . . . , Indp (\u03b1ir )) is surjective onto Zr>0 ."
+   }
+  ],
+  "published": "2022-02-23"
+ },
+ {
+  "arxiv": "2207.08322v1",
+  "title": "Non-CM elliptic curves with infinitely many almost prime Frobenius traces",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorems 1 and 3(i), Corollary 2: assuming theta-quasi GRH for Dedekind zeta functions of the division fields Q(E[m]) (and related fields J_{E,m}), upper bound ~ x/(log x)^2 for primes p with |a_p(E)| prime, convergence of sum of 1/p over such p, and lower bounds for almost-prime a_p(E) (Q_4 / P_5).",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "we assume that there exists some 21 \u2264 \u03b8 < 1 such that the \u03b8-quasi-GRH holds for 19 the Dedekind zeta functions of Q(E[m]) and JE,m for all positive integers m."
+   },
+   {
+    "result": "Theorem 3(ii): under GRH for Dedekind zeta functions of the division fields, plus Artin's Holomorphy Conjecture and a Pair Correlation Conjecture for Artin L-functions, #{p<x : |a_p(E)| is a product of at most 2 primes with multiplicity} >= (1+o(1)) C(E) x/(log x)^2.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "Assume that the Generalized Riemann Hypothesis holds for Dedekind zeta functions, and that Artin\u2019s Holomorphy Conjecture and a Pair Correlation Conjecture hold for Artin L-functions."
+   }
+  ],
+  "published": "2022-07-18"
+ },
+ {
+  "arxiv": "2208.13240v2",
+  "title": "Sur une g\u00e9n\u00e9ralisation de la conjecture d'Artin parmi les presque-premiers",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1 (GRH): for a not -1 or a square, the set of l-almost primes for which a is a generalized primitive root has an asymptotic density among l-almost primes, with explicit asymptotic N_{a,l}(x).",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "e\u0300me 1 (GRH). Soient \u2113 \u2265 1, E = {1, . . . , \u2113}, a un entier qui n\u2019est ni \u22121, ni un carre\u0301 parf"
+   },
+   {
+    "result": "Proposition 2 (GRH), via Hooley's Lemma 3: under GRH for certain number fields, upper bound for M_a(x,C1,C2), the part of the count needing GRH.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Lemme 3 (Hooley, GRH). Soit q un nombre premier, on a alors"
+   }
+  ],
+  "published": "2022-08-28"
+ },
+ {
+  "arxiv": "2210.16977v3",
+  "title": "Growth of torsion groups of elliptic curves upon base change from number fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH over a general number field F0, via Larson-Vaintrob isogeny bounds and Chebotarev.",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1 (via Propositions 4, 6 and Theorem 2): under GRH, for a number field F0 with no rationally defined CM there is an effective constant B(F0) such that E(L)[tors]=E(F0)[tors] for every finite L/F0 of degree coprime to B and all E/F0.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 1. Assume that GRH is true, and let F0 be a number field with no rationally defined CM."
+   },
+   {
+    "result": "Theorem 2 / Proposition 11: under GRH, for primes l large in terms of F0, the mod-l image of any E/F0 is surjective or lies in a normalizer of a Cartan subgroup.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 2. Assume that GRH is true, and let F0 be a number field with no rationally defined CM. Then for all primes \u2113 \u226bF0 0"
+   }
+  ],
+  "published": "2022-10-30"
+ },
+ {
+  "arxiv": "2212.11472v5",
+  "title": "An effective open image theorem for products of principally polarized abelian varieties",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1 / Corollary 1.2: assuming GRH, for products of principally polarized abelian varieties with open adelic image, pairwise non-isogeny is equivalent to the existence of an explicit bound for c(A1 x ... x An) (the GRH is used only for the bound in part (3)).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.1. Assume GRH. Let K be a number field. Let A1 /K, . . . , An /K be principally polarized abelian varieties of a common dimension g."
+   },
+   {
+    "result": "Theorem 1.7: assuming GRH, for non-K-isogenous principally polarized abelian varieties A1, A2 with open adelic image there is a prime p of K with a_p(A1) != +-a_p(A2) and explicit bound on N(p).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.7. Assume GRH. Let A1 /K and A2 /K be principally polarized abelian varieties of b for each a common dimension g."
+   }
+  ],
+  "published": "2022-12-22"
+ },
+ {
+  "arxiv": "2301.10979v3",
+  "title": "Mollified Moments of Cubic Dirichlet L-Functions over the Eisenstein Field",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "AUTOMORPHIC"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: assuming GRH for the L-functions in the family F of primitive cubic Dirichlet (Hecke) characters over the Eisenstein field Q(omega), a positive (explicit, tiny) proportion of these L-functions do not vanish at s=1/2.",
+    "codes": [
+     "AUTOMORPHIC",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.1. Let F be the family of primitive cubic Dirichlet characters defined in (3). Then, assuming GRH for the L-functions in F"
+   },
+   {
+    "result": "Theorem 1.2: assuming GRH for the L-functions in F, upper bound for the k-th mollified moment sum |L(1/2,chi)|^k |M(chi,kappa)|^{k kappa} << |F(X)|.",
+    "codes": [
+     "AUTOMORPHIC",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Then, assuming GRH for the L-functions in F , the inequality X |L(1/2, \u03c7)|k |M (\u03c7, \u03ba)|k\u03ba \u226ak,\u03ba |F (X)|"
+   }
+  ],
+  "published": "2023-01-26"
+ },
+ {
+  "arxiv": "2303.09510v3",
+  "title": "The Generalized Riemann Hypothesis from zeros of the zeta function",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1 / Lemma 2.4: GRH for all Dirichlet L-functions is equivalent to RH plus a distributional property (1.1) of the zeta zeros; in particular, under GRH the zeta zeros satisfy that property (and Lemma 2.4 gives a GRH-conditional exponential-sum estimate for Lambda(n)e(-n xi)B(n/X)).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Conversely, we prove that the zeros of \u03b6(s) satisfy those properties under GRH."
+   }
+  ],
+  "published": "2023-03-16"
+ },
+ {
+  "arxiv": "2303.14043v1",
+  "title": "Two problems on the distribution of Carmichael's lambda function",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.4 (conditional on GRH): for fixed a with |a|>1 and nonzero real theta, sum over n<=x, gcd(n,a)=1 of l_a(n)^{i theta} = o(x), so Benford's law holds for the multiplicative orders l_a(n) (also used: Lemmas 6.2 and 6.7 conditional on GRH).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "here we mean the Riemann Hypothesis for Dedekind zeta functions"
+   }
+  ],
+  "published": "2023-03-24"
+ },
+ {
+  "arxiv": "2303.16864v2",
+  "title": "Moments of derivatives of modular $L$-functions",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2023-03-29"
+ },
+ {
+  "arxiv": "2304.03964v1",
+  "title": "Locally imprimitive points on elliptic curves",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: assuming GRH, a globally primitive element x of a number field K is a primitive root modulo a set of primes of K of positive density.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "Theorem 1.1. Let K be a number field and x \u2208 K \u2217 globally primitive, and assume GRH."
+   },
+   {
+    "result": "Under GRH, the density of primes of cyclic reduction S_{E/K} for an elliptic curve E/K exists and is given by an inclusion-exclusion sum delta_{E/K} (Gupta-Murty/Serre-type; cited background, GRH also invoked for E/K,P densities).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Under GRH, the density of SE/K is again given [2, Section 2] by an inclusionexclusion sum"
+   }
+  ],
+  "published": "2023-04-08"
+ },
+ {
+  "arxiv": "2305.15293v1",
+  "title": "Extending the support of $1$- and $2$-level densities for cusp form $L$-functions under square-root cancellation hypotheses",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH for cusp-form L-functions (plus Dirichlet GRH in one step).",
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.8: under GRH and the square-root cancellation hypothesis H2(alpha,A), two-level density of weight-k level-1 cusp forms matches RMT for extended support.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.8 (Two-level extended support). Assume GRH. Then H2 (\u03b1, A) implies that a test function \u03a6(x) = \u03c61 (x1 )\u03c62 (x2 ) agrees with random matrix theory"
+   },
+   {
+    "result": "Theorem 1.6 (from ILS): under GRH and H1(alpha,A), one-level density of level-1 cusp forms agrees with RMT for support up to sigma.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.6 (One-level extended support). Assume GRH. Then H1 (\u03b1, A) implies that a test function"
+   }
+  ],
+  "published": "2023-05-24"
+ },
+ {
+  "arxiv": "2306.03051v2",
+  "title": "Computing supersingular endomorphism rings using inseparable endomorphisms",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN",
+   "GRH_DIRICHLET",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 4.8/5.5: computing a Bass suborder of, and a basis for, End(E) of a supersingular curve in expected O(p^{1/2}(log p)^2(log log p)^3) bit operations, assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem (Theorem 4.8). On input a supersingular elliptic curve E defined over Fp2 , Algorithm 2 computes a basis of a Bass suborder of End(E). Assuming the Generalized Riemann Hypothesis, the algorithm terminates"
+   },
+   {
+    "result": "Proposition 4.2/4.5: expected number of random walks to find a (d,eps)-structure and complexity of Algorithm 1 for inseparable endomorphisms, assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "UNSPECIFIED"
+    ],
+    "quote": "Proposition 4.5 (GRH). Algorithm 1 is correct. Assuming GRH, for any prime \u2113 \u2208 {2, 3, 5}, integer d \u2208 {1, 2}, prime p > 4d,"
+   },
+   {
+    "result": "Theorem 5.5: Algorithm 3 computes End(E) in expected O(p^{1/2}(log p)^2(log log p)^3) bit operations, conditional on GRH only.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 5.5 (GRH). Algorithm 3 is correct. Assuming GRH, Algorithm 3 terminates in expected O(p1/2 (log p)2 (log log p)3 ) bit operations."
+   }
+  ],
+  "published": "2023-06-05"
+ },
+ {
+  "arxiv": "2308.04878v2",
+  "title": "Irreducibility of Littlewood polynomials of special degrees",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2023-08-09"
+ },
+ {
+  "arxiv": "2308.06359v1",
+  "title": "Low-Lying Zeros of a Thin Family of Automorphic $L$-Functions in the Level Aspect",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2.1 (error term improved under GRH): one-level density of thin family of twisted Hecke cuspforms with support up to 1 under GRH, unconditional support up to 1-1/(2kappa) otherwise.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "AUTOMORPHIC"
+    ],
+    "quote": "Assuming the Generalized Riemann Hypothesis (GRH), the error terms in (1.2.3) and (1.2.4) can be improved for \u03b8 close to 1 to"
+   },
+   {
+    "result": "Theorem 1.2.7: one-level density of coset family of twisted newforms, assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.2.7 (One-Level Density of Coset Family). Assume the Generalized Riemann Hypothesis, suppose \u03c6b has support contained in [\u2212\u03b8, \u03b8]"
+   },
+   {
+    "result": "Theorem 1.2.16: nonvanishing proportions p0>=1/4-eps / p1>=3/4-eps for the family F_kappa(q,chi,eta) assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.2.16. Assume the Generalized Riemann Hypothesis. Let F = F\u03ba (q, \u03c7, \u03b7) where \u03b7 is a quadratic character modulo q"
+   }
+  ],
+  "published": "2023-08-11"
+ },
+ {
+  "arxiv": "2309.13009v3",
+  "title": "Mass equidistribution for Saito-Kurokawa lifts",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: mass equidistribution of Saito-Kurokawa lifts on Sp4(Z)\\H2 as weight k->infinity, assuming GRH.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.2. Assume GRH. Let F \u2208 Sk (Sp4 (Z)) traverse a sequence of Hecke eigenforms that are Saito\u2013Kurokawa lifts."
+   },
+   {
+    "result": "Proposition 4.1: moment bound sum over fundamental discriminants of L(1/2,f x chi_d1)L(1/2,f x chi_d2) via Soundararajan's method, under GRH.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "We assume GRH for L(s, f \u2297\u03c7d ), for all fundamental discriminants, and L(s, sym2 f )."
+   },
+   {
+    "result": "Theorem 1.3: equidistribution of zero divisors of Saito-Kurokawa lifts under GRH.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.3. Assume GRH. Fix a smooth compactly supported differential form \u03b7 of bidegree (2, 2) on Sp4 (Z)\\H2 ."
+   }
+  ],
+  "published": "2023-09-22"
+ },
+ {
+  "arxiv": "2309.15872v1",
+  "title": "Lower bound on height of algebraic numbers and low lying zeros of the Dedekind zeta-function",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 3.2: under GRH, lower bound for log d_K of a number field K in terms of low-lying zeros of zeta_K and counts N_q(K) of prime ideals of small norm (basis for Lehmer's conjecture results for non-Galois extensions).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "The generalized Riemann hypothesis (GRH) states that all the non-trivial zeros of \u03b6K (s) lie on R(s) = 1/2."
+   },
+   {
+    "result": "Theorem 1.2: if several prime ideals of Q(alpha) have small norms then under GRH Lehmer's conjecture holds (lower bound on Weil height).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "We show that if several prime ideals in Q(\u03b1) have small norms, then under GRH, Lehmer\u2019s conjecture holds for all such \u03b1."
+   },
+   {
+    "result": "Theorem 2.3: for an asymptotically positive Galois tower, under GRH either the minimal index I_K_i is huge or N_K_i(2) >> n_K_i^2.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 2.3. Let K = {Ki }i be an asymptotically positive Galois extension of number fields. Then, under GRH, either IKi \u226b e"
+   },
+   {
+    "result": "Theorem 3.4: under GRH, asymptotic lower bound on log d_{K_i}/n_{K_i} for a tower of number fields; also uses RH for zeta(s) for prime-counting error.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "RH"
+    ],
+    "quote": "Theorem 3.4. Let K = {Ki }i be a tower of number fields. Then under GRH,"
+   }
+  ],
+  "published": "2023-09-27"
+ },
+ {
+  "arxiv": "2310.07873v1",
+  "title": "Stability under scaling in the local phases of multiplicative functions",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: assuming GRH, Fourier uniformity for multiplicative functions holds for short intervals of length (log X)^psi(X).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Lemma 2.7. Let \u03c7 be a Dirichlet character of modulus q and write \u039b for the von Mangoldt function. Assuming the Generalised Riemann Hypothesis, we have the bound"
+   },
+   {
+    "result": "Consequence/expected extension: GRH implies close to exponential growth of sign patterns of the Liouville function (via nilsequence extension, not proved here).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "In other words, that the Generalised Riemann Hypothesis implies close to exponential growth in the sign patterns of the Liouville function."
+   }
+  ],
+  "published": "2023-10-11"
+ },
+ {
+  "arxiv": "2311.15976v2",
+  "title": "A Quantitative Selberg's Lemma",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: arithmetic lattice of co-volume v in semisimple Lie group contains torsion-free normal subgroup of index <= c (log v)^{(2+eps) dim H}, assuming GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "By [GM19, Cor. 1.4], (which depends on GRH), one can take \u221a Err(x) \u2264 13 x(log(Dk ) + d log(x))"
+   }
+  ],
+  "published": "2023-11-27"
+ },
+ {
+  "arxiv": "2311.17231v1",
+  "title": "The Counting function for Elkies primes",
+  "status": "settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "The characters are Legendre symbols of t^2-4q, i.e. quadratic Dirichlet characters.",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: assuming GRH, for q>=10^9 the least Elkies prime is at most (2 log 4q + 4)^2.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 1. Assume GRH. For q \u2265 109 , the least Elkies prime is bounded above by (2 log 4q + 4)2 ."
+   },
+   {
+    "result": "Counting estimate for Elkies primes N_E(X) = pi(X)/2 + O(sqrt(X)(log qX)^2/log X) under GRH.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Let NE (X) denote the number of Elkies primes up to X. It is stated in Appendix A of [11] that estimating NE (X) seems to be difficult (even under GRH)."
+   }
+  ],
+  "published": "2023-11-28"
+ },
+ {
+  "arxiv": "2402.13127v2",
+  "title": "Explicit upper bounds on the average of Euler-Kronecker constants of narrow ray class fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.7: under GRH, average over principal primes q of |gamma_K(q)| for narrow ray class fields of an imaginary quadratic field K is < |gamma_K| + (6000 h_K^2 + ...) log Q.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH for the Dedekind zeta functions of K(q) for all non-zero principal prime ideals q."
+   },
+   {
+    "result": "Theorem 5.2: under GRH, explicit bound on sum over principal prime ideals q and nonprincipal ray class characters chi of Phi_chi(x).",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 5.2. Assuming GRH, for x > 2 and Q \u2265 8 exp(8 \u00b7 1045 |dK |) , we have"
+   }
+  ],
+  "published": "2024-02-20"
+ },
+ {
+  "arxiv": "2404.12466v1",
+  "title": "Quantitative upper bounds related to an isogeny criterion for elliptic curves",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Bound (ii): under GRH for Dedekind zeta functions, F_{E1,E2}(x) < kappa' x^{6/7}/(log x)^{5/7}.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "We say that K satisfies the Generalized Riemann Hypothesis (GRH) if the Dedekind zeta function \u03b6K of K has the property that, for any \u03c1 \u2208 C with 0 \u2264 Re \u03c1 \u2264 1 and \u03b6K (\u03c1) = 0, we have Re(\u03c1) = 12 ."
+   },
+   {
+    "result": "Bound (iii): under GRH, Artin Holomorphy Conjecture and Pair Correlation Conjecture, F_{E1,E2}(x) < kappa'' x^{2/3}(log x)^{1/3}.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "OTHER"
+    ],
+    "quote": "We recall that, if we assume GRH for L and AHC for L/K, then, given any irreducible character \u03c7 of the Galois group of L/K, and given any non-t"
+   },
+   {
+    "result": "Similar GRH-conditional bounds for T^{alpha1,alpha2}(x) counting primes with alpha1 a_p(E1)+alpha2 a_p(E2)=0.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "(ii) If GRH holds, then there exists a positive constant \u03ba\u20320 (E1 , E2 , K, \u03b11 , \u03b12 ), which depends on E1 , E2 , K, \u03b11 , and \u03b12 , such that, for any sufficiently large x,"
+   }
+  ],
+  "published": "2024-04-18"
+ },
+ {
+  "arxiv": "2405.05507v3",
+  "title": "New isogenies of elliptic curves over number fields",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: for a number field F with no rational CM, under GRH there is an effectively computable B(F) such that no new isogenies exist for L/F with [L:F] coprime to B.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 1. Let F be a number field with no rational CM. Then under GRH, there exists an effectively computable constant B := B(F ) \u2208 Z+ such that for any finite extension L/F whose degree [L : F ] is coprime to B"
+   },
+   {
+    "result": "Theorem 2: for any number field F, under GRH, results on mod-l Galois images of non-CM elliptic curves with an F-rational isogeny of large prime degree l.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Therefore, assuming both GRH and that F has no rational CM, we may conclude that G cannot be contained in Cns (\u2113) up to conjugacy when \u2113 is large;"
+   }
+  ],
+  "published": "2024-05-09"
+ },
+ {
+  "arxiv": "2406.03073v2",
+  "title": "Joint distribution of Hecke eigenforms",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "OTHER",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.5: asymptotic for joint mass of two Hecke eigenforms, integral of y^{k+l}|f|^2|g|^2 = 1+O((log(k+l))^{-1/4+eps}), assuming GRH and GRC.",
+    "codes": [
+     "AUTOMORPHIC",
+     "RH"
+    ],
+    "quote": "Theorem 1.5. Assume GRH and GRC. Let f \u2208 Hk and g \u2208 H\u2113 with \u27e8f, f \u27e9 = \u27e8g, g\u27e9 = vol(\u0393\\H). Assume \u27e8f, g\u27e9 = 0 if k = \u2113."
+   },
+   {
+    "result": "Theorem 1.8: under GRH, integral of y^{2k} f^2 conj(g)^2 is O((log k)^{-1/4+eps}) for orthogonal f,g in H_k.",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "Theorem 1.8. Assume GRH. Let f, g \u2208 Hk such that \u27e8f, g\u27e9 = 0. Then we have"
+   },
+   {
+    "result": "Theorem 1.9: asymptotic formula for the first moment of triple product L-functions L(1/2,f x g x h) under GRH and GRC.",
+    "codes": [
+     "AUTOMORPHIC",
+     "OTHER"
+    ],
+    "quote": "Unconditionally, Blomer, Khan, and Young [3, Corollary 1.5] proved the following nontrivial upper bound O((k\u2113)1/6+\u03b5 ). Assume GRH."
+   }
+  ],
+  "published": "2024-06-05"
+ },
+ {
+  "arxiv": "2408.09050v3",
+  "title": "On the Density of Low Lying Zeros of a Large Family of Automorphic $L$-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: n-th centered moments of one-level density for the family of level-q GL(2) forms agree with Katz-Sarnak for sigma up to min{3/(2(n-1)), 4/(2n-1_{2\u2224n})}, assuming RH, GRH for L(s,f), L(s,sym^2 f) and Dirichlet L-functions.",
+    "codes": [
+     "RH",
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.1. Assume the Riemann hypothesis, GRH for L(s, f ), L(s, sym2 f ), and Dirichlet Lfunctions, and the notation and hypotheses as above."
+   },
+   {
+    "result": "Corollary 1.2: two-level density agrees with Katz-Sarnak for sigma1=3/2, sigma2=5/6 under the same hypotheses.",
+    "codes": [
+     "RH",
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Corollary 1.2. Assume the Riemann hypothesis, GRH for L(s, f ), L(s, sym2 f ), and Dirichlet Lfunctions, and the notation and hypotheses as above."
+   }
+  ],
+  "published": "2024-08-16"
+ },
+ {
+  "arxiv": "2408.12723v3",
+  "title": "Murmurations and ratios conjectures",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET",
+   "OTHER",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.4: murmurations for quadratic Dirichlet characters chi_n (Jacobi symbol) from Cech's ratios-conjecture-type result, assuming GRH.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.4. Assume GRH. Let f be a smooth, fast-decaying weight function with Mellin transform Mf , and let \u03c7n denote the Jacobi symbol"
+   },
+   {
+    "result": "Murmurations for holomorphic modular forms of prime level tending to infinity (sign and weight fixed) under GRH (via Miller-Montague ratios confirmation).",
+    "codes": [
+     "AUTOMORPHIC"
+    ],
+    "quote": "In [MM11] the authors prove, subject only to GRH, that certain key predictions of ratios conjectures for newspaces of holomorphic modular forms are in agreement with the corresponding arithmetic quantities."
+   },
+   {
+    "result": "Theorem 5.3: murmuration-type formula for quadratic twists of a fixed elliptic curve E under GRH (based on Huynh-Miller-Morrison); main murmuration results for elliptic curves otherwise rest on ratios conjectures.",
+    "codes": [
+     "AUTOMORPHIC",
+     "OTHER"
+    ],
+    "quote": "Theorem 5.3 (based on Huynh\u2013Miller\u2013Morrison [HMM11]). Assume GRH. With the notation above,"
+   },
+   {
+    "result": "Theorems 1.1/1.2: murmurations for elliptic curves ordered by height and inverse Mellin transform of shifted second moment of zeta'/zeta, assuming ratios conjectures; RH for zeta used in Prop 3.6.",
+    "codes": [
+     "OTHER",
+     "RH"
+    ],
+    "quote": "Proposition 3.6. Assume the Riemann hypothesis for \u03b6 and that all of \u03b6\u2019s zeros are simple."
+   }
+  ],
+  "published": "2024-08-22"
+ },
+ {
+  "arxiv": "2412.05568v3",
+  "title": "On Lenstra's criterion for norm-Euclideanity of number fields and properties of Dedekind zeta-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: under GRH, Lenstra's norm-Euclideanity criterion (1) fails for all number fields of degree n >= 62238.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 1.2. Assume GRH. Then (1) fails for all number fields K of degree n \u011b 62238."
+   }
+  ],
+  "published": "2024-12-07"
+ },
+ {
+  "arxiv": "2412.17199v1",
+  "title": "On Shusterman's Goldbach-type problem for sign patterns of the Liouville function",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified); status revised after cross-model check (out_crossmodel/RESULTS.md)",
+  "audit_note": "Cross-model check 2026-11-27: the OTHER row is a weaker substitute (zero-free region suffices in place of GRH), not an extra assumption; main results need only Dirichlet GRH.",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2/1.3 and Prop 1.4: under GRH every large even N is a sum a+b with lambda(a)=lambda(b)=-1; all sign patterns of (lambda(n),lambda(N-n)) occur, with quantitative lower bound for prime N.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.2. Assume GRH. Then there is an effectively computable N0 such that if N \u2265 N0 is even then we can find 1 \u2264 a, b < N such that a + b = N"
+   },
+   {
+    "result": "Remark 1/9: a zero-free region for L(s,chi) (chi mod N, Re s > 1-(log N)^-c, |Im s| <= (log N)^3, c<3/50) suffices in place of full GRH.",
+    "codes": [
+     "OTHER"
+    ],
+    "quote": "the assumption that L(s, \u03c7) 6= 0 for all \u03c7 6= \u03c70 modulo N in the rectangle \u03b1 < Re(s) \u2264 1, |Im(s)| \u2264 (log N )3"
+   }
+  ],
+  "published": "2024-12-23"
+ },
+ {
+  "arxiv": "2503.05269v2",
+  "title": "Bounds for moments of quadratic character sums and theta functions",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 4: under GRH, sharp upper bound for smoothed moments of quadratic character sums over fundamental discriminants, S_k(X,Y,W) << X Y^{k/2} (log X)^{k(k-1)/2}.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 4. Assume GRH. For any integer k \u2265 2 and large X, Y we have Sk (X, Y, W ) \u226a XY k/2 (log X) k(k\u22121) 2 ."
+   },
+   {
+    "result": "Theorem 7: under GRH, sharp upper bound for moments of quadratic theta functions; also Theorem 1 range extended to Y << X^(1-alpha) under GRH.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 7. Assume GRH. For any fixed integer k \u2265 2 and large X, Y we have X\u2217 k(k\u22121) |\u03b8(1, \u03c7d )|k \u226a X 1+k/4 (log X) 2 ."
+   }
+  ],
+  "published": "2025-03-07"
+ },
+ {
+  "arxiv": "2503.21535v2",
+  "title": "Computing Isomorphisms between Products of Supersingular Elliptic Curves",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 3.2: under GRH, Algorithm 6 computes an isomorphism of products of two supersingular elliptic curves in time polynomial in log p; Theorems 5.13, 5.14, 5.18 and Cor 5.15 likewise.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Algorithm 6 is a probabilistic Las Vegas algorithm which computes an Fp2 -isomorphism of unpolarized abelian surfaces: E1 \u00d7 E2 \u223c = E1\u2032 \u00d7 E2\u2032 . Assuming GRH, it runs in time polynomial in log(p)."
+   }
+  ],
+  "published": "2025-03-27"
+ },
+ {
+  "arxiv": "2505.06213v2",
+  "title": "Determining monogenity of pure cubic number fields using elliptic curves",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Section 7-8: algorithms determining (quasi-)monogenity of pure cubic fields, and the ranks in Tables 2-3, are computed assuming GRH (Magma class group bounds) for the Mordell-Weil groups of elliptic curves E^D.",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "We shall assume GRH to do so in a reasonable amount of time."
+   }
+  ],
+  "published": "2025-05-09"
+ },
+ {
+  "arxiv": "2505.11226v1",
+  "title": "Counting integral points in thin sets of type II: singularities, sieves, and stratification",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2/1.3 (and Thm 6.4): bound N(F,B) << B^(n-1+1/(n+1)+eps) for thin sets of type II also holds when m=1, conditional on GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Remark 7.2 (Dependence on GRH). The conditional version of the polynomial sieve stated in Lemma 6.2 for m = 1 assumes that GRH holds for a large collection of Dedekind zeta functions"
+   }
+  ],
+  "published": "2025-05-16"
+ },
+ {
+  "arxiv": "2508.11125v1",
+  "title": "Number Fields With Large P\u00f3lya Groups",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.13: under GRH there are exactly 161 imaginary quadratic fields with Polya index 2 (h_K = 2 g_K), via Ihara's conditional explicit class number lower bound (Theorem 5.3).",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Under the assumption of the Generalized Riemann Hypothesis (GRH), there are exactly 161 imaginary quadratic fields K with the"
+   }
+  ],
+  "published": "2025-08-15"
+ },
+ {
+  "arxiv": "2509.00635v2",
+  "title": "The non-existence of some Galois representations of moderate dimension in small characteristic",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem A: assuming GRH, there are no irreducible 2-ramified mod 2 representations of dim 2,3,4, no totally real 3-ramified mod 3 ones of dim 2,3,4, and no totally real 2-ramified mod 2 ones of dim 5-8; Corollaries B, E follow.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "is provided by the discriminant bounds of Odlyzko, Poitou, and Serre, and the related tables of discriminant bounds computed by Odlyzko, see [Od]. This is also where the dependency on GRH stems from."
+   }
+  ],
+  "published": "2025-08-30"
+ },
+ {
+  "arxiv": "2509.21518v3",
+  "title": "Some series equivalent to the extended Riemann hypothesis for Dedekind zeta functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1: for a number field K, ERH for zeta_K is equivalent to a closed-form identity for a sum over nontrivial zeros of zeta_K (equivalence, not a consequence of ERH alone).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 1. Let K be a number field. Then ERH for \u03b6K is equivalent to"
+   }
+  ],
+  "published": "2025-09-25"
+ },
+ {
+  "arxiv": "2510.14167v1",
+  "title": "The maximal order of the shifted-prime divisor function",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified); status revised after cross-model check (out_crossmodel/RESULTS.md)",
+  "audit_note": "Cross-model check 2026-11-27: the OTHER row is a weaker substitute ((1.5) also holds under the Density Hypothesis, weaker than GRH); the result needs only Dirichlet GRH.",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1 (1.5): if GRH holds, omega*(n) > exp((log((1+sqrt5)/2)+o(1)) log n / log log n) for infinitely many n.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assuming the Generalized Riemann Hypothesis for Dirichlet L-functions (GRH), he was able to save a log log n factor and provide a lower bound for c1 ."
+   },
+   {
+    "result": "Remark: inequality (1.5) still holds under the Density Hypothesis for Dirichlet L-functions, which is weaker than GRH.",
+    "codes": [
+     "OTHER"
+    ],
+    "quote": "An implication of this is that our inequality (1.5) still holds under the Density Hypothesis which is weaker than GRH."
+   }
+  ],
+  "published": "2025-10-15"
+ },
+ {
+  "arxiv": "2512.01588v2",
+  "title": "Rigorous methods for computational number theory",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.3: assuming ERH, probabilistic subexponential-time algorithm computing class groups and unit groups of arbitrary number fields; Theorem 1.1/9.5 ideal sampling in a class also assumes ERH.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "AUTOMORPHIC"
+    ],
+    "quote": "All statements that mention (ERH), such as Theorem 1.1, assume the Extended Riemann Hypothesis, which refers to the Riemann Hypothesis for Hecke L-functions"
+   },
+   {
+    "result": "Proposition 11.2: assuming RH for the Dedekind zeta function of K, bound on N(m0)/phi(m0) via Bach's estimate of the residue rho_K.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "assuming the Riemann Hypothesis for the Dedekind zeta function of K."
+   }
+  ],
+  "published": "2025-12-01"
+ },
+ {
+  "arxiv": "2512.19761v1",
+  "title": "Some Series Related to Extended Riemann Hypothesis for Dedekind Zeta Functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Theorem 3.1: for a number field K and odd k>1, if ERH holds then a closed-form sum over zeros of zeta_K holds; conversely the identity gives zeros on the critical line beyond a certain height.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 3.1. Let K be a number field and let k > 1 be an odd positive integer. If ERH holds, then"
+   }
+  ],
+  "published": "2025-12-20"
+ },
+ {
+  "arxiv": "2605.17012v1",
+  "title": "One-level densities of large even and odd orthogonal families of automorphic L-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: under GRH, one-level density of zeros of L(s,f) for primitive forms of squarefree level q for test functions with Fourier support in (-3,3); Corollary 1.3 non-vanishing at the central point.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume GRH for L(s, \u03c7) with \u03c7 mod q and for L(s, f ), where f is a primitive holomorphic Hecke eigenform or a primitive Maass Hecke eigenform of level q and weight k."
+   },
+   {
+    "result": "Corollary 1.3: under GRH, at least ~69.8% of even-sign forms have L(1/2,f) nonzero and ~97.8% of odd-sign forms have L'(1/2,f) nonzero.",
+    "codes": [
+     "AUTOMORPHIC",
+     "GRH_DIRICHLET"
+    ],
+    "quote": "we show that at least 97.8% of the forms in this family have L\u2032 ( 12 , f ) \u0338= 0. Corollary 1.3. Assume GRH. Then we have"
+   }
+  ],
+  "published": "2026-05-16"
+ },
+ {
+  "arxiv": "2606.10242v1",
+  "title": "A Tsang-range high-moment bound for $\\operatorname{Im}\\log L(\\tfrac12+it,\u03c7)$ under GRH",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: assuming GRH for L(s,chi), Selberg-Tsang high-moment bound for Im log L(1/2+it,chi) at fixed squarefree odd conductor q.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1.1 (GRH-conditional Tsang-range high-moment bound). Let \u03c7 be a primitive nonprincipal Dirichlet character modulo squarefree odd q \u2265 3, q fixed. Assume GRH for L(s, \u03c7)."
+   },
+   {
+    "result": "Corollary 5.1: under GRH for L(s,chi), Gaussian-scale tail bound exp(-c V^2/L_T) for the measure of t with |Im log L(1/2+it,chi)| > V.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Let \u03c7 be a primitive non-principal Dirichlet character mod q \u2265 3, q fixed squarefree odd. Assume GRH for L(s, \u03c7)."
+   }
+  ],
+  "published": "2026-06-08"
+ },
+ {
+  "arxiv": "2607.01126v1",
+  "title": "Distribution of Selmer ranks in prime cyclic extensions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.1: assuming ERH, distribution of Selmer ranks of an elliptic curve with large mod-p image in p-cyclic extensions ordered by product of ramified primes.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Let F/K be a Galois extension of number fields with G = Gal(F/K), and let C be a union of conjugacy classes of G. Let \u03c0C (X) be the number of prime ideals"
+   },
+   {
+    "result": "Theorems 1.2 and 6.1/6.3: assuming ERH, average size of C_d(K) over p-cyclic twists of a superelliptic curve with S3 splitting field is bounded by B(p,K).",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.2. Assume the Extended Riemann Hypothesis. Then there exists an explicit constant B(p, K) > 0, depending only on p and K, such that"
+   },
+   {
+    "result": "Theorem 1.3/7.7: assuming ERH, distribution of 2-Selmer ranks (Poonen-Rains) in quadratic twist families of hyperelliptic curves with S_deg f splitting field, without the UDRL assumption.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Theorem 1.3. Assume the Extended Riemann Hypothesis. Let C : y 2 = f (x) be a hyperelliptic curve over K for which the splitting field of f over K is a Sdeg f -Galois extension over K."
+   }
+  ],
+  "published": "2026-07-01"
+ },
+ {
+  "arxiv": "2607.01703v1",
+  "title": "On Euclidean systems of ray classes",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.2: for totally real Galois K of degree n>=3 and odd prime p not splitting completely, every generating set of the ray class group mod (p)^N is a Euclidean system.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Theorem 1.2. Assume GRH. Let K be a totally real Galois number field of degree n \u2265 3, and let p be an odd rational prime which does not split completely"
+   }
+  ],
+  "published": "2026-07-02"
+ },
+ {
+  "arxiv": "2607.14515v1",
+  "title": "Beyond the Riemann Hypothesis bounds: A pair-correlation approach to the least prime in arithmetic progression and the smallest quadratic non-residue",
+  "status": "partly settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified); status revised after cross-model check (out_crossmodel/RESULTS.md)",
+  "audit_note": "Cross-model check 2026-11-27: Thm 1 needs only RH for the quadratic Dirichlet L-function (settled); Thms 3-5 also assume Hypothesis 1/2 (still conditional).",
+  "hypotheses": [
+   "GRH_DIRICHLET",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 1: pair-correlation upper bound F+(x,T) << T log(kx) for quadratic character mod k, under RH for L(s,chi_k).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 1. Under RH for the Dirichlet L-function associated with \u03c7\u25a1 , the quadratic character modulo k, asymptotically in x we have"
+   },
+   {
+    "result": "Thm 3: least quadratic non-residue n(q) << (log q)^(1+eps) for large prime q.",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Assuming RH for Dirichlet L-functions associated with the quadratic character modulo q and Hypothesis 1, we have n(q) \u226a (log q)1+\u03b5"
+   },
+   {
+    "result": "Thm 4: psi(x;k,a) - x/phi(k) << sqrt(x exp(c1 (log x)^c2)/phi(k)) uniformly for k up to x exp(-2c1 (log x)^c2).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Assume that both GRH and Hypothesis 2 hold true."
+   },
+   {
+    "result": "Thm 5: Linnik constant bound p(k) << phi(k) exp(B (log k)^A) with A in (1/2,1).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "OTHER"
+    ],
+    "quote": "Assume that both GRH and Hypothesis 2 hold true. Then there exist A \u2208 (1/2, 1) and B > 0 such that"
+   }
+  ],
+  "published": "2026-07-16"
+ },
+ {
+  "arxiv": "2608.12709v2",
+  "title": "Uniform bounds on prime levels of abelian division fields of elliptic curves over number fields without rationally defined CM",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2026-08-13"
+ },
+ {
+  "arxiv": "2609.01101v1",
+  "title": "Sharp lower bounds for shifted moments of Dedekind zeta functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Thm 1: sharp lower bound for shifted moments of products of Dedekind zeta functions of fixed fields K_1..K_r on the critical line.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Assume GRH for \u03b6L (s). There is T0 = T0 (K1 , . . . , Kr , a) \u2a7e 3 such that, for T \u2a7e T0"
+   },
+   {
+    "result": "Cor 3: lower bound for 2k-th moment of zeta_K on critical line, ~ T (log T)^(rho_K k^2), for any fixed number field K.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Let K be a fixed number field, let L be its Galois closure, and set G = Gal(L/Q), H = Gal(L/K), \u03c1K = |H\\G/H|. Assume GRH for \u03b6L ."
+   }
+  ],
+  "published": "2026-09-01"
+ },
+ {
+  "arxiv": "2609.16048v1",
+  "title": "The Waring-Goldbach problem in short intervals under the Generalized Riemann Hypothesis",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Waring-Goldbach in short intervals: m almost equal k-th powers of primes in interval of length N^theta with theta>1/2 for large odd m,k, m<k(k+1)/2.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assuming the Generalized Riemann Hypothesis (GRH), we prove that for any \u03f5 > 0, one may take \u03b8 > 1/2, provided that m < k(k + 1)/2"
+   },
+   {
+    "result": "Solvability and asymptotic formula for the short-interval Waring-Goldbach equation once m > 16k log k + 4k + 2.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Under GRH, when \u03b8 > 1/2 we know \u03c8(x, \u03c7) \u226a x1/2 (log x)2"
+   }
+  ],
+  "published": "2026-09-12"
+ },
+ {
+  "arxiv": "2609.16807v1",
+  "title": "Extreme values of quadratic Hecke $L$-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "AUTOMORPHIC",
+   "DEDEKIND_GENERAL",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1: for fixed number field K, max over a quadratic Hecke family in a ray class component of L(1/2+A/log_2 X, chi_a) >= exp((e^-A+o(1)) sqrt(log X log_3 X / log_2 X)), with X^(1-o(1)) characters exceeding smaller constants.",
+    "codes": [
+     "AUTOMORPHIC",
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Throughout the number field arguments, GRHK denotes GRH for all finite-order Hecke L-functions over K."
+   },
+   {
+    "result": "Cor 1.2: for positive fundamental discriminants D in D8(X), max and abundance of large values of L(1/2+A/log_2 X, chi_D) over Q.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Corollary 1.2. Assume GRH for Dirichlet L-functions."
+   },
+   {
+    "result": "Thm 1.5: max over a in Omega(X) of L(1,chi_a) >= M_{K,Omega}(log_2 X + log_3 X - C2 + o(1)), plus proportion bound.",
+    "codes": [
+     "AUTOMORPHIC",
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem 1.5. Assume GRHK ."
+   }
+  ],
+  "published": "2026-09-15"
+ },
+ {
+  "arxiv": "2609.17390v1",
+  "title": "Improved bounds for Szpiro's conjecture",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2026-09-15"
+ },
+ {
+  "arxiv": "2609.28526v1",
+  "title": "Effective logarithmic two-point Chowla bounds in every window",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.4(iii): under GRH, N_lambda(x) >= l - log l - log 2 - 2/l, so N_lambda(x) = l - log l + O(1) for l=loglog x >= 64.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "(iii) Assume GRH for Dirichlet L-functions."
+   }
+  ],
+  "published": "2026-09-22"
+ },
+ {
+  "arxiv": "2609.30573v1",
+  "title": "Congruence obstructions in the refined Koblitz conjecture",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Thm 6: for E/Q with no congruence obstruction and 0<kappa<1/8, infinitely many good primes p with least prime divisor of #E_p(F_p) > kappa log p.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "In Theorem 6, by GRH we mean the generalized Riemann hypothesis for the Dedekind zeta functions of the number fields to which [BS96] is applied through Theorem 32."
+   }
+  ],
+  "published": "2026-09-24"
+ },
+ {
+  "arxiv": "2610.14257v1",
+  "title": "Bounds for the residue of Dedekind zeta functions under GRH and applications",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_ABELIAN",
+   "DEDEKIND_GENERAL",
+   "RH"
+  ],
+  "results": [
+   {
+    "result": "Thm 1: explicit upper and lower bounds for the residue kappa_K of zeta_K at 1 for any number field K != Q.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "RH"
+    ],
+    "quote": "Assume GRH for the Dedekind zeta functions of K and Q."
+   },
+   {
+    "result": "Thm 2: sharper upper bound for kappa_K when K contains a fixed intermediate field L.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "RH"
+    ],
+    "quote": "Assume GRH for the Dedekind zeta functions of Q, L and K."
+   },
+   {
+    "result": "Corollary: class number lower bound h_K >= sqrt|D_K|/(12 e^gamma ln ln|D_K|)-type bound for imaginary quadratic fields.",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Let K be any imaginary quadratic field. Assume GRH for the Dedekind zeta function of K."
+   }
+  ],
+  "published": "2026-10-09"
+ },
+ {
+  "arxiv": "2610.23660v1",
+  "title": "On a series related to the M\u00f6bius function",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 5: for large k, the number of reduced classes l mod k with C(k,l) >= 0 is << phi(k)/log k, so C(k,l)<0 for phi(k)(1-o(1)) classes.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "For the rest of this section we assume the generalized Riemann hypothesis (GRH)."
+   }
+  ],
+  "published": "2026-10-16"
+ },
+ {
+  "arxiv": "2610.25793v1",
+  "title": "Orders in the Euclidean Court",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [
+   {
+    "result": "Thm 3: for fixed d>=2, only finitely many pure orders Z[m^(1/d)] are generalized Euclidean.",
+    "codes": [
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Proposition 11. Assume GRH. Let E/Q be a finite Galois extension of number fields, and let G be the Galois group of E/Q."
+   }
+  ],
+  "published": "2026-10-19"
+ },
+ {
+  "arxiv": "2610.38884v2",
+  "title": "Serre's conjectures for $\\Q(\\sqrt{13})$",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "KUMMER",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Thm 5.2: for K=Q(sqrt13), odd l, every continuous absolutely irreducible totally odd rho: Gal_K -> GL2(F_l) with odd conductor is modular (Serre's weak conjecture).",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Then, assuming the generalized Riemann hypothesis, \u03c1 is modular, i.e. there exists a Hilbert modular form f such that \u03c1 \u2243 \u03c1f,\u2113 ."
+   },
+   {
+    "result": "Thm 2.8: base case; every totally odd rho_3: Gal_K -> GL2(F_3) unramified outside 3 with absolutely irreducible image is modular for K=Q(sqrt13).",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Assuming the generalized Riemann hypothesis, \u03c13 is modular, i.e. there exists a Hilbert modular form f such that \u03c13 \u2243 \u03c1f,3 ."
+   },
+   {
+    "result": "Prop 3.12: under GRH, for real quadratic K with narrow class number one there is a positive-density set of 'good dihedral' split primes q whose ray class group is an elementary 2-group.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Then, assuming the generalized Riemann hypothesis, there exists a set of rational prime ideals {q} with positive density that are coprime to the conductor of \u03c1"
+   },
+   {
+    "result": "Thm 4.7: reduction of Serre's conjecture over real quadratic K with narrow class number one to level 1 compatible systems.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV",
+     "KUMMER"
+    ],
+    "quote": "Under the veracity of GRH and Assumption 1, one of the following two statements is true"
+   }
+  ],
+  "published": "2026-10-28"
+ },
+ {
+  "arxiv": "2610.40267v1",
+  "title": "Extreme values of Artin $L$-functions at $s=1$",
+  "status": "none",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Main results remove GRH; GRH appears only in a remark and cited bounds.",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV"
+  ],
+  "results": [],
+  "published": "2026-10-29"
+ },
+ {
+  "arxiv": "2611.01452v1",
+  "title": "Improved first moments of primitive quartic and sextic Dirichlet $L$-functions",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "AUTOMORPHIC",
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Thm 1.1: smoothed first moment of primitive quartic (j=4) and sextic (j=6) Dirichlet L(1/2,chi) with errors O(Q^(49/58+eps)) and O(Q^(23/26+eps)).",
+    "codes": [
+     "GRH_DIRICHLET",
+     "AUTOMORPHIC"
+    ],
+    "quote": "Assume the generalized Riemann hypothesis for Dirichlet L-functions and for finite order Hecke L-functions over Kj ."
+   }
+  ],
+  "published": "2026-11-01"
+ },
+ {
+  "arxiv": "2611.10489v1",
+  "title": "Local vanishing density of order $1$ and Divisor moments",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "AUTOMORPHIC",
+   "DEDEKIND_GENERAL",
+   "OTHER"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.5: logarithmic growth of divisor moments of d_{K_f}(F(a_f(p))) over primes, for non-CM cuspidal eigenforms with trivial inner twist, assuming GRH for Dedekind zeta functions.",
+    "codes": [
+     "DEDEKIND_GENERAL",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "Assume GRH for the Dedekind zeta functions."
+   },
+   {
+    "result": "Theorem 1.5 with Sato-Tate angle restriction I != [0,pi]: same divisor-moment result, needing additional Hypothesis A plus GRH for further L-functions (symmetric powers).",
+    "codes": [
+     "AUTOMORPHIC",
+     "OTHER",
+     "ARTIN_CHEBOTAREV"
+    ],
+    "quote": "If I \u2260 [0, \u03c0], assume in addition Hypothesis A and GRH for such L-functions."
+   }
+  ],
+  "published": "2026-11-07"
+ },
+ {
+  "arxiv": "2611.19610v1",
+  "title": "On the number of elite primes",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: number of elite primes E(x)=O(x^{3/4}(log x)^{1/2}) under GRH.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume GRH for all Dirichlet L-functions."
+   },
+   {
+    "result": "Theorem 6.1: for T>=2 and M_T<=x^{1/3}, #S_T(x) = (T+1)/2^T li(x)+O(x^{5/6} log x), hence order x loglog x/(log x)^2.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Theorem 6.1. Assume GRH for all Dirichlet L-functions. If T \u2265 2 and MT \u2264 x1/3 , then"
+   }
+  ],
+  "published": "2026-11-14"
+ },
+ {
+  "arxiv": "math/0302138v2",
+  "title": "Special points on products of modular curves",
+  "status": "settled",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH for imaginary quadratic fields and composites of quadratic fields (abelian). The result itself was later proved unconditionally by Pila (2011).",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_ABELIAN"
+  ],
+  "results": [
+   {
+    "result": "Theorem 1.2: Andre-Oort conjecture for arbitrary products of modular curves (Zariski closure components of special points are special).",
+    "codes": [
+     "DEDEKIND_ABELIAN"
+    ],
+    "quote": "Let \u03a3 be a set of special points in a finite product of modular curves. Assume GRH for imaginary quadratic fields."
+   }
+  ],
+  "published": "2003-02-12"
+ },
+ {
+  "arxiv": "math/0412366v1",
+  "title": "Higher Correlations of Divisor Sums Related to Primes II: Variations of the error term in the prime number theorem",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 3: under GRH, Omega_{+-} result for the variation psi(n+h)-psi(n)-h of the error term in the prime number theorem, for log^14 N << h << N^{1/7-eps}.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assuming the Generalized Riemann Hypothesis for Dirichlet L-functions, we obtain an \u2126\u00b1 -result for the variation of the error term in the prime number theorem."
+   },
+   {
+    "result": "Section 10 triple correlations of lambda_R/Lambda_R divisor sums use Hooley's GRH-dependent mean-square bound for primes in arithmetic progressions (1.47).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "we shall have recourse to Hooley\u2019s [13] bound depending on GRH that for all q \u2264 x"
+   }
+  ],
+  "published": "2004-12-18"
+ },
+ {
+  "arxiv": "math/0511228v5",
+  "title": "CM newforms with rational coefficients",
+  "status": "settled",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": "Elkies-Schutt: every weight-3 newform with rational coefficients comes from a singular K3 surface (assumed ERH for odd real Dirichlet characters).",
+  "hypotheses": [
+   "GRH_DIRICHLET"
+  ],
+  "results": [
+   {
+    "result": "Theorem 2.1: finitely many CM newforms with rational coefficients of fixed weight up to twisting, under ERH for odd real Dirichlet characters (unconditional for weights 2-6, 2^r+1, 3*2^r+1).",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assume the extended Riemann hypothesis (ERH) for odd real Dirichlet characters. Then there are only finitely many CM newforms with rational coefficients for fixed weight up to twisting."
+   },
+   {
+    "result": "Theorem 9.2 (Elkies-Schuett): every weight 3 newform with rational coefficients is associated to a singular K3 surface over Q.",
+    "codes": [
+     "GRH_DIRICHLET"
+    ],
+    "quote": "Assuming ERH for odd real Dirichlet characters, every newform of weight 3 with rational coefficients is associated to a singular K3 surface over Q."
+   }
+  ],
+  "published": "2005-11-09"
+ },
+ {
+  "arxiv": "math/0603275v2",
+  "title": "Quantum Knots and Riemann Hypothesis",
+  "status": "none",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [],
+  "results": [],
+  "published": "2006-03-12"
+ },
+ {
+  "arxiv": "math/0603439v11",
+  "title": "Remarks on Serre's modularity conjecture",
+  "status": "unclear",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 7.1: Serre's conjecture for odd 2-dim irreducible Galois representations of weight 2 and semistable level 2p; all semistable GL2-type abelian varieties over Q with bad reduction only at 2 and p are modular (p=3 unconditional).",
+    "codes": [
+     "UNSPECIFIED"
+    ],
+    "quote": "Theorem 7.1 Assume the Generalized Riemann Hypothesis. Then Serre\u2019s conjecture is true for any odd, two-dimensional, irreducible Galois representation"
+   }
+  ],
+  "published": "2006-03-17"
+ },
+ {
+  "arxiv": "math/0703570v1",
+  "title": "Generalised Mertens and Brauer-Siegel Theorems",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "DEDEKIND_GENERAL"
+  ],
+  "results": [
+   {
+    "result": "Theorem 7 (GRH Mertens theorem): explicit Mertens estimate for number fields with error terms in n_K and g_K, assuming GRH; leads to explicit generalised Brauer-Siegel theorem.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "If we assume GRH, there is no condition on x, and we have the following result, which leads to an explicit version of the generalised Brauer\u2013Siegel theorem."
+   },
+   {
+    "result": "Theorem 2 (Tsfasman-Vladut generalised Brauer-Siegel): for asymptotically exact families of number fields the limit log(h R)/g exists, assuming GRH or almost-normality.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Let (Ki )i\u2208N be an asymptotically exact family of number fields. Assume either that GRH holds, or that (Ki ) is a family of almost-normal number fields"
+   },
+   {
+    "result": "Prime ideal theorem with error O(x^{1/2}(2g+n log x)) under GRH, used for the Mertens estimates.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Under GRH, one has the stronger result available for all x \u2265 2:"
+   }
+  ],
+  "published": "2007-03-20"
+ },
+ {
+  "arxiv": "math/9911272v1",
+  "title": "On the Andre-Oort conjecture for Hilbert modular surfaces",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "Effective Chebotarev for possibly non-abelian Galois closures and GRH Brauer-Siegel for non-Galois fields.",
+  "hypotheses": [
+   "ARTIN_CHEBOTAREV",
+   "DEDEKIND_GENERAL",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 2.1: Andre-Oort conjecture for Hilbert modular surfaces; every irreducible curve with infinitely many CM points is of Hodge type.",
+    "codes": [
+     "ARTIN_CHEBOTAREV",
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "Theorem. Assume GRH. Let C \u2282 SC be an irreducible closed curve containing infinitely many CM points. Then C is of Hodge type."
+   },
+   {
+    "result": "Theorem 6.4: lower bound for image of multiplication by 4 on Pic(R)/Pic(O_K) improved from exponent 1/8 to any number <1/2 under GRH.",
+    "codes": [
+     "DEDEKIND_GENERAL"
+    ],
+    "quote": "If one assumes the generalized Riemann hypothesis, then one can replace the exponent 1/8 by any number less than 1/2."
+   }
+  ],
+  "published": "1999-11-15"
+ },
+ {
+  "arxiv": "math/9912250v1",
+  "title": "A two variable Artin conjecture",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "disputed, resolved by audit",
+  "audit_note": "GRH for Kummer fields Q(zeta_ij, a^(1/i), b^(1/j)).",
+  "hypotheses": [
+   "KUMMER",
+   "UNSPECIFIED"
+  ],
+  "results": [
+   {
+    "result": "Theorem 2: for multiplicatively independent a,b in Q*, the density delta(a,b) of primes p with b in <a mod p> exists and equals a positive rational multiple of S.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "which assumes the Riemann hypothesis for each of the fields Fi,j"
+   },
+   {
+    "result": "Theorem 4: for a second order integer recurrence with reducible characteristic polynomial, not first order, the set of primes dividing some term has positive density.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "if we assume the generalized Riemann hypothesis, it has positive density."
+   }
+  ],
+  "published": "1999-12-06"
+ },
+ {
+  "arxiv": "math/9912253v1",
+  "title": "Prime divisors of the Lagarias sequence",
+  "status": "conditional",
+  "batch": "full",
+  "decision": "accepted (both extractors agree, quotes verified)",
+  "audit_note": null,
+  "hypotheses": [
+   "KUMMER"
+  ],
+  "results": [
+   {
+    "result": "Main theorem: density of primes dividing the sequence x_0=3,x_1=1,x_{n+1}=x_n+x_{n-1} is 1573727*S/1569610.",
+    "codes": [
+     "KUMMER"
+    ],
+    "quote": "We solve a 1985 challenge problem posed by Lagarias [5] by determining, under GRH, the density of the set of prime numbers that occur as divisor of some term of the sequence"
+   }
+  ],
+  "published": "1999-12-22"
+ }
+]
